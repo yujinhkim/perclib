@@ -22,6 +22,19 @@ The halted atom law is normalized, and a one-edge example computes a strictly po
 This completes finite-chain-rule work for positive edge weights. Zero-weight edges, countably
 infinite edge sets, and the source model's infinite-volume event remain outside its scope.
 
+## Compatibility of halted paths and the actual tail event
+
+`CriticalVolumeTail/Entropy/HaltedTail` closes the gap that could otherwise be hidden by using two
+different transcript measures. The lawful halted paths carry a normalized law whose divergence is
+`klHalt`. For each $k\le N$ its tail `disc_card ≥ k` has exactly the same probability as the model's
+`clusterF`-tail, and its expectation is $E|K\wedge N|$. This avoids substituting `klPath`, the
+entropy of a different full padded plan, for `klHalt`.
+
+The resulting `twoIntensity_tail_le_susceptibility_halted` proves the comparison at the normalized
+halted law. `finiteBox_comparison_halted` returns the actual finite-box comparison, with
+$E|K\wedge n|\le E|K|$ supplying the final step. The normalised halted entropy input is thus proved
+on the same space and for the same event; it is not an additional assumption.
+
 ## Full-depth relative entropy from finite restrictions
 
 `Analysis/RelativeEntropy/Cylinder` proves full-depth KL bounds from trimmed measures. For an

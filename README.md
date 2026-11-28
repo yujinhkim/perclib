@@ -232,8 +232,9 @@ susceptibility/tail series, finite-window limits, and two-point row sums at the
 model law. The [finite-box/window package](docs/CRITICAL_LRP_TWO_INTENSITY_WINDOW.md)
 adds a nonvacuous finite-box comparison and its canonical transfer interface.
 The [halted-entropy and full-depth KL package](docs/CRITICAL_LRP_ENTROPY_DEPTH.md)
-adds the finite chain rule and the source-oriented event assembly, but the
-full padded-model identification and the canonical comparison remain open.
+adds the finite chain rule and the source-oriented event assembly. The
+[sharpness note](docs/CRITICAL_LRP_SHARP_COMPARISON.md) records matched counterexamples and
+stronger abstract constants, but the canonical comparison remains open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

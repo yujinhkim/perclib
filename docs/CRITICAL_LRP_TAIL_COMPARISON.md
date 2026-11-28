@@ -148,6 +148,11 @@ and infinite-volume comparison remain open. See
 and `SourcePinsker`/`TailSource` provide reference-law event assembly with a
 fully discharged one-edge instance. Their conditional and full-depth scope is
 recorded in [the entropy-depth note](CRITICAL_LRP_ENTROPY_DEPTH.md).
+`Entropy/HaltedTail` additionally proves the lawful halted law is normalised
+and identifies its actual tail at every $k\le N$, giving
+`finiteBox_comparison_halted` rather than an incompatible `klPath` premise.
+For the optional coefficient improvement and its sharpness/counterexample scope,
+see [the sharpness note](CRITICAL_LRP_SHARP_COMPARISON.md).
 
 ## Finite exploration/revealment (subsequent result)
 
