@@ -52,3 +52,10 @@ unconditional finite-box halted comparisons with source `4A/β₁` or strengthen
 coefficients respectively. The canonical `windowBox` assemblies still assume the ambient-window
 `hEv`/`hChi` identities, so this finite result does not close the infinite-volume revealment gap.
 See [the monotone finite-box note](CRITICAL_LRP_MONOTONE_FINITE_BOX.md).
+
+`CriticalVolumeTail/Entropy/InfiniteRevealment` now proves the corresponding Tonelli and
+charging bounds for a possibly countably infinite edge type. It keeps query-event measurability,
+discovered-set measurability where needed, incidence, and the per-vertex incident-weight bound
+explicit. The canonical `Sym2` budget is therefore available once the actual measurable
+exploration and incident bound are supplied; those constructions are not part of this theorem.
+See [the infinite revealment note](CRITICAL_LRP_INFINITE_REVEALMENT.md).

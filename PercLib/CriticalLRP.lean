@@ -588,6 +588,7 @@ public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.FiniteBoxEvent
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltedTail
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltTranscript
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteRevealment
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.OneEdgeInstance
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.SharpTwoCase
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.UncutRefutation

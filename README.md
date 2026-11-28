@@ -243,6 +243,9 @@ sequence-space law at each fixed finite edge type, without asserting cross-windo
 The [window-bridge note](docs/CRITICAL_LRP_WINDOW_BRIDGE.md) supplies exact restricted-law
 identities and proves, rather than assumes, the one-sided expectation bound and exterior
 obstruction to lifting finite-box tail events; `hwin` and the canonical comparison remain open.
+The [infinite revealment note](docs/CRITICAL_LRP_INFINITE_REVEALMENT.md) adds genuine
+infinite-edge Tonelli/charging budgets and divergence examples. The canonical measurable
+exploration and source-level incident-bound inputs are still required.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.
