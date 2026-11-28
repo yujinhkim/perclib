@@ -580,6 +580,7 @@ public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltChain
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.Cylinder
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.Density
+public import PercLib.CriticalLRP.Analysis.RelativeEntropy.InfiniteTranscript
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.SourcePinsker
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.TailSource
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.CanonicalSource
@@ -589,12 +590,16 @@ public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltedTail
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltTranscript
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteRevealment
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.CanonicalNextEdge
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteExplore
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteInstance
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.OneEdgeInstance
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.SharpTwoCase
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.UncutRefutation
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.SharpFiniteBox
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.MonotoneFiniteBox
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Window.Bridge
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Window.Adaptive
 public import PercLib.CriticalLRP.Correlation.SixPoint.SevenPoint
 public import PercLib.CriticalLRP.Correlation.I411.RowSumCore
 public import PercLib.CriticalLRP.Correlation.I411.RowSum

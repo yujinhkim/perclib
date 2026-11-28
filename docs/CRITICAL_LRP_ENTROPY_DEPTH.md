@@ -76,6 +76,17 @@ This is neither a projective limit across windows nor a proof for infinite edge 
 `klDiv_haltLaw_le` is the needed upper bound, not a claimed exact KL equality. Canonical
 `hEv`/`hChi`, exterior/infinite-edge revealment, and the critical tail remain open.
 
+## Generalized infinite-edge transcripts
+
+`Analysis/RelativeEntropy/InfiniteTranscript` supplies a genuine arbitrary-edge-type pushforward
+law, exact cap/answer/eventually-none masses, and capped KL equality. It analyzes when a finite
+capped law can match the infinite transcript, rather than assuming a cross-box projective limit.
+The inputs are still an explicit halting index and edge-read maps; the canonical cluster choices
+and their divergence budgets remain to be joined. See
+[the generalized transcript note](CRITICAL_LRP_INFINITE_TRANSCRIPT.md), together with
+[the canonical next-edge rule](CRITICAL_LRP_INFINITE_EXPLORATION.md) and
+[the adaptive prefix law](CRITICAL_LRP_ADAPTIVE_PREFIX.md).
+
 ## Reference-law Pinsker and the source-oriented assembly
 
 `CriticalVolumeTail/SourcePinsker` supplies the source orientation of generalized Pinsker,

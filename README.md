@@ -245,7 +245,13 @@ identities and proves, rather than assumes, the one-sided expectation bound and 
 obstruction to lifting finite-box tail events; `hwin` and the canonical comparison remain open.
 The [infinite revealment note](docs/CRITICAL_LRP_INFINITE_REVEALMENT.md) adds genuine
 infinite-edge Tonelli/charging budgets and divergence examples. The canonical measurable
-exploration and source-level incident-bound inputs are still required.
+The [infinite exploration note](docs/CRITICAL_LRP_INFINITE_EXPLORATION.md) supplies a constructed
+next-edge rule and finite-cluster counterexample to automatic halting. The
+[adaptive prefix note](docs/CRITICAL_LRP_ADAPTIVE_PREFIX.md) proves exact adaptive product masses
+and Tonelli identities, while the [generalized transcript note](docs/CRITICAL_LRP_INFINITE_TRANSCRIPT.md)
+constructs a law at arbitrary edge type with an explicit nonhalting branch and cap-obstruction.
+These are genuine new ingredients; their canonical compatibility, KL chain rules and application
+to the critical two-intensity comparison remain open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

@@ -47,9 +47,13 @@ support in that fixed box, and a full-depth KL **inequality**. Equality of this 
 with the finite halted KL is not asserted. One-edge witnesses establish non-vacuity for every
 `0 < β₁ ≤ β₂`; the equal-intensity zero bound is attained.
 
-There is no compatibility theorem between laws at different `#E` or vertex windows, no
-projective limit, no law generated on the sequences of an infinite edge set, and no identification
-of the ambient canonical window tail with this finite-box transcript event. A separate
+There is no theorem stitching the fixed finite-box `haltLaw` family into a projective limit
+across different `#E` or vertex windows, and no identification of the ambient canonical window tail
+with this finite-box transcript event. The separate
+[generalized transcript construction](CRITICAL_LRP_INFINITE_TRANSCRIPT.md) does supply a full law at
+infinite edge types from an explicit halting index and edge-read maps, with its cross-cap boundary
+proved; it does not turn this finite family into a compatible family or specialize it to the
+canonical law. A separate
 [infinite/exterior window analysis](CRITICAL_LRP_WINDOW_BRIDGE.md) explains why induced
 finite-box tail events are insufficient. Canonical `hEv`, `hChi`, `hwin`, infinite-volume
 revealment, `SusceptibilityBound`, and the paper's critical tail remain open.

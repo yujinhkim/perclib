@@ -65,9 +65,14 @@ freshness, stopping, or the desired `|disc| = |K_root| ∧ n` identity. Similarl
 has not been instantiated for the full source model by this module. Thus this is the general
 infinite-edge Tonelli/charging layer, not the canonical decision-tree estimate itself.
 
-No full transcript law, projective limit, almost-sure halting theorem, `hEv`/`hChi`/`hwin`,
-susceptibility bound, or critical $n^{-1/2}$ volume-tail theorem follows directly from this
-module. Those remain separate work.
+No full canonical transcript budget, projective limit, almost-sure halting theorem,
+`hEv`/`hChi`/`hwin`, susceptibility bound, or critical $n^{-1/2}$ volume-tail theorem follows
+directly from this module. Subsequent modules construct
+[the actual next-edge exploration](CRITICAL_LRP_INFINITE_EXPLORATION.md),
+[an adaptive prefix law](CRITICAL_LRP_ADAPTIVE_PREFIX.md), and
+[a generalized transcript law](CRITICAL_LRP_INFINITE_TRANSCRIPT.md). The remaining canonical work
+is to identify their exploration and marginal data compatibly, rather than merely adjoining these
+interfaces without transforming their underlying objects.
 
 The earlier unreported `smx0piwjd/m4/RevealmentInfinite.lean` is not silently consulted as a
 formal source of truth. The accepted module was independently elaborated from its actual file;
