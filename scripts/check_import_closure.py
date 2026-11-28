@@ -28,6 +28,8 @@ def strip_comments(text: str) -> str:
 
 
 IMPORT = re.compile(r"^(?:(?:public|private|meta)\s+)*import\s+(?:all\s+)?(\S+)\s*$")
+IMPORT_WITHOUT_NAME = re.compile(r"^(?:(?:public|private|meta)\s+)*import(?:\s+all)?$")
+MODULE_NAME = re.compile(r"^[^\W\d]\w*(?:\.[^\W\d]\w*)*$")
 
 
 def imports_of(path: pathlib.Path) -> list[str]:
@@ -37,14 +39,27 @@ def imports_of(path: pathlib.Path) -> list[str]:
     reading stops at the first line that is neither.
     """
     found = []
-    for raw in strip_comments(path.read_text(encoding="utf-8")).splitlines():
+    lines = iter(strip_comments(path.read_text(encoding="utf-8")).splitlines())
+    for raw in lines:
         line = raw.strip()
         if not line or line == "module" or line == "prelude":
             continue
         match = IMPORT.match(line)
-        if not match:
+        if match:
+            found.append(match.group(1))
+            continue
+        if not IMPORT_WITHOUT_NAME.match(line):
             break
-        found.append(match.group(1))
+        # Lean permits the qualified module name on the following indented
+        # line.  Consume exactly one name and stay fail-closed if it is absent.
+        name = None
+        for continuation in lines:
+            name = continuation.strip()
+            if name:
+                break
+        if name is None or not MODULE_NAME.fullmatch(name):
+            break
+        found.append(name)
     return found
 
 

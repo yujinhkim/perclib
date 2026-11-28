@@ -17,6 +17,10 @@ subsequent `Entropy/HaltChain` module proves the finite halted-transcript chain 
 padding, and `Entropy/HaltedTail` identifies the normalized halted law, its exact cluster tails,
 and its truncated expectation. Neither result constructs an infinite sequence law;
 `klPath_le_rev_add_padding` still does not by itself supply that projective construction.
+The later `Entropy/HaltTranscript` constructs a normalized full sequence-space law at each
+fixed finite edge type, and uses `Analysis/RelativeEntropy/FiniteDirac` for the full-depth KL
+bound and finite-prefix computations. This is not yet compatibility across windows. See
+[the halted-transcript note](CRITICAL_LRP_HALT_TRANSCRIPT.md).
 
 ## Finite box and canonical window interfaces
 
@@ -38,6 +42,12 @@ edge. The latter two identities relate the *ambient* window event and integral t
 exterior-edge accounting is not automatic. See
 [the monotone finite-box note](CRITICAL_LRP_MONOTONE_FINITE_BOX.md).
 
+`Window/CylinderLaw` and `Window/ClusterLink` later supply exact finite-edge restricted-law and
+conditional cluster identities, while `Window/Bridge` proves the expectation-side domination,
+the opposite tail-event inclusion, and a positive-mass exterior witness. These results clarify
+why induced boxes do not discharge the ambient `hEv`/`hChi` identities. See
+[the window-bridge note](CRITICAL_LRP_WINDOW_BRIDGE.md).
+
 At the canonical infinite model, `twoIntensityTailComparisonENN_of_window` transfers an explicitly
 assumed finite-window comparison through the accepted continuity-from-below and monotone-convergence
 identities to `TwoIntensityTailComparisonENN`. The real-valued counterpart
@@ -45,7 +55,7 @@ identities to `TwoIntensityTailComparisonENN`. The real-valued counterpart
 
 The following are not proved:
 
-* an honest projective full-sequence halted law and its marginal divergences;
+* a compatible projective family of halted laws across windows, or an infinite-edge version;
 * identification of an ambient canonical vertex window with a finite edge-box model
   (`hwin`, or the explicit `hEv`/`hChi` identities), including exterior edges;
 * `TwoIntensityTailComparison` for the canonical model, `SusceptibilityBound`, or the critical

@@ -238,6 +238,11 @@ stronger abstract constants, but the canonical comparison remains open.
 The [monotone finite-box note](docs/CRITICAL_LRP_MONOTONE_FINITE_BOX.md) replaces homogeneous
 incident weights by a uniform upper bound, discharges all finite-box entropy hypotheses through
 the halted law, and records the ambient-window `hEv`/`hChi` identities still left open.
+The [halted-transcript note](docs/CRITICAL_LRP_HALT_TRANSCRIPT.md) adds a normalized full
+sequence-space law at each fixed finite edge type, without asserting cross-window compatibility.
+The [window-bridge note](docs/CRITICAL_LRP_WINDOW_BRIDGE.md) supplies exact restricted-law
+identities and proves, rather than assumes, the one-sided expectation bound and exterior
+obstruction to lifting finite-box tail events; `hwin` and the canonical comparison remain open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

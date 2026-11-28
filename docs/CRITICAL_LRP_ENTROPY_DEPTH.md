@@ -52,10 +52,29 @@ uniform $L\log L$ budget are given. A density martingale, uniform integrability,
 with uniformly bounded divergences on $(\mathbb N\to A)$. The cylinder filtration's generation
 result and a nontrivial two-point instance are proved.
 
-These are full measure-theoretic results, not finite-prefix wrappers. The remaining application
-step is to identify the project's padded transcript laws and their finite-dimensional divergences
-with those general hypotheses. A full law on infinite sequences is not constructed merely by
-showing consistency of finite-word families.
+These are full measure-theoretic results, not finite-prefix wrappers. The following finite-box
+transcript construction now instantiates their marginal hypotheses. That does not supply
+compatibility across edge sets, a projective family across windows, or an ambient canonical
+identification.
+
+## Finite halted laws on full transcripts
+
+`Analysis/RelativeEntropy/FiniteDirac` identifies `klDiv` of finite Dirac laws with their
+strictly positive weighted logarithmic sum. `CriticalVolumeTail/Entropy/HaltTranscript` uses it
+to construct a normalized, finitely supported law on `ℕ → Option Bool` from each lawful halted
+law. The padding is measurable and injective, the exact finite divergence is `klHalt`, and its
+full-depth bound follows by data processing. The `pathPrefix n` marginals also instantiate
+`klDiv_le_of_marginal_budget` directly, with absolute continuity discharged by positive masses.
+
+For `k ≤ N`, `haltLaw_tail` identifies the prescribed transcript atom's mass with the actual
+finite-box cluster tail. Unrestricted prefix padding is exactly ruled out as a probability
+law: its total mass is `#E + 1`, while lawful halt paths normalize to one. Finite-range support
+and one-edge instances make this explicit. See
+[the full halted-transcript note](CRITICAL_LRP_HALT_TRANSCRIPT.md).
+
+This is neither a projective limit across windows nor a proof for infinite edge sets.
+`klDiv_haltLaw_le` is the needed upper bound, not a claimed exact KL equality. Canonical
+`hEv`/`hChi`, exterior/infinite-edge revealment, and the critical tail remain open.
 
 ## Reference-law Pinsker and the source-oriented assembly
 
@@ -75,6 +94,8 @@ exploration's event identification, leaving only `hKL`. `OneEdgeInstance` proves
 unconditionally at the two-vertex one-edge model for every $0<\beta_1\le\beta_2$, including the
 strict case, and computes its closed form.
 
-The general source-model instantiations of `hEv`, `hKL`, and `hRev`, the padded-law/marginal
-identification, the vertex-window/edge-box bridge `hwin`, and the final canonical
-`TwoIntensityTailComparison` remain open.
+The general source-model instantiations of `hEv`, `hKL`, and `hRev`, the projective padded-law
+identification across windows, the vertex-window/edge-box route and exterior accounting, and the
+final canonical `TwoIntensityTailComparison` remain open. The finite restricted-law identities
+and precise exterior obstruction are recorded in
+[the window-bridge note](CRITICAL_LRP_WINDOW_BRIDGE.md).

@@ -57,6 +57,11 @@ window. It does **not** formalize the detailed exterior-cardinality formulas, no
 lattice-window incident-weight arithmetic. The arithmetic statement in this note explains the
 intended monotone hypothesis but is not asserted as a formal lattice theorem.
 
+The later `Window/CylinderLaw`, `ClusterLink`, and `Bridge` results make that point sharper:
+they establish restricted-law identities, an expectation-side inequality, and positive-mass
+exterior examples, not a finite-box lift of the ambient window tail. See
+[the window-bridge note](CRITICAL_LRP_WINDOW_BRIDGE.md).
+
 `TwoIntensityTailComparisonENN` retains infinite susceptibility in `ℝ≥0∞`. The finite-real
 consumer `twoIntensityTailComparisonFinite_of_ENN` relies on predicate-level `χ ≠ ⊤`;
 `twoIntensityTailComparison_of_finite` additionally assumes global finiteness to recover the
@@ -65,7 +70,8 @@ older real predicate. No conversion treats `∞.toReal = 0` as a finite expectat
 ## Still open
 
 * the ambient vertex-window to finite-edge-box identities `hEv`, `hChi`, and the older `hwin`;
-* the projective full-sequence halted law and its marginal divergences;
+* compatibility of the finite full-sequence halted laws across windows and any infinite-edge
+  projective law; see [the finite transcript note](CRITICAL_LRP_HALT_TRANSCRIPT.md);
 * canonical infinite-volume revealment and the canonical `hRev` input;
 * induced boxes with no default edge, zero-weight edges, and the full infinite-edge treatment;
 * the actual model's `SusceptibilityBound`, its critical $n^{-1/2}$ volume tail, and the
