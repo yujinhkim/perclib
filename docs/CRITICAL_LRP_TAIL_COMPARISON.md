@@ -144,6 +144,10 @@ interface passes an explicitly assumed `hwin` through the accepted finite-window
 limits. The stopped-transcript chain rule, vertex-window/edge-box identification,
 and infinite-volume comparison remain open. See
 [the finite-box/window note](CRITICAL_LRP_TWO_INTENSITY_WINDOW.md).
+`Entropy/HaltChain` subsequently closes the positive-weight finite chain rule,
+and `SourcePinsker`/`TailSource` provide reference-law event assembly with a
+fully discharged one-edge instance. Their conditional and full-depth scope is
+recorded in [the entropy-depth note](CRITICAL_LRP_ENTROPY_DEPTH.md).
 
 ## Finite exploration/revealment (subsequent result)
 

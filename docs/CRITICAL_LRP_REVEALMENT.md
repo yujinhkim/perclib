@@ -37,6 +37,9 @@ infinite long-range model.
 The subsequent `Entropy/GreedyPlan` module realizes the finite exploration as a
 fresh query plan and computes its active-cylinder revealment using actual
 `confWeight` masses. Fresh padding after stopping is still present, so its
-`Rev ≤ rev` and exact padding deficiency are not the source's padding-free
-variable-length entropy estimate. Its finite-box and canonical-window consumers
+`Rev ≤ rev` and exact padding deficiency identify the padding contribution.
+The subsequent `Entropy/HaltChain` module removes that contribution: at every
+finite edge type with `0 < J e`, it proves the halted-transcript chain rule and
+the revealment bound with no padding term. Infinite edge sets and zero-weight
+edges remain outside its scope. Its finite-box and canonical-window consumers
 are documented in [the finite-box/window note](CRITICAL_LRP_TWO_INTENSITY_WINDOW.md).
