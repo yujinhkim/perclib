@@ -33,3 +33,10 @@ finite-window results are in
 root-cluster computation and
 weighted incidence assumptions must be established separately for the canonical
 infinite long-range model.
+
+The subsequent `Entropy/GreedyPlan` module realizes the finite exploration as a
+fresh query plan and computes its active-cylinder revealment using actual
+`confWeight` masses. Fresh padding after stopping is still present, so its
+`Rev ≤ rev` and exact padding deficiency are not the source's padding-free
+variable-length entropy estimate. Its finite-box and canonical-window consumers
+are documented in [the finite-box/window note](CRITICAL_LRP_TWO_INTENSITY_WINDOW.md).

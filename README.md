@@ -229,7 +229,9 @@ compose these ingredients while retaining their named probabilistic inputs.
 [Finite cluster-revealment](docs/CRITICAL_LRP_REVEALMENT.md) is also proved.
 The [canonical layer-cake package](docs/CRITICAL_LRP_CANONICAL_TAIL.md) now proves
 susceptibility/tail series, finite-window limits, and two-point row sums at the
-model law, but the infinite-volume comparison remains open.
+model law. The [finite-box/window package](docs/CRITICAL_LRP_TWO_INTENSITY_WINDOW.md)
+adds a nonvacuous finite-box comparison and its canonical transfer interface;
+their entropy/window inputs and the infinite-volume comparison remain open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

@@ -132,6 +132,19 @@ and identifies `χ_β` with the two-point row sum. See
 This does not prove the remaining transcript/event/revealment inputs or
 `TwoIntensityTailComparison`.
 
+## Finite box and window transfer (subsequent result)
+
+`Entropy/GreedyPlan` realizes the finite exploration as a fresh plan and proves
+its active-cylinder revealment identity using actual product weights. Fresh
+padding makes `Rev ≤ rev`, with the exact discrepancy recorded, rather than
+`Rev = rev`. `TwoIntensityWindow` then proves the finite-box comparison from the
+actual revealment budget plus its named `hDM`/`hKL` entropy premises; a
+two-vertex example discharges both at every `0 < β₁ ≤ β₂`. The canonical window
+interface passes an explicitly assumed `hwin` through the accepted finite-window
+limits. The stopped-transcript chain rule, vertex-window/edge-box identification,
+and infinite-volume comparison remain open. See
+[the finite-box/window note](CRITICAL_LRP_TWO_INTENSITY_WINDOW.md).
+
 ## Finite exploration/revealment (subsequent result)
 
 The finite cluster-exploration bound is now proved in
