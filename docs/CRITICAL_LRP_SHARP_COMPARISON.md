@@ -21,6 +21,11 @@ The arithmetic strengthens explicit constants, not the source's theorem statemen
 probabilistic inputs. The source-constant comparisons remain available in the original modules.
 Attainment is established for the abstract hypothesis class, not for percolation.
 
+`MonotoneFiniteBox` adds the corresponding `_sharp` versions under `weightAt ≤ A`. In particular,
+`finiteBox_comparison_halted_le_sharp` uses `A/β₁` and has no remaining box-level `hDM`, `hKL`,
+`hEv`, or `hRev` input; its canonical `windowBox` consumer still requires `hEv` and `hChi`. See
+[the monotone finite-box note](CRITICAL_LRP_MONOTONE_FINITE_BOX.md).
+
 ## Exact uncut/cutoff and orientation instances
 
 `Analysis/RelativeEntropy/UncutRefutation` constructs a normalized probability law on `ℕ`,
@@ -35,8 +40,9 @@ inequality can control either event mass, but those entropy budgets are not inte
 
 ## What remains open
 
-The `_sharp` suffix does not prove source `hDM`, `hKL`, or `hwin`, nor does it supply a countable
-version of every sharpened event bound. The stopped-transcript identification and its marginals,
-the canonical `TwoIntensityTailComparison`, and the critical $n^{-1/2}$ tail remain separate work.
+The older homogeneous `_sharp` window interfaces retain their source `hDM`/`hKL` inputs, and
+no `_sharp` assembly discharges `hwin` or supplies a countable version of every event bound.
+The projective full-sequence identification and its marginals, the canonical
+`TwoIntensityTailComparison`, and the critical $n^{-1/2}$ tail remain separate work.
 The earlier `HaltedTail` module closes the finite halted-law/event compatibility problem and is
 therefore an input to these comparisons, not a conclusion from them.

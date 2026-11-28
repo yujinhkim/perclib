@@ -11,10 +11,12 @@ The principal identity computes `LRP.Reveal.Rev` as a sum of actual `confWeight`
 cylinders, rather than asserting equality with `LRP.rev` by notation. It also computes the event
 `{|K| ≥ n}` at the stopping answer path and gives a one-edge example.
 
-The plan continues with fresh padding queries after exploration stops. Consequently the proved
+The plan continues with fresh padding queries after exploration stops. Consequently its original
 relation is `Rev ≤ rev`, with `rev_eq_Rev_add_padding` identifying the exact difference. The
-variable-length `{0,1,∅}` halted-transcript chain rule needed to remove this padding is still open;
-`klPath_le_rev_add_padding` is not presented as the padding-free source estimate.
+subsequent `Entropy/HaltChain` module proves the finite halted-transcript chain rule without this
+padding, and `Entropy/HaltedTail` identifies the normalized halted law, its exact cluster tails,
+and its truncated expectation. Neither result constructs an infinite sequence law;
+`klPath_le_rev_add_padding` still does not by itself supply that projective construction.
 
 ## Finite box and canonical window interfaces
 
@@ -29,6 +31,13 @@ $$P_{\beta_2}(|K_0|\ge n)\le
 one-edge example discharges them for every $0<\beta_1\le\beta_2$, including strict inequalities,
 so the interface has a genuine nontrivial instance.
 
+`CriticalVolumeTail/MonotoneFiniteBox` subsequently replaces `weightAt = A` by `weightAt ≤ A`.
+Its final `finiteBox_comparison_halted_le(_sharp)` discharges all finite-box transcript and entropy
+inputs; the extended `windowBox` interfaces then carry only `hHom`, `hEv`, `hChi`, and a default
+edge. The latter two identities relate the *ambient* window event and integral to the finite box;
+exterior-edge accounting is not automatic. See
+[the monotone finite-box note](CRITICAL_LRP_MONOTONE_FINITE_BOX.md).
+
 At the canonical infinite model, `twoIntensityTailComparisonENN_of_window` transfers an explicitly
 assumed finite-window comparison through the accepted continuity-from-below and monotone-convergence
 identities to `TwoIntensityTailComparisonENN`. The real-valued counterpart
@@ -36,8 +45,9 @@ identities to `TwoIntensityTailComparisonENN`. The real-valued counterpart
 
 The following are not proved:
 
-* the general stopped-transcript entropy chain rule;
-* identification of a canonical vertex window with the finite edge-box model (`hwin`);
+* an honest projective full-sequence halted law and its marginal divergences;
+* identification of an ambient canonical vertex window with a finite edge-box model
+  (`hwin`, or the explicit `hEv`/`hChi` identities), including exterior edges;
 * `TwoIntensityTailComparison` for the canonical model, `SusceptibilityBound`, or the critical
   $n^{-1/2}$ cluster-volume tail.
 

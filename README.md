@@ -235,6 +235,9 @@ The [halted-entropy and full-depth KL package](docs/CRITICAL_LRP_ENTROPY_DEPTH.m
 adds the finite chain rule and the source-oriented event assembly. The
 [sharpness note](docs/CRITICAL_LRP_SHARP_COMPARISON.md) records matched counterexamples and
 stronger abstract constants, but the canonical comparison remains open.
+The [monotone finite-box note](docs/CRITICAL_LRP_MONOTONE_FINITE_BOX.md) replaces homogeneous
+incident weights by a uniform upper bound, discharges all finite-box entropy hypotheses through
+the halted law, and records the ambient-window `hEv`/`hChi` identities still left open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.
