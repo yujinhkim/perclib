@@ -76,6 +76,8 @@ forces termination. `StreamLaw` supplies the measurable `ℕ → Option Bool` pu
 law, exact lawful-prefix marginals and normalization over the $3^n$ coordinate cylinders. This is
 not an arbitrary-tree Boolean-word surjectivity claim or a separate projective-limit construction.
 
-These layers do not discharge the depth-$k$ conditional KL chain, infinite-time divergence passage,
-canonical revealment budget or ambient cluster-tail estimate. See
-[the reconstruction note](CRITICAL_LRP_CLUSTER_REPLAY.md).
+These prefix layers do not themselves discharge the conditional KL chain, infinite-time divergence
+passage, canonical revealment budget or ambient cluster-tail estimate. The subsequent
+[query-plan bridge](CRITICAL_LRP_ADAPTIVE_PLAN.md) supplies the exact finite-dimensional canonical
+KL identity and its finite-vertex bound. It leaves the weighted-infinite-edge budget and all later
+critical comparison steps open. See [the reconstruction note](CRITICAL_LRP_CLUSTER_REPLAY.md).

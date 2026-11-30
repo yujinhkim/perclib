@@ -257,7 +257,9 @@ state replay and nonrepetition, exact finite answer/history identities and canon
 halting-domain counterexamples, and a measurable probability-valued adaptive answer-stream law.
 It retains explicit padded prefixes and an adaptive example with normalized word masses. The
 conditional KL chain, canonical revealment budget, Borel event and critical-tail comparison remain
-open.
+open. The [faithful query-plan bridge](docs/CRITICAL_LRP_ADAPTIVE_PLAN.md) now identifies the exact
+finite-dimensional `klDiv` of the canonical answer law and discharges the finite-vertex conditional
+entropy budget; it does not supply the weighted-infinite-edge normalization or the tail comparison.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

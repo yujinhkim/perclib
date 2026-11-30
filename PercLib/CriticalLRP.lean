@@ -623,6 +623,11 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.ExactPrefixLaw
 public import PercLib.CriticalLRP.Analysis.DecisionTree.HaltingDomain
 public import PercLib.CriticalLRP.Analysis.DecisionTree.StreamLaw
 
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.QueryPlan
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.CanonicalFibre
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.FiniteKL
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.Audit
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false
