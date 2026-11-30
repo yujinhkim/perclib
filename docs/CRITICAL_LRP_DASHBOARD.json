@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T22:34:07.205010+00:00",
+  "generated_at": "2026-11-30T23:26:11.554744+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
-    "production_branch": "work/yujinhkim-critical-lrp-orchestration",
-    "production_head": "4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
-    "mirror_branch": "work/yujinhkim-critical-lrp-orchestration-source-only",
-    "mirror_head": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
+    "production_branch": "critical-lrp-1-formalization",
+    "production_head": "babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b",
+    "mirror_branch": "critical-lrp-1-formalization",
+    "mirror_head": "babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "Production comparison commit 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d is local. Fetching that branch repeatedly reports branch_not_found; the subsequent ordinary, non-force push timed out without confirmation. The connection lists the commit on a branch but its tracking ref remains older, so GitHub delivery is UNVERIFIED. The older source-only mirror is not the latest checkpoint. No PR, main merge, force push or history rewrite was performed.",
-    "preexisting_workflow_edit_unowned": true,
-    "source_digest": "b4b686eef090d337f015f1c6dd387fab6244a95e3480fd6290a1254fc266c02a",
-    "coverage_digest": "e85c8415397b698a88aedb9bf4c604fddbcf93b74b77572dcf5127ebff4dd9df"
+    "publication": "The 75-statement HTML page is published on the source-only branch critical-lrp-1-formalization at babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b, independently fetched at the same hash. Subsequent proof inputs are being reviewed/validated locally before the next mirror update. Production GitHub publication via the workflow-containing branch was rejected; publication uses the established source-only route with no .github material.",
+    "preexisting_workflow_edit_unowned": false,
+    "source_digest": "3efa4e49dcbd825dafd69f0eb2df4147e3c4be2647026a5839886dafd9e87e18",
+    "coverage_digest": "dad5807e6173c03ef23c40ec57c17e5139cd5bf1b580a63b567392ab0e4d5870"
   },
   "source_ledger": {
     "total": 75,
@@ -26,35 +26,33 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-11-30T22:12:15.321393+00:00",
-      "production_commit": "4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
-      "source_digest": "b4b686eef090d337f015f1c6dd387fab6244a95e3480fd6290a1254fc266c02a",
+      "verified_at": "2026-11-30T23:26:08.098251+00:00",
+      "production_commit": "babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b",
+      "source_digest": "3efa4e49dcbd825dafd69f0eb2df4147e3c4be2647026a5839886dafd9e87e18",
       "status": "passed",
-      "scope": "Fixed-parameter all-time comparison and source-model cluster-tail assembly. Near-critical susceptibility and the paper as a whole remain open.",
+      "scope": "Source-only mirror of eight bounded proof components; canonical model-level susceptibility, full spatial estimates, Gladkov inequality and superprocess limits remain open.",
       "checks": [
-        "lake build --wfail (current-build.log)",
-        "Whole package axiom audit; zero nonstandard axioms and zero sorryAx",
-        "70 independently completed Python tests in 41.948s, job jmx3fw3u5 exit 0 (tests-verbose.log)",
-        "Import closure, semantic closure/frozen-anchor guard, and source restitution (current-guards.log)",
-        "The aggregate five-minute validation job timed out during tests; later results are separate completed checks, not a claim that the aggregate script exited zero."
+        "source-only full lake build --wfail",
+        "eight new modules under strict flags",
+        "whole-package audit: zero nonstandard axioms and zero sorryAx",
+        "70 Python tests, including one expected source-only skip",
+        "import closure, semantic closure and source restitution passed"
       ],
-      "commit_scope": "proof and integration checkpoint 4e13b883; dashboard and ledger edits are subsequently generated from the current working tree",
       "paper_fully_formalized": false,
-      "publication": "UNVERIFIED: branch_not_found on fetch, subsequent ordinary push timed out without confirmation. No PR, main merge or force push."
+      "publication": "Pending this integration commit and ordinary push of the existing source-only branch."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1627,
+    "lean_files_in_source_digest": 1635,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1623 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1631 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 27303",
+      "Source-only declarations: 27400",
       "Nonstandard axioms: 0",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 70 tests in 41.948s",
-      "OK"
+      "Ran 70 tests in 47.577s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -67,40 +65,33 @@
   "activity": {
     "current_run": {
       "id": "smx3u4abc",
-      "state": "running",
-      "working": 3,
-      "accepted": 0,
-      "pending_verdicts": 5,
+      "state": "solved",
+      "working": 0,
+      "accepted": 8,
+      "pending_verdicts": 0,
       "model": "moonshotai/kimi-k3.1-pro",
       "member_step_limit": 180,
       "run_minutes": 720,
-      "topics": [
-        "Near-critical finite susceptibility",
-        "I.2.7 Gladkov inequality",
-        "Mixed-moment and spatial estimates",
-        "Canonical critical two-point estimates",
-        "Superprocess and excursion foundations",
-        "Near-critical comparison adapter"
-      ],
-      "scope": "Eight independently checked directions. Five submissions are awaiting coordinator review; no statement classification is changed merely by submission."
+      "topics": [],
+      "scope": "Eight accepted, independently rebuilt bounded components: analytic susceptibility, ray obstruction, canonical positivity, Gladkov route arithmetic, source-ball estimates, mean-field adapters, excursion mass, and near/far spatial moments. These are not completion of their parent statements."
     },
     "previous_run": {
       "id": "smx3cyraz",
       "state": "solved",
       "accepted": 3,
       "pending_verdicts": 0,
-      "scope": "All-time revealment, general computed-event comparison and configuration-law rescaling. A later local cluster-tail checkpoint assembled the source-model application."
+      "scope": "All-time revealed weight, general computed-event comparison and configuration-law rescaling."
     },
     "integration": {
-      "state": "committed locally at 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
-      "production_commit": "4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
-      "detail": "Proof checkpoint 4e13b883 is committed locally. A reproducible 75-statement HTML tracker and generator are being committed alongside source-locator corrections and this activity snapshot. GitHub publication is attempted on a dedicated tracker branch.",
+      "state": "committed locally at 152980b132fea1c2aff5b6236703dd8e04ed8797; mirror update pending",
+      "production_commit": "152980b132fea1c2aff5b6236703dd8e04ed8797",
+      "detail": "Eight bounded components now integrated and validated with the full project build, strict module checks, whole-package axiom audit, 70 tests and guards. No source statement is upgraded automatically: mean-field susceptibility, model differential estimates, full higher moments, lattice spatial asymptotics and superprocess convergence remain open.",
       "axioms": {
         "nonstandard": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "Production comparison commit 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d is local. Fetching that branch repeatedly reports branch_not_found; the subsequent ordinary, non-force push timed out without confirmation. The connection lists the commit on a branch but its tracking ref remains older, so GitHub delivery is UNVERIFIED. The older source-only mirror is not the latest checkpoint. No PR, main merge, force push or history rewrite was performed.",
+    "delivery_note": "The 75-statement HTML page is published on the source-only branch critical-lrp-1-formalization at babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b, independently fetched at the same hash. Subsequent proof inputs are being reviewed/validated locally before the next mirror update. Production GitHub publication via the workflow-containing branch was rejected; publication uses the established source-only route with no .github material.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."

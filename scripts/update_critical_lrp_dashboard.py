@@ -59,7 +59,7 @@ def snapshot_validated(marker: dict, digest: str, build: str, axioms: str,
         and re.search(r"^Nonstandard axioms: 0$", axioms, re.M)
         and re.search(r"^sorryAx: 0$", axioms, re.M)
         and re.search(r"^Ran \d+ tests", python, re.M)
-        and re.search(r"^OK$", python, re.M)
+        and re.search(r"^OK(?: \(skipped=\d+\))?$", python, re.M)
         and "SEMANTIC-CLOSURE + FROZEN-ANCHOR GUARD OK" in guards
         and "SOURCE-RESTITUTION GUARD OK" in guards
     )

@@ -24,6 +24,10 @@ class DashboardValidationTests(unittest.TestCase):
         self.arguments[0]["source_digest"] = "older-digest"
         self.assertFalse(dashboard.snapshot_validated(*self.arguments))
 
+    def test_expected_test_skip_is_valid(self):
+        self.arguments[4] = "Ran 70 tests in 48.094s\n\nOK (skipped=1)\n"
+        self.assertTrue(dashboard.snapshot_validated(*self.arguments))
+
     def test_pending_marker_cannot_export_old_passing_logs(self):
         self.arguments[0]["status"] = "running"
         self.assertFalse(dashboard.snapshot_validated(*self.arguments))

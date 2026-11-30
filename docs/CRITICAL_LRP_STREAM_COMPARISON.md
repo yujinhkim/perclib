@@ -80,6 +80,24 @@ cluster event, and a finite cap on explored vertices. These structural items are
 and the two-intensity inequalities above preserve both their carriers and normalization factors.
 The following theorem is **not** claimed here: a complete near-critical susceptibility bound, a
 critical-volume $n^{-1/2}$ law, or an unconditioned finite first moment at the lower intensity.
-The susceptibility corollary retains its layer-cake and Markov inputs explicitly; deriving them
-from an actual subcritical or near-critical first-moment estimate remains the next probabilistic
-step.
+The susceptibility corollary retains its layer-cake and Markov inputs explicitly.
+
+The next `NearCriticalAdapters` module uses the **proved** infinite-volume layer-cake and Markov
+inequalities instead of leaving them as hypotheses. It proves
+`twoIntensityTailComparisonFinite_at_source`, with $A$ the explicit origin row sum, and a finite
+lower-intensity susceptibility as the only first-moment input. Its unrestricted companion keeps
+the stronger premise of finiteness at every positive intensity separate.
+
+For the cited critical-tail application, `exists_criticalVolumeTail_at_source` retains precisely
+`K ≥ 0`, `β_c > 0`, and the mean-field `SusceptibilityBound K`. The near-critical lower intensity
+used in the proof is always strictly below criticality, so the bound supplies both local
+finiteness and the required $K/\sqrt{n}$ estimate; no finite critical susceptibility is invented.
+`exists_case3_hgm_at_source` separately retains finiteness of the cutoff second moments.
+
+`Analysis/NearCritical/AnalyticBound` also formalizes a relevant scalar mean-field integration
+step: from a differentiable real $\chi$, its monotonicity and divergence at criticality, a uniform
+envelope $1\le\Delta\le D$, and the stated differential lower bound, it obtains a constant times
+$(\beta_c-\beta)^{-1}$. A nonconstant example verifies the whole analytic hypothesis package.
+This is not yet an instantiation to the canonical lattice: the actual differential inequality,
+normalized triangle envelope, finite real first moment, monotonicity/smoothness and divergence
+remain to be proved there. It is analytic support, not a substitute for classical sharpness.

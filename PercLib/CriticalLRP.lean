@@ -667,6 +667,14 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.FiniteDepth
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.SourceComparison
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.MeasurableOnlyFailure
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterTailNorm
+public import PercLib.CriticalLRP.Analysis.NearCritical.AnalyticBound
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.NearCriticalAdapters
+public import PercLib.CriticalLRP.Analysis.VolumeTailLatticePositivity.I31
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.NearFar
+public import PercLib.CriticalLRP.Correlation.Gladkov.SquareAssembly
+public import PercLib.CriticalLRP.Tightness.I214Lower
+public import PercLib.CriticalLRP.LevyAnalysis.ExcursionMass.Basic
+public import PercLib.CriticalLRP.Analysis.I510Degenerate
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

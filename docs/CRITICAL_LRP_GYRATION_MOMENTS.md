@@ -68,3 +68,16 @@ This package does not prove Lemma I.5.7 (the gyration ODE), its required signed
 cancellation, two-point asymptotics, Proposition I.5.2, or any superprocess
 limit. All 23 audited exports use the standard three Lean axioms. The integrated
 module builds with `--wfail` under its production import.
+
+## Near/far decomposition for I.5.11
+
+`Analysis/GyrationMoments/NearFar` supplements those tools with the near/far step at the actual
+cutoff law. It splits the first moment by squared Euclidean radius and proves the inequality
+$R^{2p}(\chi/2)\le E\sum_{x\in K}(\sum_i x_i^2)^p$ under the explicit premises that the near mass
+is finite and is at most $\chi/2$. The expectation-to-two-point sum conversion is proved, not
+assumed, and cancellation in ENNReal is correctly guarded by finiteness.
+
+I.5.11 still needs the HD+ near-mass estimates and first-moment asymptotic needed to choose the
+radius with $2N_R\le\chi$, the Case-2 and Case-3 radius/constant calibration, and the logarithmic
+final bounds. This is a bounded proof component, not completed spatial-moment asymptotics and not
+a generic homogeneous-kernel replacement for the canonical model.

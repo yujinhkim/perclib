@@ -2,19 +2,19 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-11-30T22:34:07.205010+00:00`. Schema: `1`. Source digest: `b4b686eef090d337f015f1c6dd387fab6244a95e3480fd6290a1254fc266c02a`.
+Generated: `2026-11-30T23:26:11.554744+00:00`. Schema: `1`. Source digest: `3efa4e49dcbd825dafd69f0eb2df4147e3c4be2647026a5839886dafd9e87e18`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
-| Production branch | `work/yujinhkim-critical-lrp-orchestration` |
-| Committed production revision | `4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d` |
-| Local source-only mirror | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` |
+| Production branch | `critical-lrp-1-formalization` |
+| Committed production revision | `babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b` |
+| Local source-only mirror | `babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `committed locally at 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d` |
+| Current integration batch | `committed locally at 152980b132fea1c2aff5b6236703dd8e04ed8797; mirror update pending` |
 | Current source validation | **passed_for_this_source_snapshot** |
-| Current research run | `smx3u4abc`: `running`, 3 working, 0 accepted, 5 awaiting verdict |
+| Current research run | `smx3u4abc`: `solved`, 0 working, 8 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
 
 ## Source-result ledger
@@ -26,10 +26,10 @@ The item-by-item ledger is [CRITICAL_LRP_COVERAGE.md](CRITICAL_LRP_COVERAGE.md).
 
 ## Build and proof checks
 
-* Import closure: exit **0**; ok: all 1623 modules of PercLib are in the import closure of PercLib.lean.
+* Import closure: exit **0**; ok: all 1631 modules of PercLib are in the import closure of PercLib.lean.
 * Latest build log reports success: **True**.
-* Latest axiom summary: `Production declarations: 27303 ; Nonstandard axioms: 0 ; sorryAx: 0`.
-* Latest Python summary: `Ran 70 tests in 41.948s ; OK`.
+* Latest axiom summary: `Source-only declarations: 27400 ; Nonstandard axioms: 0 ; sorryAx: 0`.
+* Latest Python summary: `Ran 70 tests in 47.577s`.
 * These log lines are historical unless `matches_current_source` is true in the JSON.
 * The old source-only cold build timed out after one hour; it is **not** a passing verification and is not being retried unchanged.
 
@@ -48,12 +48,6 @@ Previous run `smx3cyraz`: 3 accepted reports, solved. Its older delayed wake not
 
 Current participant directions (not accepted results):
 
-- Near-critical finite susceptibility
-- I.2.7 Gladkov inequality
-- Mixed-moment and spatial estimates
-- Canonical critical two-point estimates
-- Superprocess and excursion foundations
-- Near-critical comparison adapter
 
 Only a reviewed, independently rebuilt and integrated submission counts as a result.
 A swarm remaining within its own time/step budget is not a weekly-quota signal.
@@ -61,7 +55,7 @@ Quota status: No weekly quota meter is exposed by the available session tools. D
 
 ## Delivery and maintenance
 
-Production comparison commit 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d is local. Fetching that branch repeatedly reports branch_not_found; the subsequent ordinary, non-force push timed out without confirmation. The connection lists the commit on a branch but its tracking ref remains older, so GitHub delivery is UNVERIFIED. The older source-only mirror is not the latest checkpoint. No PR, main merge, force push or history rewrite was performed.
+The 75-statement HTML page is published on the source-only branch critical-lrp-1-formalization at babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b, independently fetched at the same hash. Subsequent proof inputs are being reviewed/validated locally before the next mirror update. Production GitHub publication via the workflow-containing branch was rejected; publication uses the established source-only route with no .github material.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:

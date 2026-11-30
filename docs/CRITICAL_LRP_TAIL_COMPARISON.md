@@ -170,3 +170,21 @@ finite product-model normalisation, exact cylinder mass, log-sum, and sharpened
 binary/generalised Pinsker inequalities. These are finite analytic ingredients
 for the relative-entropy proof, not a completed decision-tree revealment
 argument or the two-intensity comparison itself.
+
+## Actual source-model and mean-field adapters
+
+The subsequent `ClusterTailNorm` assembly proves the fixed-parameter comparison at the actual
+source model with its explicit origin row sum. `NearCriticalAdapters` then uses the already proved
+infinite-volume layer-cake and Markov facts to prove `twoIntensityTailComparisonFinite_at_source`.
+The unrestricted adapter still assumes finite susceptibility at every positive intensity; the
+critical-tail adapter needs only `K ≥ 0`, `β_c > 0` and the near-critical `SusceptibilityBound K`.
+Thus `exists_criticalVolumeTail_at_source` retains the mean-field bound, but no longer assumes the
+two-intensity comparison as a separate input. Its Case-3 corollary additionally retains finite
+cutoff second moments, not a general second-moment asymptotic.
+
+This supersedes the earlier statement that both named inputs remained hypotheses throughout. Only
+the mean-field bound and the other genuinely model-specific analytic inputs remain. A separate
+`NearCritical/AnalyticBound` module proves the scalar reciprocal-gap integration under its stated
+differential and triangle-envelope hypotheses; it does not prove those estimates at the actual
+lattice or convert an unproved finite upstream moment into a finite `ENNReal` value. Consult
+[the current comparison note](CRITICAL_LRP_STREAM_COMPARISON.md) for the exact exported premises.

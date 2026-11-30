@@ -75,3 +75,15 @@ Gladkov inequalities remain outside this module's scope.
 This work also does not complete I.4.9, sharpness, a finite-mean bootstrap at
 criticality, triangle finiteness, or the cutoff derivative. Extended-real
 mean bounds do not silently become statements of finite susceptibility.
+
+## Bounded final route assembly
+
+`Correlation/Gladkov/SquareAssembly` proves the final algebra of the native-law route
+decomposition. If `R_b` and `R_c` split the three-point probability in the displayed way, their
+squared masses have the two route bounds, and their masses are bounded by the appropriate two-
+point probabilities, then their sum obeys the exact factor 8. The ENNReal identity
+`(a+b)^2 ≤ 2(a^2+b^2)` includes infinite endpoints and a singleton example checks instantiation.
+
+The actual DFS routes, split, conditional decision-tree and vdBK inequalities, and the
+infinite-volume limiting step remain explicit hypotheses. This removes an algebraic proof step,
+not the substantive I.2.7 input; **I.2.7 is not upgraded to a source theorem**.
