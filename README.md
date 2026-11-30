@@ -259,7 +259,10 @@ It retains explicit padded prefixes and an adaptive example with normalized word
 conditional KL chain, canonical revealment budget, Borel event and critical-tail comparison remain
 open. The [faithful query-plan bridge](docs/CRITICAL_LRP_ADAPTIVE_PLAN.md) now identifies the exact
 finite-dimensional `klDiv` of the canonical answer law and discharges the finite-vertex conditional
-entropy budget; it does not supply the weighted-infinite-edge normalization or the tail comparison.
+entropy budget. It now also supplies freshness, canonical query-membership identities, a finite
+data-processing frontier, and an expected-queried-weight bound at finite depth on any countable
+vertex type; these do not supply canonical revealment normalization or the tail comparison. See
+[the finite-frontier note](docs/CRITICAL_LRP_FINITE_FRONTIER.md) for the orientation boundary.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

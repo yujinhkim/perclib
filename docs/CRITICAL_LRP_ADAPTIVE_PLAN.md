@@ -1,6 +1,6 @@
 # Canonical adaptive query plans and finite-dimensional KL
 
-`Analysis/DecisionTree/AdaptivePlan/{QueryPlan,CanonicalFibre,FiniteKL,Audit}` joins the
+`Analysis/DecisionTree/AdaptivePlan/{QueryPlan,CanonicalFibre,FiniteKL,Freshness,ExpectedWeight,Audit}` joins the
 finite-query-plan KL chain to the actual infinite-edge canonical product measure. It is a finite
 depth result, not the final two-intensity comparison or critical-volume tail.
 
@@ -44,8 +44,12 @@ arbitrary countable `V`, positive edge weights and positive intensities.
 On finite `V`, `klDiv_ans_le` instantiates the existing conditional entropy chain and Lemma 3.3
 without inserting another entropy estimate as a premise. It gives the source-oriented bound by
 $((β₂-β₁)^2/(2β₁))∑_e J_e\,\operatorname{rev}_{β₁}(e)$. This transports the established finite
-query-plan argument to the canonical answer law; `Fresh` is not unnecessarily inserted into the
-transport statement.
+query-plan argument to the canonical answer law. `Freshness` establishes the original freshness
+interface independently when a later fibre proof needs it. `klDiv_ans_le_expectedQueryWeight` also
+removes the finite-vertex restriction from the per-edge entropy step: on any countable `V`, it
+bounds the actual canonical answer-law KL by
+$((β₂-β₁)^2/(2β₁))\,∑_{i<n}\mathbb E_{eta_1}[J(T_i)]$, represented by a finite sum of answer-word
+masses times their next-query edge weights. It does not identify this with canonical revealment.
 
 ## Boundaries left open
 

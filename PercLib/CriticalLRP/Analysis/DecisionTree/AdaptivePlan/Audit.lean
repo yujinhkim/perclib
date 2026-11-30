@@ -1,6 +1,7 @@
 module
 
-public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.FiniteKL
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.Freshness
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.ExpectedWeight
 
 /-! # Focused API and axiom checks for the faithful adaptive-plan bridge -/
 
@@ -25,3 +26,7 @@ set_option linter.hashCommand false
 #print axioms LRP.AdaptivePlan.answerLaw_eq_diracSum
 #print axioms LRP.AdaptivePlan.klDiv_ans_eq_klPath
 #print axioms LRP.AdaptivePlan.klDiv_ans_le
+
+#print axioms LRP.AdaptivePlan.fresh_toQueryPlan
+#print axioms LRP.AdaptivePlan.mem_transcript_iff_exists_query
+#print axioms LRP.AdaptivePlan.klDiv_ans_le_expectedQueryWeight

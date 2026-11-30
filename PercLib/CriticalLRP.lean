@@ -628,6 +628,10 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.CanonicalFi
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.FiniteKL
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.Audit
 
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Frontier
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.Freshness
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.ExpectedWeight
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

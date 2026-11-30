@@ -99,3 +99,17 @@ and conditional Case-2/3 moment analyses are separate today; the model
 moment-to-tail application is not in production. The N1 normalization is a hard
 constraint on that assembly. Superprocess limits and full random-measure
 convergence remain distinct work and are not claimed here.
+
+## Decision-tree orientation finding, current finite-frontier layer
+
+The source proof of arXiv:2106.06400v3, Theorem 3.1 (3.5)–(3.7), fixes the input
+$D(P_{\beta_1}\Vert P_{\beta_2})$, not its reverse. Its first answer stream $X$ is sampled at
+$\beta_1$, and the conditional expectations are integrated at $\beta_1$. The older generic
+`twoIntensity_tail_le_sum` and related wrappers are written with a $\beta_2$-first logarithmic sum;
+they must not be relabeled as proof of the source's revealment-weighted budget. The two-point
+counterexample already documented in `SharpFiniteBox` shows the direction is material.
+
+The migrated finite-frontier package (`CRITICAL_LRP_FINITE_FRONTIER.md`) supplies finite support and
+event data processing in a separately stated $\beta_2$-first direction. That does not close this
+source gap. Per-edge estimates in both directions do not imply a transcript-level budget in both
+directions. The faithful adaptive-plan `klDiv_ans_eq_klPath` retains the source direction throughout.
