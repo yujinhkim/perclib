@@ -135,3 +135,43 @@ The independently rebuilt `IncidentSum.weightAtE_eq_tsum_mk` proves that the can
 weight is exactly $\sum'_x ENNReal.ofReal(J(s(v,x)))$, with one loop contribution. Its converse
 counting premise is reconstruction of the unordered pair by the endpoint maps, not symmetry alone.
 That closes the endpoint-convention ambiguity, not the model's summable real row-sum calculation.
+
+The subsequent `AdaptivePlan/NonnegKL` module discharges the separate positivity obstruction rather
+than weakening the model. It proves the exact zero set of a one-edge Bernoulli law, so zero-weight
+edges have the same conditional law at both intensities and vanish from the divergence bound. Its
+source-model application needs only nonnegative weights. Translation invariance passes the real
+summable incident total from the origin to every vertex without claiming this summability in
+general dimension. The concrete `W = sourceModelWitness 1` application proves summability and a
+positive incident total. Even here the result is a capped, finite-depth inequality, not an
+untruncated or critical-tail comparison.
+
+## Row summation and the charging/clipping boundaries
+
+The subsequent `Orchestration/SourceModelRowSum` derives summability of every source-model row
+from the actual fields of `SourceModelData`. It does not infer this from a cutoff calculation or a
+positive-loop kernel. Derivative decay is used only eventually, the non-integrable branch of Lean's
+integral convention is explicit, and the short-range antitonicity argument is confined to radii
+bounded away from zero. Translation produces one common nonnegative incident total, and
+`kernel_clusterTail_nonneg` instantiates the finite replay inequality without a separate
+summability premise. Its coefficient is model-dependent: the general theorem does not force the
+unit total used by the two-intensity paper, nor does it produce a critical mean or an infinite
+answer-stream bound.
+
+`ModelWitness/IncidentRowSum` evaluates the normalized power-law witness explicitly, with a
+positive lattice mass in every positive dimension. It is a model-specific evaluation, not a generic
+calculation of the coefficient in the general structure.
+
+The audited matching model in `Models/MatchingRevenue/Defs.lean` verifies unit incident total by
+exact computation. `SourceRevenue.revenue_bound_fails` then gives a non-repeating two-edge tree
+whose revealment is two while its cap-one tail product is one, at a real long-range law. Thus the
+source's inequality cannot be justified just by source-style normalization and non-repetition:
+framing matters, since queries must meet a discovered set bounded by the cap. The existing budget
+uses that charging condition and does not assert its deletion. This is consistent with Hutchcroft's
+proof of Theorem 1.3 (v3, after (3.9)): source normalization and structural exploratoriness are
+separate obligations.
+
+`UnboundedTail` correctly has `j ≤ min n |K| ↔ j ≤ |K|` only for `j ≤ n`. It removes this
+truncation on the revenue side and derives the capped answer stream's KL summability from
+nonnegative increments and the uniform revenue majorant. It keeps tail finiteness as a separate
+premise, does not call the supremum of capped KLs an infinite-exploration KL, and does not pretend
+that cap nesting is itself data processing. These are important limits on what has been proved.

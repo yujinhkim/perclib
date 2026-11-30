@@ -647,8 +647,14 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.BudgetFibre
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.AllTimeObstruction
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRev
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRevLE
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.NonnegKL
+public import PercLib.CriticalLRP.Orchestration.SourceModelRowSum
+public import PercLib.CriticalLRP.Orchestration.ModelWitness.IncidentRowSum
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.IncidentWeight
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.BudgetHorizon
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.UnboundedTail
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.CapNesting
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.SourceRevenue
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

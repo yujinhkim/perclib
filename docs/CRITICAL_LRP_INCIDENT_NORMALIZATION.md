@@ -31,8 +31,12 @@ example.
 Under nonnegativity, per-vertex summability and a common real incident total
 $\sum'_x J(s(v,x)) = A$, `weightAtE_lftSym_eq_ofReal` supplies the budget normalization
 `weightAtE = ENNReal.ofReal A`. The source-model wrapper uses the model's own nonnegativity. The
-budget and finite-replay KL wrappers preserve this conversion explicitly. These finite-replay
-wrappers retain `hJpos`, which cannot hold at the radial model's zero loop weight.
+budget and finite-replay KL wrappers preserve this conversion explicitly. The original
+finite-replay wrappers retain `hJpos`, which cannot hold at the radial model's zero loop weight.
+`AdaptivePlan/NonnegKL` supplies nonnegative-weight counterparts without this obstruction: zero-weight
+edges have the same conditional law at both intensities. The general argument requires summability
+at only one vertex, by translation invariance. A concrete one-dimensional witness proves that input
+and a positive total.
 
 `AdaptivePlan/KLRevLE.lean` contains the independently accepted lower-assumption budget layer.
 The abstract template requires a uniform upper bound only on discovered vertices, uniform variants

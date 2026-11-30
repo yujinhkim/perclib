@@ -256,8 +256,7 @@ The [replayed-history note](docs/CRITICAL_LRP_CLUSTER_REPLAY.md) proves exact ca
 state replay and nonrepetition, exact finite answer/history identities and canonical prefix masses,
 halting-domain counterexamples, and a measurable probability-valued adaptive answer-stream law.
 It retains explicit padded prefixes and an adaptive example with normalized word masses. The
-infinite-depth conditional KL chain, concrete incident-weight normalization and critical-tail
-comparison remain open. The [cluster-decision note](docs/CRITICAL_LRP_CLUSTER_DECISION.md) now
+complete infinite-stream comparison and the source's critical-tail theorem remain open. The [cluster-decision note](docs/CRITICAL_LRP_CLUSTER_DECISION.md) now
 identifies the normalized model's exact tail probability with the canonical cap-aware tree's
 halting probability and proves its finite simple-path witness representation. The [faithful query-plan bridge](docs/CRITICAL_LRP_ADAPTIVE_PLAN.md) now identifies the exact
 finite-dimensional `klDiv` of the canonical answer law and discharges the finite-vertex conditional
@@ -268,11 +267,17 @@ vertex type; these do not supply canonical revealment normalization or the tail 
 the depth-finite conditional chain and canonical charging, see
 [the adaptive KL note](docs/CRITICAL_LRP_ADAPTIVE_KL.md) and
 [the revealment charging note](docs/CRITICAL_LRP_REVEALMENT_CHARGING.md). Their replay-to-cluster
-application allows a uniform incident-weight upper bound, but the concrete normalized radial
-calculation is not instantiated. It also assumes strictly positive edge weights everywhere,
-including loops, whereas the paper's radial kernel vanishes on loops. The exact incident-pair
-conversion, its summability requirements, and this remaining positivity premise are documented in
-[the incident-normalization note](docs/CRITICAL_LRP_INCIDENT_NORMALIZATION.md).
+application now also has a nonnegative-weight form, so the radial kernel's zero loop weight is
+not an obstruction. `Orchestration/SourceModelRowSum` proves incident summability at every vertex
+for every source model, and hence the finite cluster-replay bound directly from the model fields.
+The explicit power-law witness also supplies a finite positive normalizing total. See
+[the incident-normalization note](docs/CRITICAL_LRP_INCIDENT_NORMALIZATION.md) and
+[the nonnegative KL note](docs/CRITICAL_LRP_NONNEGATIVE_KL.md) and
+[the source-model normalization note](docs/CRITICAL_LRP_SOURCE_MODEL_NORMALIZATION.md).
+Untruncated revenue and capped answer-stream summability are covered in
+[the untruncated-revenue note](docs/CRITICAL_LRP_UNBOUNDED_TAIL.md). These results do not identify
+a capped-model supremum with an infinite-exploration KL or discharge its finite lower-intensity
+cluster mean. The full comparison and the source's critical-tail theorem remain open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

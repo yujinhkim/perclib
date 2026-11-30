@@ -45,8 +45,10 @@ zero-mass/support analysis is part of the proof, not an asserted Boolean surject
 revealment, bounds `klStream` by that budget, and instantiates the result at the cluster replay
 tree. `AdaptivePlan/KLRevLE.lean` requires only a uniform incident-weight upper bound, and also
 supplies an incident-supremum form; the concrete radial normalization calculation remains open. The replay application assumes `hJpos : ∀ e, 0 < J e`. The paper's
-radial kernel is zero on loop pairs, so this is not yet an instantiation of its model; removing
-or localizing that positive-weight premise is a separate source-fidelity obligation.
+radial kernel is zero on loop pairs, so the original positive-weight theorem cannot be instantiated
+at its model. The subsequent `AdaptivePlan/NonnegKL` module removes that premise by computing the
+conditional law at a zero-weight edge. Its radial-model form and a concrete summable one-dimensional
+witness are documented in [the nonnegative KL note](CRITICAL_LRP_NONNEGATIVE_KL.md).
 
 `Revealment/BudgetFibre.lean` identifies both sides of the finite-word/per-edge bridge with the
 integral of the actual next-query weight. Dead and halted patterns contribute zero; freshness or
