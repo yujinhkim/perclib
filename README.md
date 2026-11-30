@@ -253,8 +253,11 @@ constructs a law at arbitrary edge type with an explicit nonhalting branch and c
 These are genuine new ingredients; their canonical compatibility, KL chain rules and application
 to the critical two-intensity comparison remain open.
 The [replayed-history note](docs/CRITICAL_LRP_CLUSTER_REPLAY.md) proves exact canonical
-state replay and nonrepetition, then constructs adaptive answers and computes the canonical mass of
-the first edge. This supports, but does not complete, the general prefix/KL assembly.
+state replay and nonrepetition, exact finite answer/history identities and canonical prefix masses,
+halting-domain counterexamples, and a measurable probability-valued adaptive answer-stream law.
+It retains explicit padded prefixes and an adaptive example with normalized word masses. The
+conditional KL chain, canonical revealment budget, Borel event and critical-tail comparison remain
+open.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

@@ -64,6 +64,18 @@ The reconstructed `AdaptiveSequence.seq` uses the next adaptive prefix to identi
 edge and bit; it does not force adaptive queries into a fixed enumeration. `seq_of_step_some` and
 `seq_of_step_none` give the two single-step cases.
 
-`OneStepMass` then computes the canonical mass of each possible first answer. This is a canonical
-product-measure witness extending the exact prefix laws, not a full proof of the remaining depth-k
-chain rule. See [the reconstruction note](CRITICAL_LRP_CLUSTER_REPLAY.md).
+`OneStepMass` then computes the canonical mass of each possible first answer. The subsequent
+`PrefixIdentity`, `PrefixLaw`, `AdaptiveStream`, and `AdaptiveCheck` modules extend this to exact
+answer/history event identities at each finite depth, canonical adaptive product masses, and total
+mass one for the adaptive example's answer-word partition.
+
+`ExactInterface`, `ExactPrefix`, and `ExactPrefixLaw` retain the independently checked padded-list
+formulation in the nested `AdaptiveSequence.ExactPrefix` namespace. `HaltingDomain` analyzes the
+first halt and proves the open-/closed-star distinction without assuming that finite discovered size
+forces termination. `StreamLaw` supplies the measurable `ℕ → Option Bool` pushforward probability
+law, exact lawful-prefix marginals and normalization over the $3^n$ coordinate cylinders. This is
+not an arbitrary-tree Boolean-word surjectivity claim or a separate projective-limit construction.
+
+These layers do not discharge the depth-$k$ conditional KL chain, infinite-time divergence passage,
+canonical revealment budget or ambient cluster-tail estimate. See
+[the reconstruction note](CRITICAL_LRP_CLUSTER_REPLAY.md).

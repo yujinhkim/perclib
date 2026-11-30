@@ -57,13 +57,47 @@ Here `natEdge(0,true)` is the first edge chosen by that adaptive tree. The singl
 proof of lawfulness and duplicate-freedom feeds the existing exact product-cylinder theorem. This
 is a real canonical product-measure instance, not a symbolic wrapper about boxed weights.
 
+## Exact finite prefixes and their probability law
+
+The continuing modules `PrefixIdentity`, `PrefixLaw`, `AdaptiveStream`, and `AdaptiveCheck` prove
+this bridge at every finite depth. Equal answer prefixes determine equal histories. Conversely,
+when the time-$k$ history has length $k$, equal histories determine the same answer prefix. For
+lawful `x`, the answer-prefix event equals the transcript event, so distinct queried edges give
+exactly the canonical product mass. This requires no finite-edge, finite-window, or halting premise.
+
+`ExactInterface`, `ExactPrefix`, and `ExactPrefixLaw` provide an independently proved per-step and
+list-valued interface in the nested namespace `AdaptiveSequence.ExactPrefix`. Its `ansPrefix_eq`
+equation maps the actual transcript to `some` answers and appends exactly the required `none`s after
+halting; padding arbitrary prefixes is neither needed nor asserted. Overlapping theorems are kept in
+separate intentional namespaces rather than colliding with the general prefix API.
+
+On the genuinely adaptive example, every answer word reconstructs a lawful, nonrepeating history.
+Its finite answer-word events have the resulting adaptive product masses, are pairwise disjoint,
+cover configuration space, and have total mass one.
+
+## Halting domain and measurable infinite answer stream
+
+`HaltingDomain` characterizes the first halting time `haltTime?`, the frozen transcript length
+$\\min(k,j)$, and finite-coordinate locality. It identifies replay-tree halting with the
+exploration's actual `Stalled` predicate. The open star eventually pauses; the closed star keeps
+querying fresh closed edges forever even though its root cluster is a singleton. A finite candidate
+cover does imply a halting bound, but no global halting claim is made. Its answer-specific additions
+live in `ClusterReplay.HaltingDomain.AdaptiveSequence` to distinguish them from the general API.
+
+`StreamLaw` defines the honest measurable map from configurations to `ℕ → Option Bool`, using a
+local discrete measurable structure on `Option Bool`, and its pushforward probability law under the
+canonical product measure. It computes precise finite-dimensional product masses on realized lawful
+histories and proves normalization over all $3^n$ coordinate patterns. Never-halting trees assign
+zero mass to every `none` pattern. Arbitrary-tree realizability of every Boolean word is not claimed.
+
 ## Remaining work
 
-The package does not yet prove the general finite-prefix identity at every depth or the adaptive
-KL chain rule. It does not construct a full divergence budget or prove the limit as the depth tends
-to infinity. It also does not identify every halting index with every possible adaptive rule, prove
-Borel-computability of the critical event, lift it to an infinite-volume two-intensity comparison,
-or supply `SusceptibilityBound` and a critical $n^{-1/2}$ volume tail.
+The package now proves the general finite-prefix identity at every depth, but not the adaptive KL
+chain rule or the averaging over previously revealed histories. It does not construct a full
+divergence budget or prove the limit as the depth tends to infinity. The pushforward stream law is
+not a separate projective-limit construction. It also does not establish a canonical revealment
+budget, prove Borel-computability of the critical event, lift the result to an infinite-volume
+two-intensity comparison, supply `SusceptibilityBound`, or prove a critical $n^{-1/2}$ volume tail.
 
 Those steps remain separate: combine the replay equivalence with adaptive product-fibre identities,
 then the resulting revealment charging and event assembly. The first canonical mass computation

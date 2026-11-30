@@ -612,6 +612,17 @@ public import PercLib.CriticalLRP.Tightness.I215
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.HDClosure.LargeDistance
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.RadialRegularity.CornerContinuity.Defs
 
+public import PercLib.CriticalLRP.Analysis.DecisionTree.PrefixIdentity
+public import PercLib.CriticalLRP.Analysis.DecisionTree.PrefixLaw
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptiveStream
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptiveCheck
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Audit
+public import PercLib.CriticalLRP.Analysis.DecisionTree.ExactInterface
+public import PercLib.CriticalLRP.Analysis.DecisionTree.ExactPrefix
+public import PercLib.CriticalLRP.Analysis.DecisionTree.ExactPrefixLaw
+public import PercLib.CriticalLRP.Analysis.DecisionTree.HaltingDomain
+public import PercLib.CriticalLRP.Analysis.DecisionTree.StreamLaw
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false
