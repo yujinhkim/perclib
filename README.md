@@ -252,6 +252,9 @@ and Tonelli identities, while the [generalized transcript note](docs/CRITICAL_LR
 constructs a law at arbitrary edge type with an explicit nonhalting branch and cap-obstruction.
 These are genuine new ingredients; their canonical compatibility, KL chain rules and application
 to the critical two-intensity comparison remain open.
+The [replayed-history note](docs/CRITICAL_LRP_CLUSTER_REPLAY.md) proves exact canonical
+state replay and nonrepetition, then constructs adaptive answers and computes the canonical mass of
+the first edge. This supports, but does not complete, the general prefix/KL assembly.
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

@@ -55,3 +55,15 @@ a critical volume tail or susceptibility bound. See
 [the cluster exploration](CRITICAL_LRP_INFINITE_EXPLORATION.md) and
 [the independent generalized transcript object](CRITICAL_LRP_INFINITE_TRANSCRIPT.md) for the
 other ingredients that remain to be joined.
+
+## Coordinator-constructed replay and first mass
+
+`Analysis/DecisionTree/{History,Replay,AnswerStream,OneStepMass}` now proves exact state replay
+between `LRP.Tree.DecisionTree` and `Inf.istate`, with freshness from the concrete next-edge rule.
+The reconstructed `AdaptiveSequence.seq` uses the next adaptive prefix to identify the selected
+edge and bit; it does not force adaptive queries into a fixed enumeration. `seq_of_step_some` and
+`seq_of_step_none` give the two single-step cases.
+
+`OneStepMass` then computes the canonical mass of each possible first answer. This is a canonical
+product-measure witness extending the exact prefix laws, not a full proof of the remaining depth-k
+chain rule. See [the reconstruction note](CRITICAL_LRP_CLUSTER_REPLAY.md).

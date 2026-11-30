@@ -600,6 +600,8 @@ public import PercLib.CriticalLRP.Analysis.RelativeEntropy.SharpFiniteBox
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.MonotoneFiniteBox
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Window.Bridge
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Window.Adaptive
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Replay
+public import PercLib.CriticalLRP.Analysis.DecisionTree.OneStepMass
 public import PercLib.CriticalLRP.Correlation.SixPoint.SevenPoint
 public import PercLib.CriticalLRP.Correlation.I411.RowSumCore
 public import PercLib.CriticalLRP.Correlation.I411.RowSum
