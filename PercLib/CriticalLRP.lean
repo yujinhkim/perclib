@@ -648,9 +648,11 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.AllTimeObstru
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRev
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRevLE
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.NonnegKL
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.AllTimeRevealment
 public import PercLib.CriticalLRP.Orchestration.SourceModelRowSum
 public import PercLib.CriticalLRP.Orchestration.ModelWitness.IncidentRowSum
 public import PercLib.CriticalLRP.Orchestration.SourceModelPositivity
+public import PercLib.CriticalLRP.Orchestration.SourceNormTransport
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.StreamKLLimit
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.IncidentWeight
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.BudgetHorizon
@@ -662,6 +664,9 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.BorelComputes.Unbounded
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.BernoulliPinsker
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.EventComparison
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.FiniteDepthComparison
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.SourceComparison
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.MeasurableOnlyFailure
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterTailNorm
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

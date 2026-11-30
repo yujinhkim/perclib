@@ -55,3 +55,16 @@ strictly positive, not merely nonnegative: eventual positivity of the radial pro
 lattice point carries positive weight. After division by this total, the row sum is exactly one.
 The division and rescaling identities are proved, but a full construction of every scaled model
 instance is a separate declaration, not inferred from scalar algebra alone.
+
+## Configuration-law transport and the model tail
+
+`Orchestration/SourceNormTransport` proves equality of actual long-range measures under the
+nonzero division normalization, including loop-zero kernels and the intensity-zero boundary
+checks. It does not claim that the source's special error function survives rescaling.
+
+`ClusterTailNorm.theorem13_tail_comparison_at_source` combines the all-time revealment bound with
+this model's explicit origin row sum. Its premises are the source data, positive ordered
+intensities and $1\le n$; the coefficient is the unnormalised $4A/\beta_1$ rather than the unit-
+normalized $4/\beta_1$. This does not supply a finite lower-intensity susceptibility or the
+critical tail. The layer-cake and Markov estimates needed for that application remain explicit
+inputs of the subsequent susceptibility corollary.

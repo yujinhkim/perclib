@@ -306,3 +306,7 @@ has passed. The current ledger records 20 FULL, 43 PARTIAL, and 12 NOT FORMALIZE
 items. The change also corrects the former I.4.12 classification: the repaired
 `disjSet` theorem is not the source `apartSet` statement.
 See also [the infinite answer-stream comparison note](docs/CRITICAL_LRP_STREAM_COMPARISON.md).
+The latest assembly adds the all-time revealed-weight conversion, the general two-intensity
+comparison on computed answer-stream events, configuration-law rescaling, and a fixed-parameter
+source-model cluster-tail comparison whose common incident total is proved. The critical-tail
+and near-critical first-moment claims remain open.

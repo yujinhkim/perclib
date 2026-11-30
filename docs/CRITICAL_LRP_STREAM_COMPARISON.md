@@ -39,7 +39,34 @@ that total produces incident sum one. It also proves the corresponding rescaling
 open probabilities, revealment-weight constants, and the coefficient in the application. No claim
 that every small-radius off-diagonal weight is positive is made.
 
-## Still distinct from event comparison
+## General comparison and the source-model tail
+
+`AdaptivePlan/AllTimeRevealment` now identifies the all-time revealed weight with the supremum of
+its finite-horizon versions, using monotone unions and the nonnegative edge-weight KL chain. It
+does this without imposing a uniform halting time or silently interchanging two unrelated suprema.
+`AdaptivePlan/SourceComparison` combines this with the genuine infinite-stream KL bound and
+generalized Pinsker. In particular, `source_event_comparison` proves display (3.1) for every
+measurable event on the ternary answer stream, with the real positive intensities ordered as in
+the source and the exact coefficient; `source_event_comparison_min` gives the two-order form.
+`MeasurableOnlyFailure` records why this cannot be promoted to an arbitrary measurable
+configuration-space event.
+
+`Orchestration/SourceNormTransport` upgrades the scalar rescaling calculations to an equality of
+the actual configuration-space laws. It proves that the map $(\beta,J)\mapsto(c\beta,J/c)$, for
+$c>0$ and nonnegative $J$, leaves the law fixed, with event and integral corollaries. It does not
+claim that the rescaled profile retains the source's particular error-function shape.
+
+`CriticalVolumeTail/ClusterTailNorm` supplies the explicit cap-$n$ cluster charge and the real
+arithmetic giving
+$$P_{\beta_2}(|K_0|\ge n)\le 2P_{\beta_1}(|K_0|\ge n)+
+\frac{4A}{\beta_1}(\beta_2-\beta_1)^2\sum_{k=1}^nP_{\beta_1}(|K_0|\ge k),$$
+not merely a quadratic event estimate. Its `theorem13_tail_comparison_at_source` discharges the
+incident-total premise from `SourceModelRowSum`: $A=\sum'_x M.\mathrm{kernel}\,s(0,x)$ for an arbitrary `SourceModelData`.
+Thus the **fixed-parameter, unnormalised** two-intensity cluster-tail comparison is no longer an
+abstract KL-chain wrapper, and no extra one-arm summability or common-total hypothesis is
+introduced.
+
+## Still distinct from the near-critical conclusions
 
 The uncapped revealed-weight series can be `⊤`. That trivial extended-right-hand-side case needs
 to be separated from a finite revealed-weight computation, not discarded. Finite-row weights do
@@ -49,8 +76,10 @@ of two model-event probabilities still needs the correct conversion of all-time 
 the appropriate bound, with units and denominator conventions explicit.
 
 The source's original general-infinite result uses a changed normalization, a Borel-computed
-cluster event, and a finite cap on explored vertices. These structural items are now available.
+cluster event, and a finite cap on explored vertices. These structural items are now available,
+and the two-intensity inequalities above preserve both their carriers and normalization factors.
 The following theorem is **not** claimed here: a complete near-critical susceptibility bound, a
 critical-volume $n^{-1/2}$ law, or an unconditioned finite first moment at the lower intensity.
-The next assembly work has to use the finite revealed-weight cases without smuggling in those
-missing probabilistic inputs.
+The susceptibility corollary retains its layer-cake and Markov inputs explicitly; deriving them
+from an actual subcritical or near-critical first-moment estimate remains the next probabilistic
+step.

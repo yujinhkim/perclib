@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T03:37:00.906245+00:00",
+  "generated_at": "2026-11-30T22:34:07.205010+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "work/yujinhkim-critical-lrp-orchestration",
-    "production_head": "702a43e792bf5dc3e29f98ed80d172132cae9dfb",
+    "production_head": "4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
     "mirror_branch": "work/yujinhkim-critical-lrp-orchestration-source-only",
-    "mirror_head": "7ded230c8b47b992aa65625c1b50ca7f52db3947",
-    "source_remote_refread_tip": "7ded230c8b47b992aa65625c1b50ca7f52db3947",
+    "mirror_head": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
+    "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The source-only GitHub branch has been pushed and fetched back at 401dba0907e730ceb009274eb1b48cf8b70848ab. All 36 files match the validated production commit. No workflow edit, force-push, history rewrite or pull request was used.",
+    "publication": "Production comparison commit 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d is local. Fetching that branch repeatedly reports branch_not_found; the subsequent ordinary, non-force push timed out without confirmation. The connection lists the commit on a branch but its tracking ref remains older, so GitHub delivery is UNVERIFIED. The older source-only mirror is not the latest checkpoint. No PR, main merge, force push or history rewrite was performed.",
     "preexisting_workflow_edit_unowned": true,
-    "source_digest": "6efe077db4974d73529de88f42a61a0fecd810cd62d91902e1a8d4e11f7280a0",
-    "coverage_digest": "950d426eddddd5d075738c4094fe570cdf1fe22d7f0c7ac5c50eda543e94ba3f"
+    "source_digest": "b4b686eef090d337f015f1c6dd387fab6244a95e3480fd6290a1254fc266c02a",
+    "coverage_digest": "e85c8415397b698a88aedb9bf4c604fddbcf93b74b77572dcf5127ebff4dd9df"
   },
   "source_ledger": {
     "total": 75,
@@ -26,93 +26,92 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-11-28T03:35:11.464217+00:00",
-      "base_commit_before_integration": "702a43e792bf5dc3e29f98ed80d172132cae9dfb",
-      "source_digest": "6efe077db4974d73529de88f42a61a0fecd810cd62d91902e1a8d4e11f7280a0",
-      "working_tree_sources_equal_staged": true,
+      "verified_at": "2026-11-30T22:12:15.321393+00:00",
+      "production_commit": "4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
+      "source_digest": "b4b686eef090d337f015f1c6dd387fab6244a95e3480fd6290a1254fc266c02a",
       "status": "passed",
-      "scope": "both I.2.15 median clauses and bounded HubOne calculations; no certified sixth-moment cover",
-      "direct_strict_modules": 2,
+      "scope": "Fixed-parameter all-time comparison and source-model cluster-tail assembly. Near-critical susceptibility and the paper as a whole remain open.",
       "checks": [
-        "lake build --wfail",
-        "whole-production axiom audit",
-        "all Python tests",
-        "all integrity guards",
-        "1499-module import closure",
-        "two direct strict elaborations"
-      ]
+        "lake build --wfail (current-build.log)",
+        "Whole package axiom audit; zero nonstandard axioms and zero sorryAx",
+        "70 independently completed Python tests in 41.948s, job jmx3fw3u5 exit 0 (tests-verbose.log)",
+        "Import closure, semantic closure/frozen-anchor guard, and source restitution (current-guards.log)",
+        "The aggregate five-minute validation job timed out during tests; later results are separate completed checks, not a claim that the aggregate script exited zero."
+      ],
+      "commit_scope": "proof and integration checkpoint 4e13b883; dashboard and ledger edits are subsequently generated from the current working tree",
+      "paper_fully_formalized": false,
+      "publication": "UNVERIFIED: branch_not_found on fetch, subsequent ordinary push timed out without confirmation. No PR, main merge or force push."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1503,
+    "lean_files_in_source_digest": 1627,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1499 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1623 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 23850",
+      "Production declarations: 27303",
       "Nonstandard axioms: 0",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 68 tests in 49.147s",
+      "Ran 70 tests in 41.948s",
       "OK"
     ],
     "guards_tail": [
+      "theorem_I_1_15_v1: 44 semantic source files pinned",
       "theorem_I_1_6_v1: 44 semantic source files pinned",
       "SEMANTIC-CLOSURE + FROZEN-ANCHOR GUARD OK",
-      "SOURCE-RESTITUTION GUARD OK: 2838 math annotations, 287 inequality annotations, pinned hashes and locator schema verified",
-      "ok: all 1499 modules of PercLib are in the import closure of PercLib.lean"
+      "SOURCE-RESTITUTION GUARD OK: 2838 math annotations, 287 inequality annotations, pinned hashes and locator schema verified"
     ],
     "distinction": "The logs and marker must match the current Lean digest before their passing status is applied to this working tree."
   },
   "activity": {
     "current_run": {
-      "id": "smwzuf8hm",
+      "id": "smx3u4abc",
       "state": "running",
-      "working": 5,
+      "working": 3,
       "accepted": 0,
-      "pending_verdicts": 1,
+      "pending_verdicts": 5,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "member_step_limit": 180,
+      "run_minutes": 720,
       "topics": [
-        "Full labelled-tree/BK sixth mixed moment",
-        "Moment asymptotics to weak convergence",
-        "Case-1 hydrodynamic condition",
-        "Gladkov inequality I.2.7",
-        "Four-point square inequality I.5.10",
-        "Critical-tail differential comparisons"
+        "Near-critical finite susceptibility",
+        "I.2.7 Gladkov inequality",
+        "Mixed-moment and spatial estimates",
+        "Canonical critical two-point estimates",
+        "Superprocess and excursion foundations",
+        "Near-critical comparison adapter"
       ],
-      "accepted_packets": [],
-      "submitted_for_review": [
-        "Two-intensity critical-tail reduction and Case-3 moment-gap consequence"
-      ],
-      "revisions_returned": [
-        "Earlier SixCoverOne was accepted only as an evaluation, not as a certified cover.",
-        "Uncut median was supplied only after explicitly rejecting the cutoff-only report."
-      ]
+      "scope": "Eight independently checked directions. Five submissions are awaiting coordinator review; no statement classification is changed merely by submission."
     },
     "previous_run": {
-      "id": "smwzt36y2",
+      "id": "smx3cyraz",
       "state": "solved",
-      "accepted": 8,
+      "accepted": 3,
       "pending_verdicts": 0,
-      "scope": "Bounded supporting and conditional packets, not completion of the main source gaps."
+      "scope": "All-time revealment, general computed-event comparison and configuration-law rescaling. A later local cluster-tail checkpoint assembled the source-model application."
     },
     "integration": {
-      "state": "validated, ready to commit",
-      "batch": "cutoff and uncut I.2.15 medians plus bounded single-branch evaluation and fully collapsed algebra",
-      "full_build_job": "jmwzuna8z",
-      "detail": "Full validation of the 11-file snapshot passed: 23850 declarations, zero nonstandard axioms, zero sorryAx, 68 Python tests, all guards, 1499-module import closure and two direct strict elaborations."
+      "state": "committed locally at 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
+      "production_commit": "4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d",
+      "detail": "Proof checkpoint 4e13b883 is committed locally. A reproducible 75-statement HTML tracker and generator are being committed alongside source-locator corrections and this activity snapshot. GitHub publication is attempted on a dedicated tracker branch.",
+      "axioms": {
+        "nonstandard": 0,
+        "sorryAx": 0
+      }
     },
-    "delivery_note": "The source-only GitHub branch has been pushed and fetched back at 401dba0907e730ceb009274eb1b48cf8b70848ab. All 36 files match the validated production commit. No workflow edit, force-push, history rewrite or pull request was used.",
+    "delivery_note": "Production comparison commit 4e13b88363d3e7a1c9bbe36ca56c068c8340aa9d is local. Fetching that branch repeatedly reports branch_not_found; the subsequent ordinary, non-force push timed out without confirmation. The connection lists the commit on a branch but its tracking ref remains older, so GitHub delivery is UNVERIFIED. The older source-only mirror is not the latest checkpoint. No PR, main merge, force push or history rewrite was performed.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "I.4.16: full tree/BK proof of the generalized mixed moments, notably CaseTwo.SixthMomentMixed; the collapsed two-hub route is refuted.",
-      "Cited critical volume tail: differential/triangle comparison and the two-intensity or uncut comparison, not merely a cutoff equivalence.",
-      "Nontrivial canonical critical two-point estimates, with a large-distance rather than literal unit-distance HD(3) reading.",
-      "Case-1 hHlog, Case-2 positivity and sixth-moment inputs; avoid leaking Case-3 hypotheses.",
-      "Off-diagonal HasCovBound; a uniform covariance bound does not supply the weighted star.",
-      "Actual first-order tail applications through I.3.2 and the superprocess statements; compilation and local ODE wrappers do not close these."
+      "Finite lower-intensity susceptibility at the near-critical parameters, including the layer-cake and Markov inputs needed to turn the newly proved two-intensity comparison into a near-critical volume-tail estimate. Zero infinite-cluster probability alone does not imply finite mean.",
+      "Canonical high-dimensional sharpness and critical two-point estimates needed for Theorem I.1.15, rather than only high-temperature or conditional first-moment interfaces.",
+      "Case-specific moment asymptotics and their jointly satisfiable model inputs for I.4.15; the new two-intensity component does not supply these inputs.",
+      "General labelled-tree/BK and event-cover work for the remaining mixed moments in I.4.16, especially the incomplete k=2 and general-p cases.",
+      "The stated Gladkov inequality I.2.7, and the superprocess, canonical excursion-measure and weak-limit constructions in I.1.9 and I.1.17.",
+      "A complete review of the remaining source statements and model hypotheses. The ledger classifications and clean compilation do not themselves establish coverage of all 104 pages."
     ]
   },
   "maintenance": {
