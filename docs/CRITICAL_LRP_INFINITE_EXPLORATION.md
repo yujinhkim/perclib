@@ -53,5 +53,10 @@ product-prefix law and with its generalized (possibly nonhalting) transcript. Se
 [the generalized transcript note](CRITICAL_LRP_INFINITE_TRANSCRIPT.md), and
 [the infinite revealment budget](CRITICAL_LRP_INFINITE_REVEALMENT.md).
 
-This module is combinatorial. It does not prove a full canonical probability estimate, a Borel
-computability statement, susceptibility finiteness, or the critical volume tail.
+This module is combinatorial. It does not itself prove a full canonical probability estimate,
+susceptibility finiteness, or the critical volume tail.
+
+The later [canonical cluster-decision layer](CRITICAL_LRP_CLUSTER_DECISION.md) now identifies the
+normalized model tail with the halting probability of this exact exploration, and gives finite
+simple-path witnesses of the event. Stopping-time conditioning and revealment-normalized entropy
+estimates remain separate; those later results do not reverse the closed-star counterexample.

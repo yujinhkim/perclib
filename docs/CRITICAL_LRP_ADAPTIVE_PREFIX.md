@@ -81,3 +81,10 @@ passage, canonical revealment budget or ambient cluster-tail estimate. The subse
 [query-plan bridge](CRITICAL_LRP_ADAPTIVE_PLAN.md) supplies the exact finite-dimensional canonical
 KL identity and its finite-vertex bound. It leaves the weighted-infinite-edge budget and all later
 critical comparison steps open. See [the reconstruction note](CRITICAL_LRP_CLUSTER_REPLAY.md).
+
+## Canonical cluster-event compatibility
+
+The later [cluster-decision layer](CRITICAL_LRP_CLUSTER_DECISION.md) identifies the actual model
+tail `M.lawTailAt β n` with the canonical replay tree's halting probability and constructs finite
+simple open-path witnesses for it. This closes the event/decreteness problem, but does not replace
+the remaining stopping-time conditioning, revealment budget or entropy comparison.

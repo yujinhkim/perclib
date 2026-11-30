@@ -256,8 +256,10 @@ The [replayed-history note](docs/CRITICAL_LRP_CLUSTER_REPLAY.md) proves exact ca
 state replay and nonrepetition, exact finite answer/history identities and canonical prefix masses,
 halting-domain counterexamples, and a measurable probability-valued adaptive answer-stream law.
 It retains explicit padded prefixes and an adaptive example with normalized word masses. The
-conditional KL chain, canonical revealment budget, Borel event and critical-tail comparison remain
-open. The [faithful query-plan bridge](docs/CRITICAL_LRP_ADAPTIVE_PLAN.md) now identifies the exact
+conditional KL chain on arbitrary stopped histories, canonical revealment budget and critical-tail
+comparison remain open. The [cluster-decision note](docs/CRITICAL_LRP_CLUSTER_DECISION.md) now
+identifies the normalized model's exact tail probability with the canonical cap-aware tree's
+halting probability and proves its finite simple-path witness representation. The [faithful query-plan bridge](docs/CRITICAL_LRP_ADAPTIVE_PLAN.md) now identifies the exact
 finite-dimensional `klDiv` of the canonical answer law and discharges the finite-vertex conditional
 entropy budget. It now also supplies freshness, canonical query-membership identities, a finite
 data-processing frontier, and an expected-queried-weight bound at finite depth on any countable
