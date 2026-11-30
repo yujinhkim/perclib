@@ -256,7 +256,7 @@ The [replayed-history note](docs/CRITICAL_LRP_CLUSTER_REPLAY.md) proves exact ca
 state replay and nonrepetition, exact finite answer/history identities and canonical prefix masses,
 halting-domain counterexamples, and a measurable probability-valued adaptive answer-stream law.
 It retains explicit padded prefixes and an adaptive example with normalized word masses. The
-conditional KL chain on arbitrary stopped histories, canonical revealment budget and critical-tail
+infinite-depth conditional KL chain, concrete incident-weight normalization and critical-tail
 comparison remain open. The [cluster-decision note](docs/CRITICAL_LRP_CLUSTER_DECISION.md) now
 identifies the normalized model's exact tail probability with the canonical cap-aware tree's
 halting probability and proves its finite simple-path witness representation. The [faithful query-plan bridge](docs/CRITICAL_LRP_ADAPTIVE_PLAN.md) now identifies the exact
@@ -264,7 +264,15 @@ finite-dimensional `klDiv` of the canonical answer law and discharges the finite
 entropy budget. It now also supplies freshness, canonical query-membership identities, a finite
 data-processing frontier, and an expected-queried-weight bound at finite depth on any countable
 vertex type; these do not supply canonical revealment normalization or the tail comparison. See
-[the finite-frontier note](docs/CRITICAL_LRP_FINITE_FRONTIER.md) for the orientation boundary.
+[the finite-frontier note](docs/CRITICAL_LRP_FINITE_FRONTIER.md) for the orientation boundary. For
+the depth-finite conditional chain and canonical charging, see
+[the adaptive KL note](docs/CRITICAL_LRP_ADAPTIVE_KL.md) and
+[the revealment charging note](docs/CRITICAL_LRP_REVEALMENT_CHARGING.md). Their replay-to-cluster
+application allows a uniform incident-weight upper bound, but the concrete normalized radial
+calculation is not instantiated. It also assumes strictly positive edge weights everywhere,
+including loops, whereas the paper's radial kernel vanishes on loops. The exact incident-pair
+conversion, its summability requirements, and this remaining positivity premise are documented in
+[the incident-normalization note](docs/CRITICAL_LRP_INCIDENT_NORMALIZATION.md).
 `Correlation/I411/RowSum` proves the I.4.11 summation step, including its
 countable extended-real form; its [row-sum note](docs/CRITICAL_LRP_I411_ROW_SUM.md)
 keeps the two-copy numerator gap explicit as remaining work.

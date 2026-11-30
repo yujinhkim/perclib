@@ -52,9 +52,10 @@ This layer closes the canonical cluster-event computation/measurability problem:
 tail probability is the canonical decision tree's halting probability. It also supplies finite
 open-path witnesses instead of relying only on a global cardinality measurability assertion.
 
-It does **not** identify the halting time's distribution, condition the canonical transcript law
-on halting, prove the stopped-prefix conditional KL chain, normalize revealment-weighted expected
-query weight, or establish the canonical one-arm bound. Nor does it prove the source-orientation
-infinite-depth KL budget, ambient-window `hEv`/`hChi`/`hwin` premises, susceptibility bound,
-infinite-volume two-intensity comparison, or the critical $n^{-1/2}$ tail. Those remain the next
-mathematical steps, beyond this event/decision-tree package.
+It does **not** identify the halting time's distribution or condition the canonical transcript law
+on halting. The subsequent adaptive KL layer proves the stopped-prefix conditional KL chain and
+converts its finite-depth query budget into canonical revealment; its cluster replay application
+still requires incident-weight normalization. See [the adaptive KL note](CRITICAL_LRP_ADAPTIVE_KL.md)
+and [the revealment charging note](CRITICAL_LRP_REVEALMENT_CHARGING.md). The source-orientation
+infinite-depth KL bound, ambient-window `hEv`/`hChi`/`hwin` premises, susceptibility bound,
+infinite-volume two-intensity comparison, and critical $n^{-1/2}$ tail remain unproved.

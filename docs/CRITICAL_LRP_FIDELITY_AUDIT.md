@@ -113,3 +113,25 @@ The migrated finite-frontier package (`CRITICAL_LRP_FINITE_FRONTIER.md`) supplie
 event data processing in a separately stated $\beta_2$-first direction. That does not close this
 source gap. Per-edge estimates in both directions do not imply a transcript-level budget in both
 directions. The faithful adaptive-plan `klDiv_ans_eq_klPath` retains the source direction throughout.
+
+## Finite word-to-revealment audit
+
+The subsequent finite word-to-revealment bridge is an integral identity. `ofReal_sum_nextWeight`
+identifies the canonical answer-fibre masses with the queried-edge step events under the same
+`longRangeMeasure`, respecting the halted/dead `Option` semantics. With nonrepetition, this becomes
+`ofReal_budget_eq_tsum_revSet`. `ofReal_klStream_le_revealment` preserves the source orientation
+$D(P_{\beta_1}\Vert P_{\beta_2})$ throughout. These conventions were checked directly in the
+new declarations; the axiom checks establish proof status, not source fidelity.
+
+Two premises must not be hidden in the claimed scope. The replay-to-cluster-tail consumer requires
+uniform `weightAtE = A`, and its positive-weight premise `hJpos : ∀ e, 0 < J e` includes loop
+pairs. `SourceNormData.radialSym` sets those weights to zero, so the present theorem does not
+instantiate the paper's radial model. The positivity premise must be removed or localized to
+actually queried nonzero edges before claiming that application; this is not repaired by the fact
+that the abstract witness admits strictly positive kernels. The all-time conversion also retains
+real summability, with an explicit counterexample rather than an unjustified conclusion.
+
+The independently rebuilt `IncidentSum.weightAtE_eq_tsum_mk` proves that the canonical endpoint
+weight is exactly $\sum'_x ENNReal.ofReal(J(s(v,x)))$, with one loop contribution. Its converse
+counting premise is reconstruction of the unordered pair by the endpoint maps, not symmetry alone.
+That closes the endpoint-convention ambiguity, not the model's summable real row-sum calculation.

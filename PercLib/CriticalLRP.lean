@@ -640,6 +640,15 @@ public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Witness
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Stages
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Audit
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.StreamKL
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.Charge
+public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.RevealmentBound
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.BudgetFibre
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.AllTimeObstruction
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRev
+public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRevLE
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.IncidentWeight
+public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.BudgetHorizon
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false
