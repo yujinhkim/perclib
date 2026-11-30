@@ -175,3 +175,25 @@ truncation on the revenue side and derives the capped answer stream's KL summabi
 nonnegative increments and the uniform revenue majorant. It keeps tail finiteness as a separate
 premise, does not call the supremum of capped KLs an infinite-exploration KL, and does not pretend
 that cap nesting is itself data processing. These are important limits on what has been proved.
+## Infinite answer-stream and event-coding audit
+
+`BorelComputes` is a genuine event-level bridge: halting occurs exactly when the ternary answer
+stream contains `none`, and the countable union of these cylinder events pulls back along the
+already measurable stream map. This supplies the Borel-computability condition, not merely a finite
+prefix approximation. The late-open-star example rules out a uniform finite-depth replacement.
+
+`StreamKLLimit` uses a nontrivial conversion of finite ratio-density integrals into `klStream`,
+including the zero-reference-weight cases, then applies the accepted projective marginal theorem to
+the actual full `streamLaw`. In particular, it does not define the infinite divergence by copying a
+finite tsum, and nonnegative weights are admitted. No event probability comparison is inferred
+from this alone.
+
+`EventComparison.abs_sub_le_of_klDiv_le` establishes the source's exact two-point Pinsker bound
+with the maximum event probability, using the complement for the other probabilistic orientation.
+The `Q(s)=0` and `Q(sᶜ)=0` branches use support from finite divergence, not an invented
+positive-weight assumption.
+
+The remaining distinction is finite versus infinite **revealed weight**, which is not the same as
+finite versus infinite index in an entropy series. A general comparison with finite revealed weight
+must convert that bound into a real bound on finite prefixes; infinite revealed weight is a
+separate extended-right-hand-side case. Event and model instantiation must retain this separation.

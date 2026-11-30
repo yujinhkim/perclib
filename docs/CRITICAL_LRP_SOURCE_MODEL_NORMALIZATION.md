@@ -48,3 +48,10 @@ mean, identify a cap-supremum with an infinite-exploration KL, or prove the sour
 critical comparison and $n^{-1/2}$ tail. Nor do they calibrate every general incident total to the
 source's unit normalization; such a calibration needs either an explicit value or an admitted and
 verified rescaling.
+## Positivity and unit normalization
+
+`Orchestration/SourceModelPositivity` subsequently proves that the common incident total is
+strictly positive, not merely nonnegative: eventual positivity of the radial profile implies some
+lattice point carries positive weight. After division by this total, the row sum is exactly one.
+The division and rescaling identities are proved, but a full construction of every scaled model
+instance is a separate declaration, not inferred from scalar algebra alone.
