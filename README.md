@@ -302,7 +302,7 @@ sixth mixed tree/BK inequality, the critical tail, or the canonical-model
 inputs.
 
 No claim is made here that continuation-branch CI or every open source lemma
-has passed. The current ledger records 20 FULL, 49 PARTIAL, and 6 NOT FORMALIZED numbered
+has passed. The current ledger records 22 FULL, 47 PARTIAL, and 6 NOT FORMALIZED numbered
 items. The change also corrects the former I.4.12 classification: the repaired
 `disjSet` theorem is not the source `apartSet` statement.
 See also [the infinite answer-stream comparison note](docs/CRITICAL_LRP_STREAM_COMPARISON.md).
@@ -310,3 +310,12 @@ The latest assembly adds the all-time revealed-weight conversion, the general tw
 comparison on computed answer-stream events, configuration-law rescaling, and a fixed-parameter
 source-model cluster-tail comparison whose common incident total is proved. The critical-tail
 and near-critical first-moment claims remain open.
+
+The [smx57g043 packet note](docs/CRITICAL_LRP_SMX57G043.md) records stable
+exponential-time stopped densities, positive-definite covariance transport,
+positive-time `PiLam` AC/RN and genuine L1 estimates, conditional kernel/Tonelli
+mixtures, isotropic heat spatial derivatives, a general shared-tree vdBK
+component, the mixed-sixth `j=0,i=4` class, and conditional Case-2 first-moment
+asymptotics. These do not establish canonical covariance identification, càdlàg
+processes, the full four-point inequality, all mixed-sixth classes, unconditional
+Case-2 sharpness, or the six remaining NOT FORMALIZED statements.
