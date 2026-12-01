@@ -110,8 +110,15 @@ to get the same eventual estimate for the second literal triangle.
 
 This still does not complete Lemma I.5.12. The conditional `d>8` limit and
 the conditional Case-3 two-window/two-triangle comparison above are proved,
-but dimensions seven and eight retain their radius/first-moment assembly.
-The canonical `hHD` and Proposition I.4.2 inputs remain open in every regime.
+Subsequent `Case2Seven` proves the eventual $r^{M.\alpha/2}$ bound for both
+triangles at dimension seven under the standalone second-HD disjunct (the actual
+power-law estimate), explicit $2\le M.\alpha$, positive $\beta_c$ and the normalized
+cutoff first-moment limit. `EightCompatible` uses $R=2r$ for $\alpha\le2$ and the
+previous optimized radius for $\alpha\ge2$, giving both triangles an explicit
+logarithmic bound for every positive $\alpha$ after taking a common upper
+constant. All Case-2 dimensions are therefore covered under their declared
+inputs. The canonical `hHD` and Proposition I.4.2 inputs remain open in every
+regime, so no unconditional lattice theorem is inferred. The canonical `hHD` and Proposition I.4.2 inputs remain open in every regime.
 
 
 `Analysis/GyrationMoments/WeightedTriangle/Shifted/Basic` subsequently defines

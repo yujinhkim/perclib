@@ -18,9 +18,15 @@ record.
 I.2.8 consumers. Root independence remains an explicit hypothesis in the
 abstract statement, and the cutoff specialization uses its established
 translation-invariance construction. No moment-finiteness inference is made.
-The general construction does not by itself identify an arbitrary transitive
-graph with the present native root-independence interface, so this does not
-substitute for a source-domain audit of the full transitive-graph I.2.8 claim.
+`Correlation/Gladkov/InfiniteTransitive.lean` now supplies exactly that bridge:
+product-law invariance under profile-preserving permutations and existing
+native transport yield root independence. The resulting
+`mixed_moment_le_of_gladkov_native_of_transitive` and
+`mixed_moment_le_of_gladkov_intensityProfile_of_transitive` complete I.2.8
+on the repository's countable weighted/transitive native interface. The latter
+retains arbitrary finite nonnegative `J`, `β : ℝ≥0`, all finite windows and the
+source's `2^(3/2)` prefactor; no added finiteness or root-independence premise
+survives.
 
 ## Main statement
 

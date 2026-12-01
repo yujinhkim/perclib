@@ -69,7 +69,18 @@ The Case-2 radius package still admits `2 ≤ α` explicitly. It does not decide
 `0<α<2` or global small-radius support for the eventual asymptotics. The
 separate `GtEightLimit` module instead closes the `d>8` far term at `R→∞`,
 under the explicit HD and normalized first-moment asymptotic inputs; it does
-not discharge those hypotheses. The separate `Case3/Unification` package
+not discharge those hypotheses.
+
+`Case2Seven` supplies the eventual d=7 power bound for both exact triangles
+under the standalone power-law `Case2HD`, explicit $2\le\alpha$ and the standard
+first-moment limit. `EightCompatible` supplies the d=8 logarithmic bound
+for all $\alpha>0$: at $\alpha\le2$ it uses $R=2r$, not the earlier
+$2*r^{\alpha/2}$ optimizer, while $\alpha\ge2$ retains that optimizer. Only after proving
+both branches is a common constant taken. HD and normalized first-moment inputs
+remain explicit; no canonical source input or small-radius global asymptotic is
+asserted.
+
+The separate `Case3/Unification` package
 now combines the literal source window with its enlarged near radius and the
 annulus, using the explicit factor `1+(q+2)^2`, and then optimizes the two near
 pieces jointly. The literal and compatible radius restrictions remain visible,

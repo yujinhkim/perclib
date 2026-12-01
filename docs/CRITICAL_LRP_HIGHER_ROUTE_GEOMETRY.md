@@ -25,7 +25,34 @@ where `P(ay,az)` denotes the probability of the *joint* event, not its
 factorization into independent arms. A concrete shared-ray-path example
 checks non-vacuity, including nil connector arms.
 
+## The ordered shared-Y extension
+
+`HigherRouteGeometry/SharedY/Basic.lean`, independently rebuilt from
+`smx55p1yd/m5`, adds a genuinely branching component. `SimpleSharedY G a b c y`
+consists of a simple spine `a→b` and simple arm `c→y` whose support
+intersection is exactly `{c}` (with degenerate arms allowed by the definition).
+The proof of `disjoint_edges_of_common_support_eq` observes that a shared edge
+would make its two common endpoints coincide, forcing an impossible loop in the
+simple host graph.
+
+For open continuation paths `q1:z→v1` attaching to the spine and `q2:z→v2`
+attaching to the arm, `sharedY_spine_arm_certificates` uses the whole spine and
+`q1` to force `a↔b,a↔z`, and the reversed arm suffix and `q2` to force `y↔z`.
+Their vertices need not all be distinct, but any common certificate edge is
+outside `S` because it would otherwise be a shared spine/arm edge or come from
+one of the excluded connectors. Hence `I∩J⊆Sᶜ`.
+
+`mem_sharedY_vdbk_of_connectors` transports this to the literal adaptive
+`copy false`/`evalFirst` event, and `sharedY_vdbk_le` applies finite-tree vdBK
+to obtain the product of the true joint `(a,b,z)` connection probability and
+the `y,z` two-point probability under the explicit `Finite (Sym2 V)` premise.
+The `Fin 5` complete-graph example has genuine degree-three branching and two
+nonempty continuations, so this is not a disguised path or nil-arm computation.
+Nothing asserts that the general II.3.1 snapshot is a shared Y.
+
 ## Comparison with the cited higher-order proof
+
+
 
 The versioned [paper II
 HTML](https://arxiv.org/html/2508.18808v1#S3.Thmthm1), Theorem II.3.1 and its

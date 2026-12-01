@@ -41,7 +41,7 @@ on the right. These representatives then instantiate production's generic
 stopped-clock and arbitrary-tree spatial scaling, preserving `λ^{d-α}`,
 `-p-αk`, the monotone edge order and every coordinate monomial.
 
-## Deliberately unproved inputs
+## Zero-time obstruction and older interfaces
 
 The identity `piOneDensity_eq_piLamDensity` needs no absolute-continuity
 premise: it is an algebraic property of these chosen representatives. But the
@@ -53,9 +53,9 @@ It also computes the exact finite-activity Poisson zero atom and proves Haar-AC
 of the off-zero part and every positive convolution power, without promoting AC
 across an infinite-activity weak limit. The positive-time variants
 `withDensity_piOneDensity_of_pos` and `withDensity_piLamDensity_of_pos` instead
-use only `t ≠ 0` and positive real time. Positive-time AC is still not proved.
-Until it exists, the representatives are not established source densities, even
-though their algebraic scaling holds. This is a defect in my previous auxiliary
+use only `t ≠ 0` and positive real time. The positive-time variants were previously conditional on this `hAC`, which is
+now proved below by Fourier inversion; the impossible all-times version is not
+revived. Their algebraic scaling and exact RN identity are established. This is a defect in my previous auxiliary
 all-times interface, not in the paper's positive-time statements.
 
 Existence of a density of the exponentially stopped
@@ -88,3 +88,34 @@ and every nonzero frequency. These are high-frequency, source-specific estimates
 **They do not prove absolute continuity.** Global Fourier integrability and a
 measure-level inversion/uniqueness argument is still required; no weak-limit AC
 claim, density regularity theorem or càdlàg process is inferred here.
+
+## Global integrability and measure-level inversion
+
+`LevyTransition/Coercive/Integrability` combines continuity on local bounded
+frequency sets with the coercive high-frequency majorant to prove that the
+actual positive-time characteristic function is globally Haar-integrable.
+This uses the actual complex characteristic function, not a generic radial
+function or a local pseudo-decay statement.
+
+`LevyTransition/FourierInversion` then proves the generic criterion for a
+finite measure with an integrable characteristic function. Its explicit
+Fourier candidate is continuous, pointwise real nonnegative and integrable.
+Schwartz-test duality is established before global integrability. Normalized
+shrinking bumps prove pointwise nonnegativity, closed-ball bounds establish it,
+and characteristic-function uniqueness gives the exact `withDensity`
+representation. Haar uniqueness transfers integrability and AC from `volume`
+to any additive Haar measure.
+
+For every `0<α<2` and `t>0`, the accepted integrability theorem discharges this
+criterion. Therefore `piOneTransition_absolutelyContinuous_of_pos` genuinely
+proves `(piOneTransition μ hα hα2 t : Measure E) ≪ μ`.
+`withDensity_piOneDensity_of_pos_fourier` also discharges the former absolute-
+continuity hypothesis in the production's RN representative identity.
+This is not a compound-Poisson weak-limit preservation claim, and it does not
+include the zero-time Dirac measure.
+
+The remaining jobs are different: construction of the correct stopped
+**dispersion mixture**, general covariance and stable-process spatial-density
+regularity, and path-space/cadlag laws. Those steps cannot be inferred merely
+from fixed-time absolute continuity. The main percolation scaling limit is not
+thereby proved.

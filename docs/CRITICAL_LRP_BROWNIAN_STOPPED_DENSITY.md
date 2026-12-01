@@ -72,7 +72,31 @@ RN hypothesis is inserted.
 This is a higher-dimensional isotropic **density and resolvent/Tonelli** result,
 not the higher-dimensional pointwise differentiation theorem.
 
-## Exact boundary
+## Pointwise heat convolution and clock differentiation
+
+`LevyAnalysis/BrownianStoppedDensity/HigherDimensional/RateDerivative/Basic.lean`,
+independently reviewed and rebuilt from `smx55p1yd/m7`, proves the genuine
+finite-dimensional pointwise Chapman–Kolmogorov identity by finite-product
+Fubini and exact volume-preserving `toLp` transport. Its
+`euclideanGaussianPDF_lconvolution` and
+`euclideanGaussianTimeMixtureDensity_lconvolution` retain the literal actual
+ENNReal heat kernels and clock measures. The unit clock's self-convolution is
+proved to be the Gamma(2,1) heat density.
+
+The same module supplies integrability of arbitrary real-powers with the
+time-inverse Gaussian factor, then an explicit local dominated derivative of
+the time-integrated resolvent. At every `x ≠ 0`,
+`hasDerivAt_realEuclideanBrownianResolventDensity_inv_sq_toReal_lconvolution`
+proves the λ⁻¹-squared clock derivative at λ=1 equals twice the `toReal` of
+the literal unit stopped-density self-convolution at `x`. No zero-division or
+infinite-toReal conversion is used to assign a value at the origin.
+
+This is an actual higher-dimensional isotropic **clock** derivative, not a
+spatial derivative in x and not a general covariance or stable-process result.
+
+## Exact boundary.
+
+
 
 The pointwise derivative above is still only for dimension one and centred unit
 variance. General covariance, derivative/heat-semigroup calculations on arbitrary

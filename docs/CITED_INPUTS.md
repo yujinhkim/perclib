@@ -45,8 +45,12 @@ results.
   The earlier bounded finite and infinite-limit steps are retained in
   `docs/CRITICAL_LRP_GLADKOV.md` as the development record.
 - **Consumers:** `mixed_moment_le_of_gladkov` and
-  `mixed_moment_le_of_gladkov_cutoff`. These prove conditional I.2.8, not an
-  unconditional four-point or higher-k Gladkov-type result.
+  `mixed_moment_le_of_gladkov_cutoff`. The later
+  `InfiniteTransitive.mixed_moment_le_of_gladkov_intensityProfile_of_transitive`
+  discharges root independence from genuine profile-preserving node
+  automorphisms and gives I.2.8 on the countable vertex-transitive native
+  interface with the printed prefactor. This does not provide four-point or
+  higher-k Gladkov-type results.
 
 
 ## `Orchestration.SourceModelData.CriticalVolumeTail`

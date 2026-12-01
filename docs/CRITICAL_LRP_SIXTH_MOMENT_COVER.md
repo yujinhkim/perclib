@@ -102,6 +102,22 @@ singletons. Its root-joint and residual-chain sums evaluate exactly to
 `(E|K|²)²(E|K|)⁵` without moment finiteness. This still leaves other attachment
 positions and the full mixed-sixth assembly open; it is not a complete 945-cover.
 
+## A new first-split class at `j=0,i=1`
+
+`Correlation/SixPoint/MixedSixth/SiblingArm`, independently rebuilt from
+`smx55p1yd/m8`, treats the actual first split `j=0` with second attachment `i=1`.
+The first landing point is on `p0` and the second on `p1`, so this is not a
+repackaging of any completed `j=2` class. Two genuine joints are certified by
+`p0,Q++(p0-suffix)` and `p1,Q'++(p1-suffix)` respectively; `p2,p3,p4,s1,s2` give
+five pairwise-disjoint singleton links. All nine walks and the original joint
+`Nodup` condition are preserved, including nil-walk collapses.
+
+The evaluation gives $(E|K|^2)^2(E|K|)^5$ for all fifteen terminal labellings.
+Separate root-on-root, root-chain and outer-root peels handle all root positions,
+with no moment-finiteness premise or unwanted factor two. This proves only that
+literal class, not other first splits, the global coefficient union, or Lemma
+I.4.16.
+
 ## Completion of all eight attachment positions at `j=2`
 
 The `ThirdArm`, `FourthArm`, `FirstSpine`, `SecondSpine`, `SecondArm` and
