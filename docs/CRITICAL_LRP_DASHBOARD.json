@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T04:20:14.516951+00:00",
+  "generated_at": "2026-12-01T05:03:32.198251+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "4e17498940b89f2478e55a3b495e3ad5364f747b",
+    "production_head": "22806fe0cf0e9017641063049504216708dc63d9",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "4e17498940b89f2478e55a3b495e3ad5364f747b",
+    "mirror_head": "22806fe0cf0e9017641063049504216708dc63d9",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The validated eight-packet publication snapshot is GitHub commit 991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2 on critical-lrp-1-formalization. It was fetched and independently verified against the raw statement tracker at that commit: 20 FULL, 49 PARTIAL, 6 NOT FORMALIZED; proof revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09; digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99; validation matched. Generated-publication metadata may have a descendant commit whose tip is separately fetched. No workflow artifact or GitHub CI claim is included.",
+    "publication": "Both production and independent source-only mirror validation have passed for Lean digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f. As of this metadata snapshot no new push has been attempted. The next steps are an ordinary push, connector fetch, and independent raw-tracker verification. No GitHub CI result is claimed.",
     "preexisting_workflow_edit_unowned": false,
-    "source_digest": "95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99",
-    "coverage_digest": "c6359d578bcf51795414d400105c426d650ebde300fbb5bf73fd2388ab7e7735"
+    "source_digest": "c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f",
+    "coverage_digest": "d7c2e3d911bbcce99e5499fdd7f5d6caa945d985ca344e8549072a07f1520d5a"
   },
   "source_ledger": {
     "total": 75,
@@ -26,11 +26,11 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-01T04:16:15.459022+00:00",
-      "production_commit": "962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09",
-      "source_digest": "95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99",
+      "verified_at": "2026-12-01T04:59:36.496760+00:00",
+      "production_commit": "22806fe0cf0e9017641063049504216708dc63d9",
+      "source_digest": "c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f",
       "status": "passed",
-      "scope": "Validated bounded first-exit geometry, mixed-sixth shapes, DFS-to-FiniteTree conversion, general finite-tree vdBK, route influence/Cauchy--Schwarz and randomized route identities, sharpness and small-radius obstructions, and a Case-2 near/far weighted triangle. General Gladkov via continuation/off-path route geometry, arbitrary-dimensional pointwise estimates, canonical sharpness, full mixed-sixth I.4.16 and full I.5.11/I.5.12 and the stopped-process/scaling inputs to I.5.30 remain open. I.5.30 is PARTIAL after the ordered spatial-tree recurrence component. I.2.7, I.2.14, I.4.9, I.4.16, I.5.11 and I.5.12 are PARTIAL, not FULL. The paper is not completely formalized.",
+      "scope": "Validated actual DFS continuation and transition scaling, the mixed-sixth j=2/i=4 class, both shifted triangles, Case-2 near-kernel estimates for d>8 and d=7, and the Fourier-transformed Brownian resolvent derivative, alongside prior bounded components. General Gladkov continuation/HK assembly and off-path route geometry, arbitrary-dimensional pointwise estimates, canonical sharpness, full mixed-sixth I.4.16, d=8, the M.d=7 adapter, optimization/far comparison, Case 3, pointwise I.5.43 and actual Pi_lam inputs remain open. I.2.7, I.2.14, I.4.9, I.4.16, I.5.11, I.5.12 and I.5.30 are PARTIAL, not FULL. The paper is not completely formalized.",
       "checks": [
         "complete validation script exit 0",
         "production full build --wfail and all listed strict elaborations exit 0",
@@ -38,15 +38,15 @@
         "all Python tests and all import/semantic/source-restitution guards exit 0"
       ],
       "paper_fully_formalized": false,
-      "publication": "Public snapshot 553a91ebda218a3393db89cca13daefe329c4e55 is published and fetch-verified. This source batch requires mirror transfer, its own full mirror checks and another dashboard refresh before publication."
+      "publication": "This source snapshot has passed production validation. It still requires source-only mirror transfer, independent full mirror validation and a subsequent dashboard refresh before publication; the older public commit is not evidence for this source."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1682,
+    "lean_files_in_source_digest": 1692,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1678 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1688 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 28657",
+      "Production declarations: 28857",
       "Nonstandard axioms: 0",
       "Missing target declarations: []",
       "LRP.ClusterReplay.AdaptiveSequence.StreamKL.ofReal_sum_nextWeight: ['Classical.choice', 'Quot.sound', 'propext']",
@@ -140,13 +140,36 @@
       "PercLib.CriticalLRP.Orchestration.I512.uncutConvE_le_case2: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.Orchestration.I512.cutoffInnerE_le_case2: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.Orchestration.I512.weightedTriangleX_le_case2Near_add_far_sourceBall: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.shiftedWeightedTriangleX_eq_weightedTriangleX: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.shiftedWeightedTriangleX_le_case2Near_add_far_sourceBall: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.TreeRecurrence.card_orderedEdges_of_isTree: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.TreeRecurrence.hasDerivAt_parametricIntegral: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.TreeRecurrence.spatial_recurrence_of_scaling: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeRecurrence.stoppedKernel_eq_of_transition_scaling: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeRecurrence.spatialIntegral_stopped_scaling_of_transition_scaling: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeRecurrence.cauchyDensity_transition_scaling: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.dfsContinuation_wellFormed: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.evalFirst_dfsContinuation: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.evalRevealed_dfsContinuation: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.dfsContinuation_decidesOn_abc: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.dfsContinuation_induced_old_leaf: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.fourthArmEventK_tsum_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.fourthArmSlot_peel: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.fourthArmSlot_peel_chain: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.gammaTwoGaussianMixture_eq_conv: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.hasDerivAt_charFun_brownianResolvent_inv_sq: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.hasDerivAt_charFun_brownianResolvent_inv_sq_gammaTwo: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.realBrownianTransition_density: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.realBrownianTransition_semigroup: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.case2Near_le_ofReal_convConst_of_gt_eight: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.weightedTriangleX_le_gt_eight_near_eval_add_far_sourceBall: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.sum_case2NearProduct_seven_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.case2NearProduct_indicator_le_seven: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.case2NearProduct_indicator_le_seven_sourceScale: ['Classical.choice', 'Quot.sound', 'propext']",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 52.202s"
+      "Ran 71 tests in 52.167s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -159,9 +182,9 @@
   "activity": {
     "current_run": {
       "id": "smx46t47y",
-      "state": "running",
-      "working": 8,
-      "accepted": 0,
+      "state": "solved",
+      "working": 0,
+      "accepted": 6,
       "pending_verdicts": 0,
       "model": "moonshotai/kimi-k3.1-pro",
       "member_step_limit": 180,
@@ -175,7 +198,7 @@
         "Second shifted-weight spatial triangle",
         "Brownian and alpha<2 process-scaling inputs to I.5.30"
       ],
-      "scope": "New research directions, not accepted results. The previous eight-packet batch is fully validated and published. The primary gaps are continuation/off-path Gladkov work, remaining diagram evaluations, and actual process/scaling inputs."
+      "scope": "All six submitted packets were accepted. The m1 continuation/HK and m2 off-path directions ended without submissions; their partial findings are not accepted or integrated. Accepted work comprises DFS continuation, generic stopped-process scaling, exact shifted-triangle reindexing, the mixed-sixth j=2,i=4 class, the literal d>8 and d=7 near-kernel bounds, and the Fourier-form Brownian I.5.43 prerequisite. None completes a full source statement."
     },
     "previous_run": {
       "id": "smx44ymlk",
@@ -199,24 +222,24 @@
       "scope": "All eight submissions were independently rebuilt and source-reviewed, integrated, and validated at 0be7553f. I.2.7 remains PARTIAL: continuation and off-path route bounds are still missing. I.4.16 gains only the i=5 class. I.5.12 gains only the Case-2 near/far estimate. I.5.30 gains conditional differentiation/recurrence, not process scaling, I.5.43, or kernel domination."
     },
     "integration": {
-      "state": "eight-packet proof snapshot published; fetched raw statement tracker verified",
-      "production_commit": "0be7553f9c934f7c052d0ccf77827eb36c7531dd",
-      "detail": "Source digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99 passed full build and all strict elaborations, whole-package audit of 28657 declarations with no nonstandard axioms or sorryAx, all 71 Python tests, import closure of 1678 modules, and all semantic/source-restitution guards. The ledger is 20 FULL, 49 PARTIAL and 6 NOT FORMALIZED over 75 items: I.5.12 and I.5.30 moved to PARTIAL; I.2.14 had already moved in this research series. No source theorem is closed by these bounded packets.",
+      "state": "five-packet production and mirror validation passed; publication pending",
+      "production_commit": "22806fe0cf0e9017641063049504216708dc63d9",
+      "detail": "Production 4a69cb3319e1ed051746815599db0647698a09f2 and source-only mirror 22806fe0cf0e9017641063049504216708dc63d9 independently passed full builds, every listed strict elaboration, audits of 28857 declarations with zero nonstandard axioms and zero sorryAx, all guards and 1688-module import closure. Their 1692 Lean files are byte-identical at digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f. Production's 71 Python tests passed; mirror ran 71 with one skip for an intentionally unavailable untracked research packet, not a new proof test. The paper is not complete and statement statuses have not been upgraded.",
       "axioms": {
         "nonstandard": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "The validated eight-packet publication snapshot is GitHub commit 991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2 on critical-lrp-1-formalization. It was fetched and independently verified against the raw statement tracker at that commit: 20 FULL, 49 PARTIAL, 6 NOT FORMALIZED; proof revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09; digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99; validation matched. Generated-publication metadata may have a descendant commit whose tip is separately fetched. No workflow artifact or GitHub CI claim is included.",
+    "delivery_note": "Both production and independent source-only mirror validation have passed for Lean digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f. As of this metadata snapshot no new push has been attempted. The next steps are an ordinary push, connector fetch, and independent raw-tracker verification. No GitHub CI result is claimed.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "Construct T\u2032 and prove compatibility of the continuation with the actual dfsTree and its evaluated S, then prove the continuation/HK lower bounds needed for Gladkov 5.2 without requiring the finer route event to be upper-closed.",
+      "Use the validated actual DFS continuation to prove the continuation/HK lower bounds needed for Gladkov 5.2, without requiring the finer route event to be upper-closed; construction of T\u2032 itself is no longer the missing step.",
       "Extract the final DFS path/off-path witnesses and prove the route-specific complement-S vdbk estimate; the general finite-tree vdBK theorem alone does not supply this geometry.",
-      "Complete additional genuine labelled-tree/BK classes and the remaining dimension-regime spatial-triangle bounds without collapsed covers or unsupported asymptotic assumptions.",
-      "Supply transition-density rescaling, stopped-process derivative (I.5.43), and analytic regularity for the actual Brownian/L\u00e9vy inputs rather than the conditional recurrence alone.",
+      "For I.4.16, complete the other genuine labelled-tree/BK classes and the full moment assembly; for I.5.12, prove d=8, the M.d=7 adapter, radius optimization and the far/first-moment comparison. Do not revive collapsed covers or pass finite-radius bounds to an unjustified infinite limit.",
+      "Construct the actual Pi_lam scaling family and prove pointwise spatial I.5.43 plus analytic kernel domination; the validated Fourier Brownian and generic scaling results are prerequisites, not a completed I.5.30.",
       "Preserve canonical-model sharpness, critical two-point and superprocess inputs as open; no conditional helper or supporting counterexample discharges them."
     ]
   },
