@@ -2,17 +2,17 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T04:16:53.671159+00:00`. Schema: `1`. Source digest: `95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99`.
+Generated: `2026-12-01T04:18:01.076186+00:00`. Schema: `1`. Source digest: `95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09` |
-| Local source-only mirror | `962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09` |
+| Committed production revision | `991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2` |
+| Local source-only mirror | `991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `eight-packet source batch validated in production and mirror; ordinary push and raw fetch verification pending` |
+| Current integration batch | `eight-packet proof snapshot published; fetched raw statement tracker verified` |
 | Current source validation | **passed_for_this_source_snapshot** |
 | Current research run | `smx44ymlk`: `solved`, 0 working, 8 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
@@ -63,7 +63,7 @@ Quota status: No weekly quota meter is exposed by the available session tools. D
 
 ## Delivery and maintenance
 
-Proof-source revision 0be7553f9c934f7c052d0ccf77827eb36c7531dd and mirror validation revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09 share digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99. The publication contains proof sources and documentation only. The actual public commit is identified by the connected-repository fetch and independent raw-file fetch, not inferred from generated prose.
+The validated eight-packet publication snapshot is GitHub commit 991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2 on critical-lrp-1-formalization. It was fetched and independently verified against the raw statement tracker at that commit: 20 FULL, 49 PARTIAL, 6 NOT FORMALIZED; proof revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09; digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99; validation matched. Generated-publication metadata may have a descendant commit whose tip is separately fetched. No workflow artifact or GitHub CI claim is included.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:
