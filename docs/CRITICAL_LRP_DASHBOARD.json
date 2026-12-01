@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T21:45:42.738759+00:00",
+  "generated_at": "2026-12-01T21:47:39.235007+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "0ee6aeaed637fca0e064cdf03612fa7820c73637",
+    "production_head": "059bbb4354b8c7e517899c34ce19c63f3ca81f5e",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "0ee6aeaed637fca0e064cdf03612fa7820c73637",
+    "mirror_head": "059bbb4354b8c7e517899c34ce19c63f3ca81f5e",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The older public metadata tip remains 5cf9643fe00dd3f361de3a0d05bc992f6ccd8848 at this prepush step. The new mirror proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 is independently validated, but its dashboard and statement pages have not yet been committed or pushed. Do not treat the older public tracker as evidence for this successor batch.",
+    "publication": "Published proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 and tracker commit 059bbb4354b8c7e517899c34ce19c63f3ca81f5e through the connected repository. The public tracker SHA-256 is 0cc14cad97a186a98925116e8ce5accc68b04199df376c40853c874b98d9dfb0. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 items; the paper remains incomplete. Accepted successor packets await their own validated integration and are not included in this public revision.",
     "preexisting_workflow_edit_unowned": false,
     "source_digest": "db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b",
     "coverage_digest": "6d378dba82288daf2781226a1798fb8e206f08636ab12233b197d36adb3c77cd"
@@ -327,16 +327,16 @@
       "scope": "All eight new directions were independently reviewed, rebuilt and accepted. The mirror source/publication checkpoint does not yet include these successor packets. Their positive-time AC result is not a dispersion-mixture theorem or cadlag construction, and the scoped moment/four-point components do not assert global completion."
     },
     "integration": {
-      "state": "smx55 batch independently mirror-validated; publication pending",
+      "state": "smx55 batch published and public raw tracker verified",
       "production_commit": "aede80a19b766338aed92a30e2ae13c91edf967c",
-      "detail": "Production evidence commit b56e2c8f51c01699db9fc84218e96eda518fb256 and mirror proof commit 0ee6aeaed637fca0e064cdf03612fa7820c73637 share Lean digest db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b. Independent mirror validation passed: 29724 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one explicit missing-fixture skip, import closure 1747 and all guards. Generated pages are being refreshed at the validated mirror revision; this is not GitHub CI.",
+      "detail": "Mirror proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 has source digest db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b. Independent mirror validation passed: 29724 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one missing-fixture skip, import closure 1747 and all guards. Metadata commit 059bbb4354b8c7e517899c34ce19c63f3ca81f5e was pushed and fetched; the 486875-byte public tracker at that exact tip was byte-identical to the validated local page. This is local validation and raw-byte verification, not GitHub CI.",
       "focused_packets": {
         "accepted": 8,
         "nonstandard_axioms": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "The older public metadata tip remains 5cf9643fe00dd3f361de3a0d05bc992f6ccd8848 at this prepush step. The new mirror proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 is independently validated, but its dashboard and statement pages have not yet been committed or pushed. Do not treat the older public tracker as evidence for this successor batch.",
+    "delivery_note": "Published proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 and tracker commit 059bbb4354b8c7e517899c34ce19c63f3ca81f5e through the connected repository. The public tracker SHA-256 is 0cc14cad97a186a98925116e8ce5accc68b04199df376c40853c874b98d9dfb0. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 items; the paper remains incomplete. Accepted successor packets await their own validated integration and are not included in this public revision.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."

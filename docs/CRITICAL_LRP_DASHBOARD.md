@@ -2,17 +2,17 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T21:45:42.738759+00:00`. Schema: `1`. Source digest: `db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b`.
+Generated: `2026-12-01T21:47:39.235007+00:00`. Schema: `1`. Source digest: `db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `0ee6aeaed637fca0e064cdf03612fa7820c73637` |
-| Local source-only mirror | `0ee6aeaed637fca0e064cdf03612fa7820c73637` |
+| Committed production revision | `059bbb4354b8c7e517899c34ce19c63f3ca81f5e` |
+| Local source-only mirror | `059bbb4354b8c7e517899c34ce19c63f3ca81f5e` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `smx55 batch independently mirror-validated; publication pending` |
+| Current integration batch | `smx55 batch published and public raw tracker verified` |
 | Current source validation | **passed_for_this_source_snapshot** |
 | Current research run | `smx57g043`: `running`, 4 working, 4 accepted, 4 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
@@ -62,7 +62,7 @@ Quota status: No weekly quota meter is exposed by the available session tools. D
 
 ## Delivery and maintenance
 
-The older public metadata tip remains 5cf9643fe00dd3f361de3a0d05bc992f6ccd8848 at this prepush step. The new mirror proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 is independently validated, but its dashboard and statement pages have not yet been committed or pushed. Do not treat the older public tracker as evidence for this successor batch.
+Published proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 and tracker commit 059bbb4354b8c7e517899c34ce19c63f3ca81f5e through the connected repository. The public tracker SHA-256 is 0cc14cad97a186a98925116e8ce5accc68b04199df376c40853c874b98d9dfb0. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 items; the paper remains incomplete. Accepted successor packets await their own validated integration and are not included in this public revision.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:
