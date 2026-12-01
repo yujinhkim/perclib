@@ -111,3 +111,34 @@ The text-only PDF extraction omits this overbar. The earlier interpretation that
 as the printed symbol, and the corresponding bare-$S$ counterexample, was therefore incorrect and
 is not integrated. The original complement-based formulation remains the source-compatible one;
 it needs its own proof review rather than a claim that Gladkov changed the definition.
+
+## A genuine adaptive HK instance
+
+`Correlation/Gladkov/DecisionTree/HK/Basic.lean` defines the joint event
+`TreeJointEvent` using the existing adaptive revealer and amalgamation, and `Main.lean` proves
+`prodBernoulli_twoEdge_hk` for all upper events and arbitrary inhomogeneous product laws on
+`twoEdgeTree`. The open branch has revealed set `{true}`: after intersecting `A` with the
+branching coordinate being open, it applies `prodBernoulli_harris` to that first-copy event and a
+fixed-amalgamation preimage of `B`. The closed branch has revealed set `∅`; the amalgamation is then
+the second independent copy. Both marginals are proved, not assumed. Their sum is exactly
+$\mu(A)\mu(B)$. Two concrete configurations witness the two branches.
+
+This proves Gladkov Theorem 3.2 for a genuine nonconstant adaptive instance. It is not the general
+finite decision-tree theorem, a disjoint-occurrence/vdBK proof, DFS construction, or an upgrade of
+I.2.7.
+
+## Exact freshness for arbitrary finite consistent trees
+
+`Correlation/Gladkov/DecisionTree/Freshness` proves a reusable probabilistic ingredient. For any
+finite consistent tree and arbitrary inhomogeneous law, the fixed-time and eventual queries of an
+edge are determined off that edge. Consequently the joint probability of `i ∈ treeSet` and prescribed
+values of the two fresh bits at `i` is exactly
+$$P(i∈S)\,w(q,i,b_0)\,w(q,i,b_1),$$
+with no positivity or nonzero-history assumption. The adaptive past is unchanged by modifying only
+the two unrevealed coordinates, and consistency stops every run by `card ι`, so this also identifies
+`i∈treeSet` with eventual querying with decision `S`. The general product-block calculation is not
+an infinite probability-sum exchange.
+
+The existing `twoEdgeTree` gives the explicit adaptive branch probability `wt q false true`, and the
+same identity computes its pair of second-edge bits. This is finite-tree freshness infrastructure
+for the still-open general HK/vdBK program, not an inequality for all trees or a status upgrade.
