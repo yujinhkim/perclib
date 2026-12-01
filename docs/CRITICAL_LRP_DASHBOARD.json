@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T23:07:53.072070+00:00",
+  "generated_at": "2026-12-01T23:08:46.568760+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "cb199ff0fe5901f53b908394fde38480a5f42469",
+    "production_head": "7684caccb65c9cef4882e42539df76f6ecd9fd22",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "cb199ff0fe5901f53b908394fde38480a5f42469",
+    "mirror_head": "7684caccb65c9cef4882e42539df76f6ecd9fd22",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The older public revision is b3e5080f22bda119191874668903ffb4d0e572ba at this prepush step. Mirror proof revision cb199ff0fe5901f53b908394fde38480a5f42469 passed independent full validation, but its pages are not yet committed or pushed.",
+    "publication": "Published proof revision cb199ff0fe5901f53b908394fde38480a5f42469 and tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 through the connected repository. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 numbered items, not a completion percentage. The paper is not completely formalized.",
     "preexisting_workflow_edit_unowned": false,
     "source_digest": "ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4",
     "coverage_digest": "92831e13ab4090beb5836570d9ef1d07fd1c83918ee56de07c37c6caad1a5bcc"
@@ -375,16 +375,16 @@
       "scope": "All eight packets were independently reviewed, accepted, integrated at production 371f2ac6, and transferred byte-for-byte to mirror b0254423. Both full validations passed. The statement ledger is still 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED."
     },
     "integration": {
-      "state": "smx58k2i8 mirror validation passed; publication pending",
+      "state": "smx58k2i8 published and public raw tracker verified",
       "production_commit": "cb199ff0fe5901f53b908394fde38480a5f42469",
-      "detail": "Production 47cd9133 and mirror cb199ff0 share Lean digest ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4. Independent mirror validation passed: 30017 declarations, zero nonstandard axioms and sorryAx, all 71 tests with the one explicit missing-fixture skip, import closure 1768 and all guards. All 13 successor files were byte-compared with production. Pages are being refreshed before publication; no CI claim.",
+      "detail": "Mirror proof revision cb199ff0fe5901f53b908394fde38480a5f42469 shares Lean digest ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4 with production 47cd9133 and passed independent full validation. Tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 was pushed and fetched; its 497197-byte public page matched the validated local page exactly with SHA-256 a5b73d04d31de1664f17b0a5ce40137332dd09065dc56c747edc88728e57ec69. Local validation and public byte comparison, not GitHub CI.",
       "focused_packets": {
         "accepted": 8,
         "nonstandard_axioms": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "The older public revision is b3e5080f22bda119191874668903ffb4d0e572ba at this prepush step. Mirror proof revision cb199ff0fe5901f53b908394fde38480a5f42469 passed independent full validation, but its pages are not yet committed or pushed.",
+    "delivery_note": "Published proof revision cb199ff0fe5901f53b908394fde38480a5f42469 and tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 through the connected repository. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 numbered items, not a completion percentage. The paper is not completely formalized.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
