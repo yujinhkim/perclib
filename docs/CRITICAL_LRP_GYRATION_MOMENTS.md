@@ -101,3 +101,16 @@ does not yet supply Proposition I.4.2's first-moment comparison or a radius sati
 $2N_R\le\chi$; the calibration $R=cr^{α/2}$ in Case 2 or $R=cr\sqrt{\log r}$ in Case 3 and the
 logarithmic asymptotics all remain open. In particular, the literal Case 3 assumption is not
 being claimed instantiated or silently replaced by a large-distance hypothesis.
+
+## Radius calibration for I.5.11
+
+`Analysis/GyrationMoments/Radius` turns the near-mass upper bounds into the source's actual radius
+choices. In Case 2, `R=cr^(α/2)` and a sufficiently small `c` make `2N_R≤χ`; in Case 3,
+`R=cr√(log r)` with `√r≤R` makes the logarithmic correction cancel at the price of a factor two.
+The same calculations yield the exact cutoff-cluster lower moment orders for every natural `p`.
+The result proves the required endpoint conditions and finite ENNReal conversions rather than
+silently treating `R=1` or `R=0` as admissible. The first-moment lower comparison is reduced to a
+global one by shrinking its constant on the bounded initial interval. **Important limitation:**
+the spatial-moment conclusions hold only beyond an explicit large-radius threshold. Supplying the
+initial interval and instantiating the first-moment/Case3HD hypotheses remain open, so I.5.11 does
+not become FULL.

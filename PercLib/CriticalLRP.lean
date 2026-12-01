@@ -685,6 +685,13 @@ public import PercLib.CriticalLRP.Analysis.NearCritical.Regularity
 public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.HK.Main
 public import PercLib.CriticalLRP.Tightness.I213Case2
 public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.Freshness.Main
+public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.VDBK.Main
+public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.HK.List.Main
+public import PercLib.CriticalLRP.Analysis.Cutoff.TriangleDifferential
+public import PercLib.CriticalLRP.Correlation.Gladkov.DFS.Main
+public import PercLib.CriticalLRP.Correlation.Gladkov.DFS.Audit
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.Radius
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.ResidualSecond.Main
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

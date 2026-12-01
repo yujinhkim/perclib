@@ -142,3 +142,44 @@ an infinite probability-sum exchange.
 The existing `twoEdgeTree` gives the explicit adaptive branch probability `wt q false true`, and the
 same identity computes its pair of second-edge bits. This is finite-tree freshness infrastructure
 for the still-open general HK/vdBK program, not an inequality for all trees or a status upgrade.
+
+## Complement-S adaptive vdBK
+
+`Correlation/Gladkov/DecisionTree/VDBK` defines `TreeDisjointOccurrence` with universal forcing
+certificates on `C1` and on the actual adaptive `C1 →_S C2`, subject to `I∩J ⊆ Sᶜ`, exactly the
+overbar in the rendered Definition 4.2. For `twoEdgeTree`, the open branch has `S={true}` and the
+closed branch `S=∅`. The latter is an exact product event. On the open exceptional fibre, the
+second witness contains `true`, the first does not, and exchanging the two copies at that edge
+moves the tree excess into the plain-product excess. The involution preserves arbitrary
+inhomogeneous two-copy Bernoulli measures. `prodBernoulli_twoEdge_vdbk` therefore gives the exact
+$\mu(A)\mu(B)$ normalization for all upper events. An explicit event realizes equality at
+`q false * q true`, with a separate inhabited exceptional configuration. This is the source-compatible
+bounded vdBK theorem—not the bare-S counterexample and not arbitrary-tree induction, DFS or I.2.7.
+
+## Arbitrary-length adaptive HK and fresh revealment
+
+`Correlation/Gladkov/DecisionTree/HK/List` generalizes the two-edge positive HK result to any
+nonrepeating list behind a binary root. Consistency and trace stabilization are proved rather than
+assumed. The arbitrary-length open branch uses exactly the same fixed-amalgamation marginals and
+actual Harris inequality; the original `twoEdgeTree` is the length-one instance. It is not the
+arbitrary-tree deepest-S-node induction.
+
+`Correlation/Gladkov/DecisionTree/Freshness` additionally gives the exact arbitrary-tree product
+law for an edge's selected-set membership and its two newly revealed bits; it is used as
+probabilistic infrastructure, not mislabelled as HK or vdBK.
+
+## A fixed five-vertex DFS with exact probabilities
+
+`Correlation/Gladkov/DFS.three_point_sq_le` proves the fixed-triple factor-8 inequality on a native
+inhomogeneous supported graph: a stem joins the root to a cut vertex, with two target arms, a cross
+edge and an ordered dead-end side branch. Its trace explicitly backtracks from that side branch,
+then stops at the first target. Supported open-graph cuts establish that the first-target routes
+partition the root-to-target event and identify the continuation witnesses. Cylinder formulae yield
+$P(R_b)=p_0x$, $P(R_c)=p_0(1-x)y$, and all route-three-point and two-point masses at the
+inhomogeneous product law.
+
+The two remaining polynomial route bounds are proved directly, so this finite example needs no
+HK or vdBK hypothesis at all; it is not merely another conditional adapter to `SquareAssembly`.
+Both inequalities have factor-one slack before the source's factor-two assembly. Positive half-law
+examples check the routes. This gives genuine I.2.7 coverage (PARTIAL), while an arbitrary finite
+graph DFS algorithm/triple and the infinite-volume limit remain open.

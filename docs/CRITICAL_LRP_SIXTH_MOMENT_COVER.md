@@ -67,3 +67,17 @@ so this is entirely consistent with `sixCoverOne_collapsed`.
 This is a compiled refutation of the conditional **single-branch route**, as well as the earlier
 collapsed two-hub route. It is not a counterexample to the source's moment inequality or its actual
 long-range lattice law; a genuine tree/BK realization is still needed.
+
+## A genuine residual-second attachment class
+
+`Correlation/SixPoint/MixedSixth/ResidualSecond` proves the split `j = 2` followed by `i = 7` for
+**every** `k : Fin 15`. The original nine walk certificates are reorganized into seven finite
+edge-disjoint ones: the first two are genuine joint groups, while the other five are singleton
+connections. This is not the failed collapsed two-hub or single-branch predicate, and no raw
+two-point factor is substituted for a joint one.
+
+The rooted and root-chain peels evaluate to `(E|K|²)²(E|K|)⁵` without moment finiteness. No old
+comb centre is summed as an erroneous volume factor; only those obsolete centres are unioned
+inside the probability event, with both attachment positions retained in the diagram. The empty
+configuration realizes a fully collapsed instance. Other second-attachment positions still need
+their own realization/evaluation, so the whole p = 6, k = 2 bound remains open.
