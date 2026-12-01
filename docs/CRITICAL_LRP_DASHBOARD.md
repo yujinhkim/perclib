@@ -2,17 +2,17 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T21:07:03.027870+00:00`. Schema: `1`. Source digest: `cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6`.
+Generated: `2026-12-01T21:09:09.290974+00:00`. Schema: `1`. Source digest: `cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa` |
-| Local source-only mirror | `4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa` |
+| Committed production revision | `e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e` |
+| Local source-only mirror | `e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `4a9e5e13 mirror validation passed; public pages and push pending` |
+| Current integration batch | `earlier batch published and raw-verified; smx55 batch validation running` |
 | Current source validation | **passed_for_this_source_snapshot** |
 | Current research run | `smx55p1yd`: `solved`, 0 working, 8 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
@@ -62,7 +62,7 @@ Quota status: No weekly quota meter is exposed by the available session tools. D
 
 ## Delivery and maintenance
 
-The source-only mirror 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa passed full validation with Lean digest cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6. It remains unpublished pending the regenerated tracker commit and ordinary GitHub push/fetch verification.
+Publication completed for the earlier validated batch: mirror proof revision 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa and tracker commit e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e were pushed through the connected repository and fetched. The public raw tracker at that exact commit was fetched independently; its 481281 bytes are byte-identical to the validated local tracker and have SHA-256 d2dae50ad719362913eac1e5f4f5e4b5d398a224c89d368fd0a0fb7aca509ae0. This is local validation plus push/fetch verification, not GitHub CI and not a claim of whole-paper completion. The successor twelve modules are under separate full validation.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:

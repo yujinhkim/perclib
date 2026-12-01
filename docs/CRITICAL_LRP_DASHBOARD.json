@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T21:07:03.027870+00:00",
+  "generated_at": "2026-12-01T21:09:09.290974+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa",
+    "production_head": "e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa",
+    "mirror_head": "e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The source-only mirror 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa passed full validation with Lean digest cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6. It remains unpublished pending the regenerated tracker commit and ordinary GitHub push/fetch verification.",
+    "publication": "Publication completed for the earlier validated batch: mirror proof revision 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa and tracker commit e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e were pushed through the connected repository and fetched. The public raw tracker at that exact commit was fetched independently; its 481281 bytes are byte-identical to the validated local tracker and have SHA-256 d2dae50ad719362913eac1e5f4f5e4b5d398a224c89d368fd0a0fb7aca509ae0. This is local validation plus push/fetch verification, not GitHub CI and not a claim of whole-paper completion. The successor twelve modules are under separate full validation.",
     "preexisting_workflow_edit_unowned": false,
     "source_digest": "cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6",
     "coverage_digest": "1418edecf5c694713b9eba958095c2ddbb70f045bc45b1374620eb388856eb80"
@@ -314,7 +314,7 @@
       "scope": "Three accepted successor components remain outside cbf09272 until their own validated integration. The working m1 inversion target, radius/far optimizers, harmonic estimates and non-j=2 moment classes do not count as results until reviewed and rebuilt. The new transitivity theorem supports countable native I.2.8; it does not establish higher-k Gladkov, absolute continuity or the whole paper."
     },
     "integration": {
-      "state": "4a9e5e13 mirror validation passed; public pages and push pending",
+      "state": "earlier batch published and raw-verified; smx55 batch validation running",
       "production_commit": "4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa",
       "detail": "All 65 transferred proof/source-document files byte-compared with production d815821c. The independent mirror full validation passed: 29549 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one explicit missing-fixture skip, import closure 1735, and semantic/source guards. Generated dashboard/statement files are being refreshed at this mirror HEAD; no CI claim. The eight smx55p1yd successor packets have not yet been integrated into this revision.",
       "focused_packets": {
@@ -323,7 +323,7 @@
         "sorryAx": 0
       }
     },
-    "delivery_note": "The source-only mirror 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa passed full validation with Lean digest cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6. It remains unpublished pending the regenerated tracker commit and ordinary GitHub push/fetch verification.",
+    "delivery_note": "Publication completed for the earlier validated batch: mirror proof revision 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa and tracker commit e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e were pushed through the connected repository and fetched. The public raw tracker at that exact commit was fetched independently; its 481281 bytes are byte-identical to the validated local tracker and have SHA-256 d2dae50ad719362913eac1e5f4f5e4b5d398a224c89d368fd0a0fb7aca509ae0. This is local validation plus push/fetch verification, not GitHub CI and not a claim of whole-paper completion. The successor twelve modules are under separate full validation.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
