@@ -675,6 +675,13 @@ public import PercLib.CriticalLRP.Correlation.Gladkov.SquareAssembly
 public import PercLib.CriticalLRP.Tightness.I214Lower
 public import PercLib.CriticalLRP.LevyAnalysis.ExcursionMass.Basic
 public import PercLib.CriticalLRP.Analysis.I510Degenerate
+public import PercLib.CriticalLRP.LevyAnalysis.GaussianMixtureSupport
+public import PercLib.CriticalLRP.Analysis.HighTemperature.Basic
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.NearMass
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedK2.SixthMoment.SingleBranchObstruction
+public import PercLib.CriticalLRP.Correlation.Gladkov.Triangle
+public import PercLib.CriticalLRP.LevyAnalysis.ExcursionMass.Laplace
+public import PercLib.CriticalLRP.Analysis.NearCritical.Regularity
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

@@ -57,5 +57,13 @@ fully collapsed tuple $c=x$ case with one appropriate root link. It does not
 show that this cover holds at production's refuting tuple `(0,3,3,3,3,3)` or
 at arbitrary collapsed configurations. Its conditional assembly must not be
 confused with either real tree/BK realization or the actual sixth-moment input.
-The submitted numerical discussion of the root-first tuple is not a compiled
-single-branch counterexample and is not claimed as one here.
+The subsequent compiled `SingleBranchObstruction` example settles this tuple in the other direction.
+For every `pat : Fin 945 → Equiv.Perm (Fin 6)`, `sixCoverOne_false256` disproves the literal
+`SixCoverOne` at the homogeneous six-cycle and θ = 1/256. Five arm estimates, together with the
+root-placement calculation, give every branch-slot a bound of order θ⁶: the 945-shape aggregate is
+at most `945·6·32·θ⁶`, below the three-edge event's forced θ³. The fully collapsed tuple is different,
+so this is entirely consistent with `sixCoverOne_collapsed`.
+
+This is a compiled refutation of the conditional **single-branch route**, as well as the earlier
+collapsed two-hub route. It is not a counterexample to the source's moment inequality or its actual
+long-range lattice law; a genuine tree/BK realization is still needed.

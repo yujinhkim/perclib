@@ -101,3 +101,23 @@ $(\beta_c-\beta)^{-1}$. A nonconstant example verifies the whole analytic hypoth
 This is not yet an instantiation to the canonical lattice: the actual differential inequality,
 normalized triangle envelope, finite real first moment, monotonicity/smoothness and divergence
 remain to be proved there. It is analytic support, not a substitute for classical sharpness.
+
+## Source-model finite moments and left regularity
+
+`Analysis/HighTemperature/Basic` supplies a genuine model-side instance: for every
+`SourceModelData` with common incident mass $A$, `β A < 1` implies finiteness of every natural
+cluster-volume moment at every root of the actual uncut source law. It also constructs a positive
+finite-intensity interval $(A.toNNReal+1)^{-1}$, using only summability, translation invariance, and
+$1-\exp(-βJ)\le βJ$. This is not a claim of finiteness throughout subcriticality.
+
+`Analysis/NearCritical/Regularity` proves left continuity of the actual uncut susceptibility in the
+intensity, including an infinite endpoint. From the named `SubcriticalFiniteMean` and an infinite
+critical mean, it derives real left-critical divergence and monotonicity, exposing the actual
+function consumed by `AnalyticBound`. A two-point lower specialization derives infinite critical
+mean from that explicit input. Conversion to reals requires finite values everywhere relevant;
+`toReal ⊤ = 0` is never used as a substitute for finiteness.
+
+The final analytic bound still keeps $β_c>0$, `SubcriticalFiniteMean`, the derivative
+representative and continuity, the differential estimate, the triangle envelope and an infinite
+critical mean as separate premises. We therefore have more of the interface genuinely assembled,
+but not model-level sharpness or the source differential/triangle inputs.

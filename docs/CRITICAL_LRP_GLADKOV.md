@@ -87,3 +87,27 @@ point probabilities, then their sum obeys the exact factor 8. The ENNReal identi
 The actual DFS routes, split, conditional decision-tree and vdBK inequalities, and the
 infinite-volume limiting step remain explicit hypotheses. This removes an algebraic proof step,
 not the substantive I.2.7 input; **I.2.7 is not upgraded to a source theorem**.
+
+## Exact finite triangle route package
+
+`Correlation/Gladkov/Triangle` constructs the nondegenerate first-hit routes on a triangle with target
+order 1 then 2. The first event is the open root-to-first-target edge, while the second has the
+first edge closed and the second root edge open. Root isolation after both incident edges close is
+proved by induction on reachability, so the events cover and disjointly partition the targets'
+connection to the root.
+
+The module proves the exact three-point probability split and the adaptive masses $P(R_b)=p_{01}$
+and $P(R_c)=(1-p_{01})p_{02}$, rather than assuming independence of the random route. It instantiates
+`three_point_sq_le_of_dfs_route_bounds` while retaining precisely the two conditional decision-
+tree/vdBK inputs. The positive $1/2$ example has masses $1/2$ and $1/4$; zero intensity is only a
+smallest-case check of the remaining algebra. This provides an actual finite first-hit
+construction, not general DFS or the infinite-volume limit.
+
+## The overlined set in the vdBK definition
+
+The checked original Definition 2.3 makes $C_1\to_S C_2$ use $C_1$ on $S$ and $C_2$ on its
+complement. Definition 4.2 consequently requires $I\cap J\subseteq\\overline{S}$, not bare $S$.
+The text-only PDF extraction omits this overbar. The earlier interpretation that treated bare `S`
+as the printed symbol, and the corresponding bare-$S$ counterexample, was therefore incorrect and
+is not integrated. The original complement-based formulation remains the source-compatible one;
+it needs its own proof review rather than a claim that Gladkov changed the definition.

@@ -181,3 +181,19 @@ value of the intensity budget. This is the explicit
 verified probability-law identification rather than introducing a new model.
 The zero-budget case is segregated from this positive-budget statement; neither
 case identifies the threshold or sharpens the full subcritical interval.
+
+## At the general `SourceModelData` uncut law
+
+`Analysis/HighTemperature/Basic` transports the same strict budget comparison to every actual
+`SourceModelData`, with $A$ the proved common row mass `$A=\sum'_x M.kernel\,s(0,x)$`. The
+comparison uses only $1-\exp(-\beta J)\le\beta J$ and translation invariance, not a circular
+finite-first-moment hypothesis. For `β A < 1`, it derives every natural cluster-volume moment at
+every root at the actual uncut `M.law β`, and in particular `M.lawSusceptibility β ≠ ∞`.
+
+A nonzero interval of finite first moment is constructed explicitly by $β_0=(A.toNNReal+1)^{-1}$;
+its proof handles even `$A=0$`. This is the source-level finiteness premise consumed by the
+near-critical comparison, on an inhabited high-temperature interval, not the still-missing bound
+throughout `$β<β_c$`. The same module proves intensity monotonicity in ENNReal and on the high-
+temperature real interval, plus $1\leχ$ with finite right-endpoint conversion guarded by the
+strict row-mass budget. It does not supply the derivative inequality, triangle envelope, critical
+divergence, `SusceptibilityBound K` or final critical tail.

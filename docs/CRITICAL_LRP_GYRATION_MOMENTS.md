@@ -81,3 +81,23 @@ I.5.11 still needs the HD+ near-mass estimates and first-moment asymptotic neede
 radius with $2N_R\le\chi$, the Case-2 and Case-3 radius/constant calibration, and the logarithmic
 final bounds. This is a bounded proof component, not completed spatial-moment asymptotics and not
 a generic homogeneous-kernel replacement for the canonical model.
+
+## Actual HD+ near-mass controls for I.5.11
+
+`Analysis/GyrationMoments/NearMass` supplies the source proof's preceding inequalities rather than
+just the generic near/far algebra. The first step bounds the genuine cutoff near mass by an uncut
+critical source-ball sum. Next, $\dot y(y,y)\le R^2$ gives $\|y\|_\infty\le R$ and
+$\rho(y)\le\mathrm{srcUpperConst}\,R$, and $y$ belongs to a source ball of radius
+$2\,\mathrm{srcUpperConst}\,R$. These norm factors are not silently normalized away.
+
+For the HD+ Case-2 estimate $P_{\beta_c}(x\leftrightarrow y)\le C\rho(x-y)^{-d+2}$ with $d>6$,
+the module obtains $N_R\le K(\mathrm{srcUpperConst}\,R)^2$. Literal Case 3 (`Case3HD`, $d=6$,
+$\alpha=2$) gives $N_R\le K(\mathrm{srcUpperConst}\,R)^2/\log(\mathrm{srcUpperConst}\,R)$ for
+$2\le\mathrm{srcUpperConst}\,R$, and $N_R\le KR^2/\log R$ for $1<R$, so the logarithm is positive.
+The assumptions are the HD+ input estimates, not new theorems at every canonical model.
+
+Because these are real near-mass controls at the intended cutoff law, I.5.11 is now PARTIAL. It
+does not yet supply Proposition I.4.2's first-moment comparison or a radius satisfying
+$2N_R\le\chi$; the calibration $R=cr^{α/2}$ in Case 2 or $R=cr\sqrt{\log r}$ in Case 3 and the
+logarithmic asymptotics all remain open. In particular, the literal Case 3 assumption is not
+being claimed instantiated or silently replaced by a large-distance hypothesis.

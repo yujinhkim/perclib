@@ -1,58 +1,59 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T23:26:11.554744+00:00",
+  "generated_at": "2026-12-01T00:29:14.962771+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
-    "production_branch": "critical-lrp-1-formalization",
-    "production_head": "babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b",
+    "production_branch": "work/yujinhkim-critical-lrp-orchestration",
+    "production_head": "48d73dcd272fa654733936a7b896c19756a79aff",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b",
+    "mirror_head": "1be87f0843362aa51dc92258856fd7409e53d4db",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The 75-statement HTML page is published on the source-only branch critical-lrp-1-formalization at babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b, independently fetched at the same hash. Subsequent proof inputs are being reviewed/validated locally before the next mirror update. Production GitHub publication via the workflow-containing branch was rejected; publication uses the established source-only route with no .github material.",
-    "preexisting_workflow_edit_unowned": false,
-    "source_digest": "3efa4e49dcbd825dafd69f0eb2df4147e3c4be2647026a5839886dafd9e87e18",
-    "coverage_digest": "dad5807e6173c03ef23c40ec57c17e5139cd5bf1b580a63b567392ab0e4d5870"
+    "publication": "Tracker current at 1be87f0843362aa51dc92258856fd7409e53d4db on the established source-only branch. This new bounded batch needs its integration and source-only mirror commits. No global paper completion or GitHub CI pass is asserted.",
+    "preexisting_workflow_edit_unowned": true,
+    "source_digest": "57a7d6e6f34142be47ea5e472c01da612de352e53fc030d20a2822a8427216a3",
+    "coverage_digest": "4f005463f6b38ca7eb560438431dfc3bc6df6c80fce6cd025a83376d6bed8d03"
   },
   "source_ledger": {
     "total": 75,
     "FULL": 20,
-    "PARTIAL": 43,
-    "NOT_FORMALIZED": 12,
+    "PARTIAL": 44,
+    "NOT_FORMALIZED": 11,
     "document": "docs/CRITICAL_LRP_COVERAGE.md",
     "interpretation": "Statement-level ledger, not a completion percentage."
   },
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-11-30T23:26:08.098251+00:00",
-      "production_commit": "babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b",
-      "source_digest": "3efa4e49dcbd825dafd69f0eb2df4147e3c4be2647026a5839886dafd9e87e18",
+      "verified_at": "2026-12-01T00:18:21.269120+00:00",
+      "production_commit": "48d73dcd272fa654733936a7b896c19756a79aff",
+      "source_digest": "57a7d6e6f34142be47ea5e472c01da612de352e53fc030d20a2822a8427216a3",
       "status": "passed",
-      "scope": "Source-only mirror of eight bounded proof components; canonical model-level susceptibility, full spatial estimates, Gladkov inequality and superprocess limits remain open.",
+      "scope": "Four bounded components added and one route counterexample: high temperature source moments, Gaussian support, HD+ near-mass control and single-branch refutation. Triangle routes, Laplace exponent and left regularity are also integrated. The vdBK candidate with S-complement instead of S was rejected and is not included. I.5.11 is PARTIAL, not FULL.",
       "checks": [
-        "source-only full lake build --wfail",
-        "eight new modules under strict flags",
-        "whole-package audit: zero nonstandard axioms and zero sorryAx",
-        "70 Python tests, including one expected source-only skip",
-        "import closure, semantic closure and source restitution passed"
+        "complete validation script exit 0",
+        "strict elaboration of the seven new source modules plus supporting files",
+        "whole-package audit: no nonstandard axioms; no sorryAx",
+        "71 Python tests passed",
+        "all import/semantic/restitution guards"
       ],
       "paper_fully_formalized": false,
-      "publication": "Pending this integration commit and ordinary push of the existing source-only branch."
+      "publication": "Earlier tracker is fetched on critical-lrp-1-formalization. This later bounded batch is pending integration commit and mirror update."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1635,
+    "lean_files_in_source_digest": 1642,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1631 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1638 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Source-only declarations: 27400",
+      "Production declarations: 27488",
       "Nonstandard axioms: 0",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 70 tests in 47.577s"
+      "Ran 71 tests in 42.143s",
+      "OK"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -64,16 +65,22 @@
   },
   "activity": {
     "current_run": {
-      "id": "smx3u4abc",
-      "state": "solved",
-      "working": 0,
-      "accepted": 8,
+      "id": "smx3wh6u3",
+      "state": "running",
+      "working": 1,
+      "accepted": 7,
       "pending_verdicts": 0,
       "model": "moonshotai/kimi-k3.1-pro",
       "member_step_limit": 180,
       "run_minutes": 720,
-      "topics": [],
-      "scope": "Eight accepted, independently rebuilt bounded components: analytic susceptibility, ray obstruction, canonical positivity, Gladkov route arithmetic, source-ball estimates, mean-field adapters, excursion mass, and near/far spatial moments. These are not completion of their parent statements."
+      "topics": [
+        "Near-critical divergence and regularity",
+        "Finite Gladkov route decomposition",
+        "HD+ near-mass estimates",
+        "Laplace observables and Gaussian support",
+        "Other remaining source obligations"
+      ],
+      "scope": "Seven accepted bounded contributions. The original complement-based vdBK interface is compatible with \\overline S. A later bare-S interpretation and its associated counterexample are rejected and not integrated. Initial text-extraction lost the overbar; that interpretation has been corrected."
     },
     "previous_run": {
       "id": "smx3cyraz",
@@ -83,15 +90,15 @@
       "scope": "All-time revealed weight, general computed-event comparison and configuration-law rescaling."
     },
     "integration": {
-      "state": "committed locally at 152980b132fea1c2aff5b6236703dd8e04ed8797; mirror update pending",
-      "production_commit": "152980b132fea1c2aff5b6236703dd8e04ed8797",
-      "detail": "Eight bounded components now integrated and validated with the full project build, strict module checks, whole-package axiom audit, 70 tests and guards. No source statement is upgraded automatically: mean-field susceptibility, model differential estimates, full higher moments, lattice spatial asymptotics and superprocess convergence remain open.",
+      "state": "seven accepted bounded components validated at the current source snapshot; awaiting integration commit and mirror update",
+      "production_commit": "48d73dcd272fa654733936a7b896c19756a79aff",
+      "detail": "High-temperature moments, real Gaussian support, HD+ near-mass controls, single-branch route counterexample, triangle route formulas, Laplace exponent and susceptibility regularity. I.5.11 is PARTIAL; it is not a completed source lemma. Bare-S vdBK is not integrated. The original complement-based interface is source-correct and should be reviewed anew.",
       "axioms": {
         "nonstandard": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "The 75-statement HTML page is published on the source-only branch critical-lrp-1-formalization at babc8bb1f27a4522a7865d5a2c5f4f7153bd3d9b, independently fetched at the same hash. Subsequent proof inputs are being reviewed/validated locally before the next mirror update. Production GitHub publication via the workflow-containing branch was rejected; publication uses the established source-only route with no .github material.",
+    "delivery_note": "Tracker current at 1be87f0843362aa51dc92258856fd7409e53d4db on the established source-only branch. This new bounded batch needs its integration and source-only mirror commits. No global paper completion or GitHub CI pass is asserted.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."

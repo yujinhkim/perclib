@@ -302,7 +302,7 @@ sixth mixed tree/BK inequality, the critical tail, or the canonical-model
 inputs.
 
 No claim is made here that continuation-branch CI or every open source lemma
-has passed. The current ledger records 20 FULL, 43 PARTIAL, and 12 NOT FORMALIZED numbered
+has passed. The current ledger records 20 FULL, 44 PARTIAL, and 11 NOT FORMALIZED numbered
 items. The change also corrects the former I.4.12 classification: the repaired
 `disjSet` theorem is not the source `apartSet` statement.
 See also [the infinite answer-stream comparison note](docs/CRITICAL_LRP_STREAM_COMPARISON.md).
