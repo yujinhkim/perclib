@@ -319,3 +319,11 @@ component, the mixed-sixth `j=0,i=4` class, and conditional Case-2 first-moment
 asymptotics. These do not establish canonical covariance identification, càdlàg
 processes, the full four-point inequality, all mixed-sixth classes, unconditional
 Case-2 sharpness, or the six remaining NOT FORMALIZED statements.
+
+The [smx58k2i8 packet note](docs/CRITICAL_LRP_SMX58K2I8.md) adds a jointly
+measurable stable density, an old Gaussian-carrier bridge, Case-2 logarithmic
+first-moment error, explicit high-temperature cutoff thresholds, a stopped
+Brownian spatial resolvent derivative, the mixed-sixth `j=0,i=3` class, and
+higher-DFS snapshot/continuation components. These retain their stated critical
+and realization inputs and do not complete I.5.10, all-subcritical sharpness,
+the source covariance/process limit, or the paper.
