@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T22:23:12.708314+00:00",
+  "generated_at": "2026-12-01T22:24:28.609118+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "b02544235975cd7de4ce49a81b9cb23e0171983d",
+    "production_head": "513d0d4d7ed44ba7507eec880fa4c3f487762793",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "b02544235975cd7de4ce49a81b9cb23e0171983d",
+    "mirror_head": "513d0d4d7ed44ba7507eec880fa4c3f487762793",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The older public revision remains 42dd4f4ca3678c4a4d3986e957d75ba792d66981 at this prepush step. The new mirror proof revision b02544235975cd7de4ce49a81b9cb23e0171983d passed independent full validation, but its pages are not yet committed or pushed. The accepted smx58k2i8 successor packets are not in this revision.",
+    "publication": "Published proof revision b02544235975cd7de4ce49a81b9cb23e0171983d and tracker 513d0d4d7ed44ba7507eec880fa4c3f487762793 through the connected repository. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 statements; the paper is not complete. All eight accepted smx58k2i8 packets await their own integration and full validation and are not included here.",
     "preexisting_workflow_edit_unowned": false,
     "source_digest": "15ab3b9305280ebb51de9fb8687bf52fbf2007d56fe10f76268f5c9b122e7784",
     "coverage_digest": "691ad22f0c76f626fc02014581bae1c52d9d3ea447e274437e50597fc5ccae5b"
@@ -354,16 +354,16 @@
       "scope": "All eight packets were independently reviewed, accepted, integrated at production 371f2ac6, and transferred byte-for-byte to mirror b0254423. Both full validations passed. The statement ledger is still 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED."
     },
     "integration": {
-      "state": "smx57g043 mirror validation passed; publication pending",
+      "state": "smx57g043 published and public raw tracker verified",
       "production_commit": "b02544235975cd7de4ce49a81b9cb23e0171983d",
-      "detail": "Production 371f2ac6 and source-only mirror b0254423 share Lean digest 15ab3b9305280ebb51de9fb8687bf52fbf2007d56fe10f76268f5c9b122e7784. Independent mirror validation passed: 29878 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one explicit missing-fixture skip, import closure 1759 and all guards. All 16 proof/document files were byte-compared with production. The generated pages are being refreshed before publication; no CI claim.",
+      "detail": "Mirror proof revision b02544235975cd7de4ce49a81b9cb23e0171983d has Lean digest 15ab3b9305280ebb51de9fb8687bf52fbf2007d56fe10f76268f5c9b122e7784 and passed independent full validation. Tracker commit 513d0d4d7ed44ba7507eec880fa4c3f487762793 was pushed and fetched; its 491711-byte public page was byte-identical to the validated local page with SHA-256 1a1793a6e17cf6be8a88e4d926c51c9adbb855048b2ed66e4094bcfcc2a6efcc. Local validation plus public byte comparison, not GitHub CI.",
       "focused_packets": {
         "accepted": 8,
         "nonstandard_axioms": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "The older public revision remains 42dd4f4ca3678c4a4d3986e957d75ba792d66981 at this prepush step. The new mirror proof revision b02544235975cd7de4ce49a81b9cb23e0171983d passed independent full validation, but its pages are not yet committed or pushed. The accepted smx58k2i8 successor packets are not in this revision.",
+    "delivery_note": "Published proof revision b02544235975cd7de4ce49a81b9cb23e0171983d and tracker 513d0d4d7ed44ba7507eec880fa4c3f487762793 through the connected repository. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 statements; the paper is not complete. All eight accepted smx58k2i8 packets await their own integration and full validation and are not included here.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."

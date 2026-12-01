@@ -2,17 +2,17 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T22:23:12.708314+00:00`. Schema: `1`. Source digest: `15ab3b9305280ebb51de9fb8687bf52fbf2007d56fe10f76268f5c9b122e7784`.
+Generated: `2026-12-01T22:24:28.609118+00:00`. Schema: `1`. Source digest: `15ab3b9305280ebb51de9fb8687bf52fbf2007d56fe10f76268f5c9b122e7784`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `b02544235975cd7de4ce49a81b9cb23e0171983d` |
-| Local source-only mirror | `b02544235975cd7de4ce49a81b9cb23e0171983d` |
+| Committed production revision | `513d0d4d7ed44ba7507eec880fa4c3f487762793` |
+| Local source-only mirror | `513d0d4d7ed44ba7507eec880fa4c3f487762793` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `smx57g043 mirror validation passed; publication pending` |
+| Current integration batch | `smx57g043 published and public raw tracker verified` |
 | Current source validation | **passed_for_this_source_snapshot** |
 | Current research run | `smx58k2i8`: `solved`, 0 working, 8 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
@@ -62,7 +62,7 @@ Quota status: No weekly quota meter is exposed by the available session tools. D
 
 ## Delivery and maintenance
 
-The older public revision remains 42dd4f4ca3678c4a4d3986e957d75ba792d66981 at this prepush step. The new mirror proof revision b02544235975cd7de4ce49a81b9cb23e0171983d passed independent full validation, but its pages are not yet committed or pushed. The accepted smx58k2i8 successor packets are not in this revision.
+Published proof revision b02544235975cd7de4ce49a81b9cb23e0171983d and tracker 513d0d4d7ed44ba7507eec880fa4c3f487762793 through the connected repository. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 statements; the paper is not complete. All eight accepted smx58k2i8 packets await their own integration and full validation and are not included here.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:
