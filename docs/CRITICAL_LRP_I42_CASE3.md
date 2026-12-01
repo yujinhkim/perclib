@@ -106,3 +106,27 @@ independent source-asserted input.
 Accordingly, the source coverage remains partial. These proofs reduce explicit dependencies;
 they do not claim Proposition I.4.2 Case 3, ∇-tail decay, a critical finite full-lattice
 susceptibility, or any of the main high-dimensional asymptotic theorems.
+
+## The normalized canonical asymptotic
+
+`Analysis/Cutoff/PowerLawI42` now proves a genuine exact power-law statement, not merely a scalar
+solution of the ODE:
+$$\frac{(M.cutMassAt\,r\,0).toReal}{(\alpha/\beta_c) r^\alpha}\longrightarrow 1
+\qquad (r\to\infty).$$
+The general theorem takes finite cutoff first moments on a positive tail, finite uncut critical open
+triangle, `nablaSup` tending to zero and an infinite uncut critical mean. The source-input theorem
+uses the actual `SubcriticalFiniteMean` in place of the tail-moment premise, so strict subcritical
+domination supplies every required cutoff mean rather than a fictitious `βA<1` premise.
+
+The source ODE is derived almost everywhere off attained radii. On every `[r₀,R]` of a positive
+finite-mean tail, the proof builds a derivative majorant from the exact power law and the finite
+second moment at `R`; endpoint continuity at `R+1` and finiteness of the corner set give genuine
+`AbsolutelyContinuousOnInterval`. No differentiability at a corner or tail-wide excluded-mass
+continuity is assumed. Positive critical intensity follows because zero intensity has root-cluster
+mean one, and real divergence uses finiteness guarded conversions.
+
+**Still open:** sharpness itself, the finite triangle and its radial-tail limit at an instantiated
+canonical law, the uncut critical mean being infinite, alternatives 1–2, and conclusion (b). In
+particular the radial-tail prerequisite is input to this conditional asymptotic, not deduced here
+from triangle finiteness alone. The row therefore stays PARTIAL despite having the exact final
+formula.

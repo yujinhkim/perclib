@@ -43,3 +43,14 @@ countable-family independence theorem, a genuinely random non-vacuity example,
 and compiled counterexamples. This advances beyond fixed `T` while retaining
 an explicit self-determination condition. The actual finite decision-tree
 transcript formulation and the full Gladkov inequality remain unproved.
+
+## General finite syntax, DFS and window limit
+
+The later modules `DecisionTree/HK/FiniteTree/Basic`, `FiniteDFS/{Defs,Main,Audit}`
+and `WindowLimit` respectively prove arbitrary well-formed finite four-way-tree
+HK, concrete terminating DFS route partitions on every finite simple host, and
+the finite-to-infinite induced-window passage. These are substantial but
+separate inputs. Their syntaxes have not been connected into a general DFS
+amalgamation bound; general route-specific vdBK is also absent. See
+[the detailed scope ledger](CRITICAL_LRP_SMX434DKV.md). Consequently
+`GladkovInput` is still not established generally and I.2.7 remains PARTIAL.

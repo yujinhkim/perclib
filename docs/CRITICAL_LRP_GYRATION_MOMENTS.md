@@ -114,3 +114,16 @@ global one by shrinking its constant on the bounded initial interval. **Importan
 the spatial-moment conclusions hold only beyond an explicit large-radius threshold. Supplying the
 initial interval and instantiating the first-moment/Case3HD hypotheses remain open, so I.5.11 does
 not become FULL.
+
+## Small-radius obstruction after the eventual bounds
+
+`Analysis/GyrationMoments/SmallRadius` subsequently proves that the exact
+power-law witness with normalized norm `2‖·‖∞` has zero cutoff kernel and zero
+positive radial spatial moments at every `r ≤ 2`. It therefore refutes the
+literal positive all-radius lower bounds on that witness, including Case 3 at
+`r = 3/2` where the logarithm is positive. This does not establish every HD+
+premise on the witness, does not contradict the eventual bounds above, and is
+not a declaration that Hutchcroft's lemma is false. An edge-derived positive
+summand for every radius above two is proved under positive critical intensity.
+See [the integration note](CRITICAL_LRP_SMX434DKV.md). The initial interval and
+instantiating first-moment/HD inputs remain open, and I.5.11 remains PARTIAL.

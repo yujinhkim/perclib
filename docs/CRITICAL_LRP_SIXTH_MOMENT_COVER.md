@@ -81,3 +81,14 @@ comb centre is summed as an erroneous volume factor; only those obsolete centres
 inside the probability event, with both attachment positions retained in the diagram. The empty
 configuration realizes a fully collapsed instance. Other second-attachment positions still need
 their own realization/evaluation, so the whole p = 6, k = 2 bound remains open.
+
+## A second-spine attachment class
+
+`Correlation/SixPoint/MixedSixth/SecondSpine` proves the separate split
+`j = 2, i = 6` for every `k : Fin 15`. Its raw nine-walk realization becomes
+seven finite certificates, again with two genuine joint groups and five
+singleton connections. Both peel orders evaluate to `(E|K|²)²(E|K|)⁵` without
+assuming finite moments. Repeated terminals and attachment positions are kept
+explicit. This class adds to rather than replaces the `i = 7` result. No claim
+is made that the remaining positions, the 945-shape cover or Lemma I.4.16 are
+complete; see [the detailed review note](CRITICAL_LRP_SMX434DKV.md).

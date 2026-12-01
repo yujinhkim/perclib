@@ -692,6 +692,15 @@ public import PercLib.CriticalLRP.Correlation.Gladkov.DFS.Main
 public import PercLib.CriticalLRP.Correlation.Gladkov.DFS.Audit
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.Radius
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.ResidualSecond.Main
+public import PercLib.CriticalLRP.Analysis.Cutoff.PowerLawI42
+public import PercLib.CriticalLRP.Tightness.RandomBoxExit.Basic
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.SecondSpine.Defs
+public import PercLib.CriticalLRP.Correlation.Gladkov.WindowLimit
+public import PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.Main
+public import PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.Audit
+public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.HK.FiniteTree.Basic
+public import PercLib.CriticalLRP.Analysis.Sharpness.BoundedIntensity.Defs
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.SmallRadius
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

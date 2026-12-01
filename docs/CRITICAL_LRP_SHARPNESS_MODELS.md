@@ -31,11 +31,14 @@ At `β = log 2`, however, root percolation remains zero while expected volume is
 precisely that the inference `θ = 0 ⇒ finite mean` is false as a general
 implication in the interface.
 
-## What this does not identify
+## What this did not identify initially, and the later threshold closure
 
-Only `criticalBeta binaryTreeKernel _ ≤ logTwo` is proved, not equality. The
-missing structural step for equality would identify every infinite component
-with a rooted infinite forward subtree, not merely use the root calculation.
+At the time this note was first written, only
+`criticalBeta binaryTreeKernel _ ≤ logTwo` was proved, not equality. The missing
+structural step for equality was to identify every infinite component with a
+rooted infinite forward subtree, not merely use the root calculation.
+`Models/BinaryTree/CriticalPoint/CriticalPoint` subsequently proved that step
+and the equality. The following lattice limitation is unchanged.
 
 This model also does not establish
 
@@ -60,9 +63,20 @@ infinite cluster almost surely. The quantifier over all vertices is essential;
 a finite root expectation alone does not preclude unbounded expectation at
 some other root.
 
+## Strict-threshold bounded-intensity obstruction
+
+`Analysis/Sharpness/BoundedIntensity/Defs` combines this bush with a scaled
+binary tree. It proves `1 < β_c`, zero percolation and infinite rooted first
+mean at parameter one, and a pointwise intensity bound even though row sums are
+unbounded. This sharpens the generic obstruction beyond the empty threshold
+set. It remains nontransitive and outside the uniform-row-mass high-temperature
+hypotheses; it is neither proof nor refutation of canonical lattice sharpness.
+See [the review note](CRITICAL_LRP_SMX434DKV.md).
+
 ## Verification
 
-The module passes focused `lake build --wfail` compilation and all 37 focused
+The integrated modules pass focused `lake build --wfail` compilation and their
 axiom audits use only `propext`, `Classical.choice`, and `Quot.sound`. These are
-local checks on the integrated candidate, not upstream CI or a claim of source
-lattice sharpness.
+local checks on integrated declarations, not upstream CI or a claim of source
+lattice sharpness. Current whole-package validation is recorded separately in
+the validation marker rather than inferred from this historical note.
