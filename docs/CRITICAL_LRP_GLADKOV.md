@@ -1,9 +1,26 @@
 # Conditional Gladkov mixed-moment bound (I.2.8)
 
-`CriticalLRP/Correlation/Gladkov.lean` proves Corollary I.2.8 from the exact
-Gladkov inequality. The user explicitly allowed that inequality to be assumed
-for now. It is represented by `GladkovInput`, not by a custom axiom and not by a
-standalone proof of Theorem I.2.7.
+`CriticalLRP/Correlation/Gladkov.lean` proves Corollary I.2.8 from exact
+Gladkov structure `GladkovInput`, not from a custom axiom.
+
+**Status update.** `Correlation/Gladkov/InfiniteAssembly.lean` now proves this
+input as `gladkovInput_native` for every native bond profile on every countable
+vertex type, using the completed finite-host DFS theorem on literal restricted
+finite windows and then continuity to the infinite-volume native law. Arbitrary
+loop parameters and coincident targets are handled explicitly, and the exact
+constant eight is preserved. `three_point_sq_le_intensityProfile` is the source
+intensity specialization. Earlier sections below retain the partial-development
+record.
+
+`Correlation/Gladkov/InfiniteMoments.lean` then proves
+`mixed_moment_le_of_gladkov_native` and
+`mixed_moment_le_of_gladkov_cutoff_native`, removing that former input from the
+I.2.8 consumers. Root independence remains an explicit hypothesis in the
+abstract statement, and the cutoff specialization uses its established
+translation-invariance construction. No moment-finiteness inference is made.
+The general construction does not by itself identify an arbitrary transitive
+graph with the present native root-independence interface, so this does not
+substitute for a source-domain audit of the full transitive-graph I.2.8 claim.
 
 ## Main statement
 

@@ -24,9 +24,29 @@ full-native-coordinate variant is stated separately.
 
 ## Open obligations
 
-This is structural continuation input, not Gladkov's probabilistic assembly.
-Theorem 5.2's continuation/HK lower bound, its ratio and its conditional
-probability/measurability steps remain open. So are the final-path/off-path
-geometric witnesses, exact route upper bounds, `GladkovInput`, I.2.7 and the
-infinite-volume consequence. No route event is falsely claimed to be
+This is structural continuation input, not by itself Gladkov's probabilistic
+assembly. The later independently rebuilt `DecisionTree/HK/Continuation`
+packet proves the abstract finite-tree square and ratio bounds for both
+increasing and decreasing refinement events; see
+`CRITICAL_LRP_CONTINUATION_HK.md`. Instantiating all of its concrete DFS
+continuation, AllS and complete-run-decidability premises, and assembling the
+route-specific ratio and conditional probability/measurability steps, remain open. The subsequent independently
+rebuilt `RouteGeometry/Basic` packet supplies the final-path/off-path witnesses
+and exact-factor-two route upper bounds; see `CRITICAL_LRP_DFS_ROUTE_GEOMETRY.md`.
+Its left event is an upper-bound superset, not an equality with the full
+second-copy route event. Continuation/HK, route-level numerator identification,
+`GladkovInput`, I.2.7 and the infinite-volume consequence remain open. No route event is falsely claimed to be
 upper-closed merely because it has now been decided on a domain.
+
+
+## Completed constant-eight finite assembly
+
+`Continuation/Adapter` proves the former concrete missing obligations:
+`Continues`, `AllS`, and complete-run decidability of actual first-target routes.
+It uses the exact concrete final DFS state rather than a leaf-answer hypothesis.
+The full native continuation decides arbitrary events; host-only continuation
+retains only route decidability, not arbitrary off-host connection decidability.
+`Continuation/FullAssembly.three_point_sq_le_finite_dfs` consequently proves
+`law q (conn root b ∩ conn root c)^2 ≤ 8 * law q (conn root b) * law q (conn b c) *
+law q (conn c root)` with only `b≠c` and host support. General `GladkovInput`,
+infinite volume, and the first unrefined `abc` application remain outside.

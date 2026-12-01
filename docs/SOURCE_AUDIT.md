@@ -252,6 +252,36 @@ infinite-volume differentiation steps. WIKI's separate percolation argument
 36PN is not reviewed by this record. Source acceptance, a full Ising proof,
 and Lean correspondence remain open. No source snapshot is edited.
 
+### LRP-RADIUS-01: the weighted-triangle radius needs an explicit compatibility repair
+
+Source: Hutchcroft, arXiv:2508.18807v1, proof of Lemma I.5.12 (p. 65).
+The paper requires `R ≥ 2*r` and then suggests `R=r^(α/2)` in Case 2, and
+`R=r*sqrt(log r)` in Case 3.
+
+At `α=2`, the unscaled Case-2 choice gives `R=r`, so `R≥2*r` cannot hold for
+any `r>0`. The Case-2 packet uses the explicit alternative `R=2*r^(α/2)` and
+proves `2*r ≤ R` for `r≥1`, which is the correct compatible range `2≤α`.
+Its `two_mul_le_two_mul_rpow_div_two` declaration makes that restriction
+visible instead of silently accepting the unscaled radius.
+
+For the Case-3 radius, the auxiliary side condition is exactly
+`2*r ≤ r*sqrt(log r)` if and only if `4≤log r`. In particular it fails at
+`r=2`. The corresponding theorem is
+`two_mul_le_case3OptimizedRadius_iff`, with negative endpoint evidence in
+`not_two_mul_le_case3OptimizedRadius_at_two`. The literal optimized range is
+therefore restricted to `exp 4≤r`. A separate `3*R` radius is proved on the
+full `r≥2` range, with an explicit factor `9` added to the near upper bound
+rather than hidden in an asymptotic constant.
+
+These are genuinely auxiliary radius-compatibility repairs, not a
+counterexample to the lemma's eventual power-law or logarithmic estimates.
+A finite-radius repaired argument may establish a valid global upper bound
+with a different explicit constant, but the formal project does not infer the
+full lemma merely by choosing a larger radius. The first-moment/HD inputs,
+the `0<α<2` Case-2 scope, and the final source-window optimization remain
+separate obligations. The original source must not be changed silently, and
+this record does not downgrade the theorem to a source error.
+
 ## 4. Other high-priority formulation reviews
 
 These are review items, not a claim that every corresponding published theorem is false.

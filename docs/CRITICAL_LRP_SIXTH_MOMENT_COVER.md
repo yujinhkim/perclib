@@ -101,3 +101,24 @@ all nine walks and their edge disjointness, giving two joint groups and five
 singletons. Its root-joint and residual-chain sums evaluate exactly to
 `(E|K|²)²(E|K|)⁵` without moment finiteness. This still leaves other attachment
 positions and the full mixed-sixth assembly open; it is not a complete 945-cover.
+
+## Completion of all eight attachment positions at `j=2`
+
+The `ThirdArm`, `FourthArm`, `FirstSpine`, `SecondSpine`, `SecondArm` and
+`ResidualSecond` modules respectively cover `i=3,4,5,6,2,7`. Two independently
+reviewed packets from `smx54j170` now close the remainder:
+
+* `RootArm` covers `i=0` by constructing two genuine joint certificates and five
+  singleton certificates from all nine walks and splitting the root arm at the
+  second landing point. Exact first-spine evaluation is applied after exchanging
+  terminal roles; the realization geometry itself is a distinct proof.
+* `FirstJointArm` covers `i=1` by a comb reflection into the fourth-arm
+  certificate, preserving the joint edge `Nodup` and both literal landing
+  conditions. A separate root-on-origin peel and a transported root-chain
+  evaluation cover all terminal roles.
+
+Every class includes all fifteen terminal labellings and permits arbitrary
+coincidences without deleting arms. At `j=2`, this closes all eight attachment
+positions, with the separately retained factor two for the two same-arm orders
+at `i=2`. This does **not** assemble other first splits, absorb the constructive
+840 shape count into the printed 945, or prove arbitrary Lemma I.4.16.

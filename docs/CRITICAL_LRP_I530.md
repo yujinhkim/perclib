@@ -46,7 +46,56 @@ Fourier uniqueness. It also proves a genuine `HasDerivAt` at `λ=1` for
 identities. This is the Fourier-transformed Brownian branch of (I.5.43), with
 the factor two and covariance normalization retained.
 
-Open still are the actual `Pi_lam` construction and self-similarity, pointwise
-density differentiation and the full spatial form of (I.5.43), and analytic
-regularity/local domination for the source kernels. The line-graph corollary and
+`LevyAnalysis/BrownianHeat/Basic`, rebuilt from `smx51hdph/m1`, proves a genuine
+pointwise semigroup for real Gaussian heat densities at positive variances. It
+starts from the actual Gaussian measure convolution, obtains a.e. density equality
+by `withDensity` uniqueness, and upgrades to pointwise equality by continuity and
+integrability. Centered, normalized-ENNReal and exponential-weighted forms are
+included, with the source's factor two retained. This is not the more resolvent
+integral itself: construction of the stopped spatial density, Tonelli/Fubini in
+the time variables, pointwise identification of convolution representatives and
+differentiation of the time integral remain open, as are the higher-dimensional
+covariance case and the time-zero Dirac boundary.
+
+`LevyTransition/{Basic,Scaling,TreeAdapter}` (smx51hdph/m6) constructs fixed-time
+laws for symmetric Levy measures from finite compound-Poisson mixtures, via
+tightness and Levy continuity. It proves their convolution semigroup and the
+literal `Pi_lam` generator identification, then transports the explicitly
+transported RN representatives with `λ^{-d}`. This yields pointwise
+`p1_t(x)=λ^d pLam_(λ^αt)(λx)` for these representatives, and instantiates
+the generic stopped-kernel and arbitrary-tree scaling identities with exact
+clock, Haar and monomial constants.
+
+The absolute continuity premise was first stated for all `t : ℝ≥0`, but
+`LevyTransition/AbsoluteContinuity` proves it cannot hold at zero, since the
+marginal there is Dirac. It also proves the exact finite-activity atom and
+off-zero Haar-AC without transporting AC across an infinite-activity limit.
+The new variants `withDensity_piOneDensity_of_pos` and
+`withDensity_piLamDensity_of_pos` use only the nonzero-time premise and a
+positive real time. That premise remains unproved, so the RN representatives
+are not established source transition densities merely by their algebraic
+scaling identity. See [the Lévy scope note](CRITICAL_LRP_LEVY_TRANSITION.md).
+
+No cadlag path-space construction is supplied. See
+[the Levy-transition scope note](CRITICAL_LRP_LEVY_TRANSITION.md).
+
+Open still are fixed-time absolute continuity and path-space marginals as a
+cadlag process, pointwise density differentiation and the full spatial form
+of (I.5.43), and analytic regularity/local domination for the source kernels. The line-graph corollary and
 scaling-limit theorem are not deduced. I.5.30 is therefore PARTIAL, not FULL.
+
+
+## The pointwise one-dimensional Brownian branch
+
+`LevyAnalysis/BrownianStoppedDensity/Basic` goes beyond the earlier Fourier and
+semigroup prerequisites for the centred unit real Gaussian. It constructs the
+actual exponential- and Gamma(2,1)-timed heat densities, proves pointwise
+`κρ⋆κσ=κ(ρ∗σ)` by ENNReal Tonelli, and differentiates under the time integral
+using explicit integrable domination. At `λ=1`,
+`hasDerivAt_realBrownianResolventDensity_inv_sq_toReal_lconvolution` proves
+`d/dλ ∫ exp(-λ⁻²s)p_s(x) ds = 2*((κ₁⋆ₗκ₁)x).toReal`. Thus the spatial form of
+(I.5.43) is now proved for the actual unit-covariance one-dimensional carrier,
+including at every `x`, also `x=0`. It is not generalized to arbitrary
+covariance or to the `α<2` branch. Full tree recurrence, analytic domination of
+general source kernels, càdlàg processes and the canonical percolation limit
+remain open; I.5.30 stays PARTIAL. See [the detailed note](CRITICAL_LRP_BROWNIAN_STOPPED_DENSITY.md).

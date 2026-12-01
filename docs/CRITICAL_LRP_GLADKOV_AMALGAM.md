@@ -54,9 +54,19 @@ separate inputs. The subsequent `FiniteDFS/Tree/Basic` adapter identifies the
 finite-tree evaluation with actual DFS revealment, and
 `DecisionTree/VDBK/FiniteTree/Basic` proves general complement-`S` vdBK on that
 syntax. The subsequent `FiniteDFS/Continuation/Basic` supplies the actual old-leaf
-continuation tree and its local second-copy behaviour, but leaves Theorem 5.2's
-continuation/HK assembly, off-path geometry and route-specific vdBK bounds open.
-See [the continuation note](CRITICAL_LRP_CONTINUATION.md) and
+continuation tree and its local second-copy behaviour. The independently
+reviewed `DecisionTree/HK/Continuation` packet supplies abstract finite-tree
+continuation/HK lower bounds for increasing and decreasing refinements, but not
+the complete concrete DFS assertions needed to assemble those bounds. See
+[that scope note](CRITICAL_LRP_CONTINUATION_HK.md). Independently reviewed
+`FiniteDFS/RouteGeometry/Basic` now supplies the concrete final path,
+off-path connectors and complement-`S` ordered forcing certificates, and proves
+the exact-factor-two route upper estimates on every finite simple host. Its
+left event retains only the second-copy connection needed in a valid superset;
+it is not asserted equal to the source's full route event. Continuation/HK,
+route-level numerator identification, `GladkovInput`, and the complete finite
+and infinite theorem remain open. See [the route-geometry note](CRITICAL_LRP_DFS_ROUTE_GEOMETRY.md),
+[the continuation note](CRITICAL_LRP_CONTINUATION.md) and
 [the detailed scope ledger](CRITICAL_LRP_SMX434DKV.md).
 Consequently `GladkovInput` is still not established generally and I.2.7 remains
 PARTIAL.
@@ -64,3 +74,16 @@ PARTIAL.
 A later `RandomRoutes` packet supplies exact finite-seed identity under a
 combinatorial flip, not fixed-host PDFS or its pivot involution. `FiniteDFS/Influence`
 similarly retains per-route continuation hypotheses explicitly.
+
+
+## Finite constant-eight route assembly
+
+The actual concrete adapter now proves `Continues`, `AllS` and complete-run
+decidability for preliminary first-hit events. Native revelation of all
+coordinates supplies arbitrary refined-event decidability without faking
+host-only connection coverage. After the joint/HK numerator and route upper
+bound are combined, `Continuation/FullAssembly.three_point_sq_le_finite_dfs`
+proves the exact constant-eight inequality on every finite simple host with an
+inhomogeneous host-supported Bernoulli law and distinct targets. The earlier
+conditional route assembly was an intermediate interface, not this final
+statement. General `GladkovInput` and infinite-volume I.2.7 remain open.

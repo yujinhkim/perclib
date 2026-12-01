@@ -29,21 +29,90 @@ assumed finite, and there is no `toReal ∞ = 0` shortcut.
 two `Wt (d-4) 0` kernels for `d>8`, bounds its sum by the explicit production
 `convConst d 4 4 0 0`, and applies that bound to `case2Near` for every `R` and
 translate `z`. Its weighted-triangle corollary still includes the far term and
-the exact cutoff first moment; no infinite-radius limit is asserted.
+the exact cutoff first moment.
+
+`WeightedTriangle/GtEightLimit` (independently reviewed and rebuilt from
+`smx54j170/m6`) takes the actual finite-radius limit for `d>8`. First,
+`tendsto_case2FarConst_atTop` proves that `case2FarConst` tends to zero.
+At a **supplied** finite cutoff first moment,
+`tendsto_case2FarTerm_atTop` gives convergence of the whole ENNReal far term;
+there is no `0 * ∞` or `toReal ∞ = 0` conversion. The source-radius inequality
+for every `R≥2r` and `ge_of_tendsto` then give
+`weightedTriangleX_le_gt_eight_sourceBall_of_cutMoment_ne_top`.
+
+The normalized first-moment asymptotic of Proposition I.4.2 is still an explicit
+input `hP`. It discharges the moment-finiteness side condition using the existing
+`cutMoment_one_ne_top_of_asymptotic` theorem, rather than deriving sharpness.
+Finally, `weightedTriangles_le_gt_eight_sourceBall_of_asymptotic` bounds both the
+original and shifted literal triangles, for `r≥2` and `z` in the source ball, by
+the explicit product of `case2NearConst` and `convConst d 4 4 0 0`. This closes
+the `d>8` source-radius comparison under `hHD` and `hP`; it does not discharge
+those inputs or assert Case 2 when `d=7,8`.
 
 `WeightedTriangle/NearSeven` proves the `d=7` estimate by finite
 Cauchy--Schwarz, exact `Wt_sq`, translated reindexing and the lattice ball-shell
 estimate. Every supported summand is contained in a constructed finite integer
 box, so the bound also holds for the exact infinite ENNReal indicator family.
 The bound is `ballShellConst 7 1 0 * (1+‖z‖+R)`, with an `O(R)` corollary at the
-source relative scale `‖z‖ ≤ R/2`. The adapter from a general `M.d=7` source
-model to these `Fin 7 → ℤ` statements remains to be written.
+source relative scale `‖z‖ ≤ R/2`.
+
+`WeightedTriangle/AdapterSeven`, independently rebuilt from `smx51hdph/m8`,
+transfers these estimates to a general `SourceModelData M` with `M.d=7`.
+Dependent model substitution transports the vertex type and all norm instances;
+there is no unsupported type equality assumption. At the source-ball side
+conditions the bound uses
+`ballShellConst 7 1 0 * (5/4 + 1/(2*srcLowerUnit M.S)) * R`. The denominator
+comes from `srcLowerUnit M.S * ‖z‖ ≤ r` and must not be silently suppressed.
+The corresponding weighted-triangle estimate retains the exact far coefficient
+and cutoff first moment; no finite-moment premise is added.
+
+`WeightedTriangle/NearEight`, rebuilt from `smx51hdph/m2`, gives the critical
+finite-ball estimate by exact lattice shells and harmonic sums. Cauchy--Schwarz
+squares each exponent-four kernel to the actual exponent-eight weight, and a
+finite filtered box supplies the exact infinite ENNReal indicator bound. General
+relative-scale and `M.d=8` adapters follow by dependent model substitution. At
+the source ball the retained `srcLowerUnit` denominator gives an explicit
+constant times `1+log R`; the weighted-triangle corollary still has its exact
+far coefficient and first cutoff moment. The marginal logarithmic-convolution
+theorem is not used with hypotheses it does not satisfy.
+
+`WeightedTriangle/Case3/{Basic,Main,Near}` (smx51hdph/m7) gives a scoped
+Case-3 near/far construction. Its HD-shell premise is derived from actual
+source-norm HD(3), and it proves the uncut and cutoff-inner `Wt 2 2` convolutions.
+Cauchy--Schwarz and the `Wt 4 2`, `Wt 4 4` ball-shell sums yield an explicit
+`R²(log(2+R))^(-3)` near bound, with the exact dimension-six adapters. The far
+term retains `(log(1+R))^(-2)` times the exact first cutoff moment, without
+finiteness assumptions.
+
+**This is not the source's displayed near decomposition.** The formal window is
+`1+‖z-x‖≤R`, whereas the printed Case-3 near sum uses `‖x‖≤R`. Equality of
+those regions is neither assumed nor used. The subsequent
+`WeightedTriangle/Case3/Comparison` proves a three-way split: the literal
+`‖x‖≤R` near part, the annulus with `R<‖x‖` and `1+‖z-x‖≤R`, and the genuine far part.
+The source near part is contained at `1+‖z‖+R`; the annulus is bounded by the
+original `case3Near`. The two radii and both near pieces are kept distinct by
+the subsequent conditioning of `Case3/Unification`; they are not collapsed.
+See [the Case-3 scope note](CRITICAL_LRP_I512_CASE3.md).
 
 ## Remaining obligations
 
-This does not complete Lemma I.5.12. Open items are the `d=8` logarithmic near
-estimate, the general `M.d=7` adapter, optimization of `R`, the first-moment
-comparison and far-term argument, and Case 3 with its logarithmic factors.
+`Case3/Unification` (independently reviewed and rebuilt from `smx54j170/m8`)
+now combines the literal source window, the enlarged near radius and the annulus.
+With `q=1/(2*srcLowerUnit M.S)`, it proves `R≤1+‖z‖+R≤(q+2)R` and charges
+both near pieces at `(1+(q+2)^2)*case3OptimizedNearConst`. It then evaluates
+`R=r√log r` only for `exp 4≤r`, and the separate compatible `3R` radius on
+`r≥2` with its explicit factor 9. The exact `M.cutMoment 1 r` is retained until
+an explicit polynomial comparison or the normalized first-moment limit is
+supplied. The eventual unshifted result has the stated positive normalization
+and source positivity hypotheses, not a gratuitous finiteness assumption.
+A coordinator-added corollary applies `shiftedWeightedTriangleX_eq_weightedTriangleX`
+to get the same eventual estimate for the second literal triangle.
+
+This still does not complete Lemma I.5.12. The conditional `d>8` limit and
+the conditional Case-3 two-window/two-triangle comparison above are proved,
+but dimensions seven and eight retain their radius/first-moment assembly.
+The canonical `hHD` and Proposition I.4.2 inputs remain open in every regime.
+
 
 `Analysis/GyrationMoments/WeightedTriangle/Shifted/Basic` subsequently defines
 `shiftedWeightedTriangleX` with literal `sqEuclid (y-x)` and the same cutoff legs,
@@ -55,3 +124,17 @@ constants. This supplies the second sum, not a new dimension-regime estimate.
 
 The HD two-point bound remains a source hypothesis rather than a
 canonical lattice theorem. Accordingly I.5.12 is PARTIAL, not FULL.
+
+
+## Radius optimization
+
+See [the dedicated radius note](CRITICAL_LRP_I512_RADIUS.md). It records the
+Case-2 factor-two radius repair at `2≤α`, the exact `R=r√log r` admissibility at
+`4≤log r` in Case 3, and the explicit compatible 3R radius with factor 9 on the
+full `r≥2` range. It also records the optimized d7/d8 bounds and how the standard
+first-moment asymptotic supplies only eventual first-moment comparisons with
+the required ENNReal/finiteness treatment. The first unscaled alpha-radius and
+its compatibility with an arbitrary finite radius are not asserted. Case-3's
+source-window and enlarged-radius comparison, optimized scaling and eventual
+two-triangle bound are now proved under the explicit inputs described above;
+this does not amount to a canonical instantiation of Lemma I.5.12.

@@ -25,13 +25,25 @@ results.
   The `^2` applies only to the joint three-point probability. `x` is universally
   quantified in the structure's parameters, so permutations of any intended
   triple can be instantiated.
-- **Reason for inclusion:** the user explicitly permitted assuming Gladkov's
-  inequality for now.
+- **Reason for inclusion:** this was introduced as a temporary, explicit
+  hypothesis for the I.2.8 consumer, never as a custom axiom. The countable
+  native statement considered here is no longer an unproved assumption.
 - **Non-vacuity:** the same file has a compiling singleton-vertex witness,
   including the proof that self-connection has measure one.
-- **Still owed:** a proof of this input on the source's arbitrary weighted
-  graphs. No decision-tree FKG/BK or DFS proof is claimed. In particular,
-  I.2.7 is not thereby formalized as a proved theorem.
+- **Current proof status:** `Correlation/Gladkov/InfiniteAssembly.lean` now
+  proves `gladkovInput_native` for **every profile on every countable vertex
+  type**. It applies the finite DFS theorem to literal restricted laws on
+  concrete finite vertex windows, erases loop-coordinate profiles with the
+  proved connection-event invariance, handles equal targets directly, and
+  invokes the already checked continuation-to-infinity limit. The source
+  intensity corollary `three_point_sq_le_intensityProfile` retains arbitrary
+  finite `J : Sym2 V → ℝ≥0`, `β : ℝ≥0`, all three arms and the exact constant
+  eight. There is no support, distinct-target, finite-window, transitivity or
+  replacement-native-law premise. This is the completed countable native
+  I.2.7 statement in the repository's bond interface; it does not claim a
+  new encoding of uncountable carriers or the higher-k inequalities.
+  The earlier bounded finite and infinite-limit steps are retained in
+  `docs/CRITICAL_LRP_GLADKOV.md` as the development record.
 - **Consumers:** `mixed_moment_le_of_gladkov` and
   `mixed_moment_le_of_gladkov_cutoff`. These prove conditional I.2.8, not an
   unconditional four-point or higher-k Gladkov-type result.
