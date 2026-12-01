@@ -50,7 +50,14 @@ The later modules `DecisionTree/HK/FiniteTree/Basic`, `FiniteDFS/{Defs,Main,Audi
 and `WindowLimit` respectively prove arbitrary well-formed finite four-way-tree
 HK, concrete terminating DFS route partitions on every finite simple host, and
 the finite-to-infinite induced-window passage. These are substantial but
-separate inputs. Their syntaxes have not been connected into a general DFS
-amalgamation bound; general route-specific vdBK is also absent. See
-[the detailed scope ledger](CRITICAL_LRP_SMX434DKV.md). Consequently
-`GladkovInput` is still not established generally and I.2.7 remains PARTIAL.
+separate inputs. The subsequent `FiniteDFS/Tree/Basic` adapter identifies the
+finite-tree evaluation with actual DFS revealment, and
+`DecisionTree/VDBK/FiniteTree/Basic` proves general complement-`S` vdBK on that
+syntax. The continuation tree, off-path geometry and route-specific vdBK bounds
+remain absent. See [the detailed scope ledger](CRITICAL_LRP_SMX434DKV.md).
+Consequently `GladkovInput` is still not established generally and I.2.7 remains
+PARTIAL.
+
+A later `RandomRoutes` packet supplies exact finite-seed identity under a
+combinatorial flip, not fixed-host PDFS or its pivot involution. `FiniteDFS/Influence`
+similarly retains per-route continuation hypotheses explicitly.

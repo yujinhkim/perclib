@@ -92,3 +92,12 @@ assuming finite moments. Repeated terminals and attachment positions are kept
 explicit. This class adds to rather than replaces the `i = 7` result. No claim
 is made that the remaining positions, the 945-shape cover or Lemma I.4.16 are
 complete; see [the detailed review note](CRITICAL_LRP_SMX434DKV.md).
+
+## A first-spine attachment class
+
+`Correlation/SixPoint/MixedSixth/FirstSpine` proves the additional split
+`j = 2, i = 5`, again for every terminal label. The comb reflection preserves
+all nine walks and their edge disjointness, giving two joint groups and five
+singletons. Its root-joint and residual-chain sums evaluate exactly to
+`(E|K|²)²(E|K|)⁵` without moment finiteness. This still leaves other attachment
+positions and the full mixed-sixth assembly open; it is not a complete 945-cover.

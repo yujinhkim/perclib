@@ -127,3 +127,13 @@ not a declaration that Hutchcroft's lemma is false. An edge-derived positive
 summand for every radius above two is proved under positive critical intensity.
 See [the integration note](CRITICAL_LRP_SMX434DKV.md). The initial interval and
 instantiating first-moment/HD inputs remain open, and I.5.11 remains PARTIAL.
+
+## Case-2 decomposition for the weighted triangle
+
+`Analysis/GyrationMoments/WeightedTriangle/Basic` proves a genuine near/far
+component of Lemma I.5.12: the literal cutoff squared-Euclidean weighted
+triangle is bounded by an explicit near-kernel sum and the exact cutoff first
+moment times the far factor. The uncut twofold-convolution estimate is derived
+from the stated HD two-point hypothesis. Full near-regime estimates, radius
+optimization, Case 3, and the second shifted sum remain open. See
+[the I.5.12 scope note](CRITICAL_LRP_I512.md).
