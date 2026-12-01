@@ -1,7 +1,8 @@
-# Accepted bounded contributions from `smx434dkv` and `smx44ymlk`
+# Accepted bounded contributions from `smx434dkv`, `smx44ymlk` and `smx46t47y`
 
-This note records seven independently reviewed contributions. **It is not a
-completion claim for the paper.** Each packet was rebuilt with the project's
+The first part of this note records seven independently reviewed contributions;
+subsequent sections record additional bounded packets. **It is not a
+completion claim for the paper.** The initial packets were rebuilt with the project's
 strict focused command at production base `e6e1939aa3f80ee19b5a921ee9540a6982690476`.
 The migrated declarations use only `propext`, `Classical.choice`, and `Quot.sound`;
 whole-package validation is recorded separately in the current validation marker.
@@ -183,9 +184,13 @@ the inner two legs are transported to `z-x` by translation invariance and
 `z ∈ M.ball r`, `R ≥ 2r`, an explicit `(d-4)` near-kernel sum, and a far term
 multiplying the exact cutoff first moment without assuming its finiteness.
 
-The `d>8`, `d=8`, and `d=7` near estimates, optimization, Case 3, second
-shifted-weight sum, and HD instantiation remain open. I.5.12 is PARTIAL. See
-[the source comparison](CRITICAL_LRP_I512.md).
+The `d>8`, `d=8`, and `d=7` near estimates, optimization, Case 3, and HD
+instantiation remain open. I.5.12 is PARTIAL. See
+[the source comparison](CRITICAL_LRP_I512.md). The later
+`WeightedTriangle/Shifted/Basic` module proves the second shifted sum exactly
+equal to the first by affine reindexing and cutoff translation invariance, with
+no summability hypothesis. This resolves the reduction, not the remaining
+asymptotic or model-input gaps.
 
 ## Conditional ordered spatial-tree recurrence
 
@@ -197,3 +202,58 @@ transition-density scaling, the stopped-process derivative (I.5.43), and
 source-kernel domination rather than assuming the recurrence. A nonzero
 Dirac example checks the interface. I.5.30 is PARTIAL; see
 [the source comparison](CRITICAL_LRP_I530.md).
+
+## Actual DFS continuation and generic process scaling
+
+`Correlation/Gladkov/FiniteDFS/Continuation/Basic` (smx46t47y/m3) preserves all
+old nodes/classes, adds only complement queries without repeats, reveals every
+remaining host coordinate and proves `evalFirst=copy true` on an induced old
+leaf. This is precisely the structural input for Theorem 5.2, whose conditional
+probabilistic assembly remains separate. Host-supported and full-native
+coordinate continuations are explicitly distinguished; see
+[the continuation note](CRITICAL_LRP_CONTINUATION.md).
+
+`Analysis/TreeRecurrence/Scaling` (smx46t47y/m8) proves the stopped-transition
+identity from literal process self-similarity and the arbitrary-tree Haar/
+monomial scaling `I = λ^(-p-ak) I_λ`. The exact edge and spatial-dilation
+factors cancel to that power, with a genuine Cauchy semigroup non-vacuity
+example. The source `Pi_lam` construction, I.5.43 and analytic domination stay
+open; see [the I.5.30 scope note](CRITICAL_LRP_I530.md).
+
+The shifted weighted triangle is exactly identified with the first one and
+therefore carries the same currently proved estimates, not a final I.5.12 proof.
+
+## Fourth-arm labelled-tree/BK class (smx46t47y/m4)
+
+`Correlation/SixPoint/MixedSixth/FourthArm/{Defs,Realization,Evaluation,Main}`
+proves the bounded `j = 2,i = 4` class for all fifteen terminal labellings. The
+literal `SevenShape` retains all nine walks, joint edge `Nodup`, both support
+conditions and the union over both old comb centre and second landing position.
+Splitting `p₂` and `p₄` gives two genuine joint certificates and five singleton
+certificates, with every cross-group disjointness checked. Both explicit peel
+orders evaluate to `(E|K|²)²(E|K|)⁵` in `ℝ≥0∞`, with no finite-moment premise.
+This closes one more bounded class, not the other second attachments, the
+840/945 counting assembly or Lemma I.4.16 as a whole.
+
+## Case-2 near-kernel estimates (smx46t47y/m6)
+
+`WeightedTriangle/NearGtEight` proves summability of the literal `(d-4)`-kernel
+product for `d>8` and bounds it by `convConst d 4 4 0 0`. The resulting weighted
+triangle bound still retains the far cutoff first moment. `NearSeven` uses
+Cauchy--Schwarz, exact weight squaring, translation and finite box-shell support
+to prove the `d=7` bound `ballShellConst 7 1 0 * (1+‖z‖+R)`, with its `O(R)`
+source-scale consequence. The `d=8` logarithm, general `M.d=7` adapter, radius
+optimization and far comparison remain open. See
+[the I.5.12 scope note](CRITICAL_LRP_I512.md).
+
+## Gaussian resolvent derivative (smx46t47y/m5)
+
+`LevyAnalysis/BrownianResolvent/Basic` constructs actual unnormalised Gaussian
+time-space pushforwards for the exponential and Gamma(2,1) time laws. It proves
+the resolvent characteristic function, the exact self-convolution identity for
+the Gamma(2,1) spatial law, and the `HasDerivAt` statement at `λ=1` for the
+literal `λ⁻²` rate, with derivative `2 * charFun (ν∗ν)`. It also proves actual
+real heat-density and Gaussian measure-semigroup identities. This is the
+Fourier-transformed Brownian branch of I.5.43 only: pointwise density
+differentiation, full spatial I.5.43, analytic domination and the complete
+I.5.30 recurrence remain open. See [the scope note](CRITICAL_LRP_I530.md).

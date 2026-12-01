@@ -53,8 +53,11 @@ the finite-to-infinite induced-window passage. These are substantial but
 separate inputs. The subsequent `FiniteDFS/Tree/Basic` adapter identifies the
 finite-tree evaluation with actual DFS revealment, and
 `DecisionTree/VDBK/FiniteTree/Basic` proves general complement-`S` vdBK on that
-syntax. The continuation tree, off-path geometry and route-specific vdBK bounds
-remain absent. See [the detailed scope ledger](CRITICAL_LRP_SMX434DKV.md).
+syntax. The subsequent `FiniteDFS/Continuation/Basic` supplies the actual old-leaf
+continuation tree and its local second-copy behaviour, but leaves Theorem 5.2's
+continuation/HK assembly, off-path geometry and route-specific vdBK bounds open.
+See [the continuation note](CRITICAL_LRP_CONTINUATION.md) and
+[the detailed scope ledger](CRITICAL_LRP_SMX434DKV.md).
 Consequently `GladkovInput` is still not established generally and I.2.7 remains
 PARTIAL.
 

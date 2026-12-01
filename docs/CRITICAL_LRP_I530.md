@@ -27,9 +27,26 @@ unmarked integral one; it is not a source-process model.
 
 ## Explicit remaining gaps
 
-This does not prove transition-density self-similarity or the source `hscale`
-identity, the stopped Brownian/Lévy derivative (I.5.43), or the source kernel's
-regularity and integral domination. These remain separate hypotheses, exactly
-as the source proof's percolation and superprocess inputs remain separate. The
-line-graph corollary and scaling-limit theorem are not deduced. I.5.30 is
-therefore PARTIAL, not FULL.
+`Analysis/TreeRecurrence/Scaling.lean` subsequently proves
+`stoppedKernel_eq_of_transition_scaling` and the arbitrary-tree spatial scaling
+identity `I = λ^(-p-ak) I_λ` from the literal transition-density self-similarity
+`p^1_t = λ^d p^λ_(λ^a t)`. It handles the positive-time substitution, stopped
+clock, product-Haar dilation and monomial exponent, with a genuine Cauchy
+semigroup and a one-edge quadratic example. The process self-similarity itself
+remains a premise, not a constructed `Pi_lam` fact.
+
+`LevyAnalysis/BrownianResolvent/Basic` constructs the actual unnormalised
+positive-time Brownian resolvent and its Gamma(2,1) spatial mixture as
+Gaussian time-space pushforwards. It proves the resolvent mass `a⁻¹`, the exact
+resolvent characteristic function, and the finite-measure identity
+`gammaTwoGaussianMixture γ = expGaussianMixture γ ∗ expGaussianMixture γ` by
+Fourier uniqueness. It also proves a genuine `HasDerivAt` at `λ=1` for
+`charFun (brownianResolvent γ (λ²)⁻¹)`, with derivative
+`2 * charFun (ν∗ν)`, plus real Gaussian heat-density and transition-semigroup
+identities. This is the Fourier-transformed Brownian branch of (I.5.43), with
+the factor two and covariance normalization retained.
+
+Open still are the actual `Pi_lam` construction and self-similarity, pointwise
+density differentiation and the full spatial form of (I.5.43), and analytic
+regularity/local domination for the source kernels. The line-graph corollary and
+scaling-limit theorem are not deduced. I.5.30 is therefore PARTIAL, not FULL.
