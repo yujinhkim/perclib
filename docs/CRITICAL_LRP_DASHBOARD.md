@@ -2,19 +2,19 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T04:18:01.076186+00:00`. Schema: `1`. Source digest: `95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99`.
+Generated: `2026-12-01T04:20:14.516951+00:00`. Schema: `1`. Source digest: `95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2` |
-| Local source-only mirror | `991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2` |
+| Committed production revision | `4e17498940b89f2478e55a3b495e3ad5364f747b` |
+| Local source-only mirror | `4e17498940b89f2478e55a3b495e3ad5364f747b` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
 | Current integration batch | `eight-packet proof snapshot published; fetched raw statement tracker verified` |
 | Current source validation | **passed_for_this_source_snapshot** |
-| Current research run | `smx44ymlk`: `solved`, 0 working, 8 accepted, 0 awaiting verdict |
+| Current research run | `smx46t47y`: `running`, 8 working, 0 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
 
 ## Source-result ledger
@@ -35,27 +35,25 @@ The item-by-item ledger is [CRITICAL_LRP_COVERAGE.md](CRITICAL_LRP_COVERAGE.md).
 
 ## Next genuine inputs
 
-- Connect the general finite DFS and finite four-way decision-tree interfaces, then prove the source complement-S vdBK and route estimates needed for finite Gladkov; the established window limit only consumes complete finite-domain GladkovInputs.
-- Prove the arbitrary-dimensional random-box geometry and subsequent critical two-point induction rather than extrapolating from Fin 1.
-- Complete further genuine labelled-tree/BK shapes and exact evaluations in I.4.16 without reviving collapsed covers or identifying 840 constructive shapes with 945 terms.
-- Resolve the literal small-radius normalization obstruction without discarding the source cutoff or assuming positivity; preserve all HD+ premises and the proved eventual bounds.
-- Canonical translation-invariant subcritical first-moment sharpness; the new bounded-intensity example has unbounded rows and is not a lattice result.
-- Canonical high-dimensional critical two-point inputs, superprocess/excursion/weak-limit constructions, and the remaining statement-by-statement proof obligations. The counts are not completion percentages.
+- Construct T′ and prove compatibility of the continuation with the actual dfsTree and its evaluated S, then prove the continuation/HK lower bounds needed for Gladkov 5.2 without requiring the finer route event to be upper-closed.
+- Extract the final DFS path/off-path witnesses and prove the route-specific complement-S vdbk estimate; the general finite-tree vdBK theorem alone does not supply this geometry.
+- Complete additional genuine labelled-tree/BK classes and the remaining dimension-regime spatial-triangle bounds without collapsed covers or unsupported asymptotic assumptions.
+- Supply transition-density rescaling, stopped-process derivative (I.5.43), and analytic regularity for the actual Brownian/Lévy inputs rather than the conditional recurrence alone.
+- Preserve canonical-model sharpness, critical two-point and superprocess inputs as open; no conditional helper or supporting counterexample discharges them.
 
 ## Research activity
 
-Previous run `smx434dkv`: 8 accepted reports, solved. Its older delayed wake notices carry no new pending submission.
+Previous run `smx44ymlk`: 8 accepted reports, solved. Its older delayed wake notices carry no new pending submission.
 
 Current participant directions (not accepted results):
 
-- Arbitrary-dimensional random-box first-exit geometry
-- General DFS-to-FiniteTree adapter
-- General complement-S finite-tree vdBK
-- Finite route influences and Cauchy--Schwarz
-- Randomized finite-seed route partitions and half-mass
-- First-spine mixed-sixth class j=2,i=5
-- Case-2 near/far weighted cutoff triangle
-- Conditional ordered spatial-tree recurrence for I.5.30
+- Continuation of the actual DFS decision tree to all remaining edges
+- Gladkov Theorem 5.2 continuation/HK lower bound
+- Final-path and off-path route vdBK witnesses
+- New mixed-sixth labelled event and evaluation
+- Dimension-regime bounds for the Case-2 near kernel
+- Second shifted-weight spatial triangle
+- Brownian and alpha<2 process-scaling inputs to I.5.30
 
 Only a reviewed, independently rebuilt and integrated submission counts as a result.
 A swarm remaining within its own time/step budget is not a weekly-quota signal.

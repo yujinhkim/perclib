@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T04:18:01.076186+00:00",
+  "generated_at": "2026-12-01T04:20:14.516951+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2",
+    "production_head": "4e17498940b89f2478e55a3b495e3ad5364f747b",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2",
+    "mirror_head": "4e17498940b89f2478e55a3b495e3ad5364f747b",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
     "publication": "The validated eight-packet publication snapshot is GitHub commit 991a4b83c3bfef70f6f2a5f24beb5af46ed0ffc2 on critical-lrp-1-formalization. It was fetched and independently verified against the raw statement tracker at that commit: 20 FULL, 49 PARTIAL, 6 NOT FORMALIZED; proof revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09; digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99; validation matched. Generated-publication metadata may have a descendant commit whose tip is separately fetched. No workflow artifact or GitHub CI claim is included.",
@@ -158,6 +158,26 @@
   },
   "activity": {
     "current_run": {
+      "id": "smx46t47y",
+      "state": "running",
+      "working": 8,
+      "accepted": 0,
+      "pending_verdicts": 0,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "member_step_limit": 180,
+      "run_minutes": 720,
+      "topics": [
+        "Continuation of the actual DFS decision tree to all remaining edges",
+        "Gladkov Theorem 5.2 continuation/HK lower bound",
+        "Final-path and off-path route vdBK witnesses",
+        "New mixed-sixth labelled event and evaluation",
+        "Dimension-regime bounds for the Case-2 near kernel",
+        "Second shifted-weight spatial triangle",
+        "Brownian and alpha<2 process-scaling inputs to I.5.30"
+      ],
+      "scope": "New research directions, not accepted results. The previous eight-packet batch is fully validated and published. The primary gaps are continuation/off-path Gladkov work, remaining diagram evaluations, and actual process/scaling inputs."
+    },
+    "previous_run": {
       "id": "smx44ymlk",
       "state": "solved",
       "working": 0,
@@ -178,27 +198,6 @@
       ],
       "scope": "All eight submissions were independently rebuilt and source-reviewed, integrated, and validated at 0be7553f. I.2.7 remains PARTIAL: continuation and off-path route bounds are still missing. I.4.16 gains only the i=5 class. I.5.12 gains only the Case-2 near/far estimate. I.5.30 gains conditional differentiation/recurrence, not process scaling, I.5.43, or kernel domination."
     },
-    "previous_run": {
-      "id": "smx434dkv",
-      "state": "solved",
-      "working": 0,
-      "accepted": 8,
-      "pending_verdicts": 0,
-      "model": "moonshotai/kimi-k3.1-pro",
-      "member_step_limit": 180,
-      "run_minutes": 720,
-      "topics": [
-        "One-dimensional random-box exit geometry",
-        "Second-spine mixed-sixth BK realization and evaluation",
-        "Finite-to-infinite Gladkov induced-window passage",
-        "General finite-host ordered DFS",
-        "General finite four-way decision-tree HK",
-        "Bounded-intensity strict-threshold sharpness obstruction",
-        "Literal small-radius cutoff normalization obstruction",
-        "Normalized canonical first-moment asymptotic (reviewed in the preceding cycle)"
-      ],
-      "scope": "All eight accepted submissions were independently compiled and source-reviewed. Seven new packets are integrated at b11ca7b3. None closes a main paper theorem: general DFS/tree conversion, general vdBK and Gladkov, arbitrary-dimensional pointwise bounds, other mixed-sixth classes, and canonical sharpness remain open. The sharpness and small-radius examples have deliberately narrow scopes."
-    },
     "integration": {
       "state": "eight-packet proof snapshot published; fetched raw statement tracker verified",
       "production_commit": "0be7553f9c934f7c052d0ccf77827eb36c7531dd",
@@ -214,12 +213,11 @@
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "Connect the general finite DFS and finite four-way decision-tree interfaces, then prove the source complement-S vdBK and route estimates needed for finite Gladkov; the established window limit only consumes complete finite-domain GladkovInputs.",
-      "Prove the arbitrary-dimensional random-box geometry and subsequent critical two-point induction rather than extrapolating from Fin 1.",
-      "Complete further genuine labelled-tree/BK shapes and exact evaluations in I.4.16 without reviving collapsed covers or identifying 840 constructive shapes with 945 terms.",
-      "Resolve the literal small-radius normalization obstruction without discarding the source cutoff or assuming positivity; preserve all HD+ premises and the proved eventual bounds.",
-      "Canonical translation-invariant subcritical first-moment sharpness; the new bounded-intensity example has unbounded rows and is not a lattice result.",
-      "Canonical high-dimensional critical two-point inputs, superprocess/excursion/weak-limit constructions, and the remaining statement-by-statement proof obligations. The counts are not completion percentages."
+      "Construct T\u2032 and prove compatibility of the continuation with the actual dfsTree and its evaluated S, then prove the continuation/HK lower bounds needed for Gladkov 5.2 without requiring the finer route event to be upper-closed.",
+      "Extract the final DFS path/off-path witnesses and prove the route-specific complement-S vdbk estimate; the general finite-tree vdBK theorem alone does not supply this geometry.",
+      "Complete additional genuine labelled-tree/BK classes and the remaining dimension-regime spatial-triangle bounds without collapsed covers or unsupported asymptotic assumptions.",
+      "Supply transition-density rescaling, stopped-process derivative (I.5.43), and analytic regularity for the actual Brownian/L\u00e9vy inputs rather than the conditional recurrence alone.",
+      "Preserve canonical-model sharpness, critical two-point and superprocess inputs as open; no conditional helper or supporting counterexample discharges them."
     ]
   },
   "maintenance": {
