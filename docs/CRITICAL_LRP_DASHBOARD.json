@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T21:09:09.290974+00:00",
+  "generated_at": "2026-12-01T21:45:42.738759+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e",
+    "production_head": "0ee6aeaed637fca0e064cdf03612fa7820c73637",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e",
+    "mirror_head": "0ee6aeaed637fca0e064cdf03612fa7820c73637",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "Publication completed for the earlier validated batch: mirror proof revision 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa and tracker commit e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e were pushed through the connected repository and fetched. The public raw tracker at that exact commit was fetched independently; its 481281 bytes are byte-identical to the validated local tracker and have SHA-256 d2dae50ad719362913eac1e5f4f5e4b5d398a224c89d368fd0a0fb7aca509ae0. This is local validation plus push/fetch verification, not GitHub CI and not a claim of whole-paper completion. The successor twelve modules are under separate full validation.",
+    "publication": "The older public metadata tip remains 5cf9643fe00dd3f361de3a0d05bc992f6ccd8848 at this prepush step. The new mirror proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 is independently validated, but its dashboard and statement pages have not yet been committed or pushed. Do not treat the older public tracker as evidence for this successor batch.",
     "preexisting_workflow_edit_unowned": false,
-    "source_digest": "cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6",
-    "coverage_digest": "1418edecf5c694713b9eba958095c2ddbb70f045bc45b1374620eb388856eb80"
+    "source_digest": "db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b",
+    "coverage_digest": "6d378dba82288daf2781226a1798fb8e206f08636ab12233b197d36adb3c77cd"
   },
   "source_ledger": {
     "total": 75,
-    "FULL": 21,
-    "PARTIAL": 48,
+    "FULL": 22,
+    "PARTIAL": 47,
     "NOT_FORMALIZED": 6,
     "document": "docs/CRITICAL_LRP_COVERAGE.md",
     "interpretation": "Statement-level ledger, not a completion percentage."
@@ -26,11 +26,11 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-01T21:05:46.082913+00:00",
-      "production_commit": "4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa",
-      "source_digest": "cc98554a15585415e707fae433cc4ba48781d8635e39dfa17c61c9f292c699a6",
+      "verified_at": "2026-12-01T21:41:05.723950+00:00",
+      "production_commit": "0ee6aeaed637fca0e064cdf03612fa7820c73637",
+      "source_digest": "db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b",
       "status": "passed",
-      "scope": "Validated previous packets plus all eight smx54j170 packets and two coordinator-added corollaries. This proves native countable I.2.7 and its native loop-safe-cutoff I.2.8 specialization, all eight j=2 bounded mixed-sixth classes, conditional d>8 and both-triangle Case-3 estimates, finite-dimensional isotropic Gaussian/resolvent densities, a restricted shared-path four-point vdBK component, and high-frequency PiOne coercivity. The j=2 classes retain the i=2 order factor and are not the global moment theorem. The Case-3 shifted corollary uses exact cutoff translation invariance. General transitive-graph I.2.8, other moment-first-split/factor assembly and canonical HD/first-moment inputs remain open. The four-point component does not prove I.5.10. The coercivity fragment is not absolute continuity, Fourier inversion or a cadlag process. Higher covariance/stable spatial derivatives and remaining L\u00e9vy path/density regularity are open. I.4.16, I.5.10, I.5.12 and I.5.30 retain their listed PARTIAL/NOT FORMALIZED statuses. The paper is not completely formalized.",
+      "scope": "Validated the previous accepted sources, all eight smx54j170 and all eight smx55p1yd submissions, and the coordinator-added native mixed-moment/shifted-triangle wrappers. Native countable I.2.7 and vertex-transitive I.2.8 are proved on the repository native weighted interface. Twelve successor modules supply positive-time PiOne absolute continuity and its RN identity, measure-level Fourier inversion, shared-Y four-point geometry, conditional d=7/8 triangle assembly for all relevant \u03b1, higher-dimensional isotropic heat convolution/clock differentiation, and the j=0,i=1 mixed-sixth class. These do not complete the stopped dispersion mixture, general covariance or stable-process clock/spatial differentiability, higher-tree four-point assembly, arbitrary I.4.16, I.5.12 canonical HD/first-moment inputs, or cadlag paths. I.5.17, I.5.30 and I.5.12 remain PARTIAL; I.5.10 remains NOT FORMALIZED. The paper is not completely formalized.",
       "checks": [
         "complete validation script exit 0",
         "production full build --wfail and all listed strict elaborations exit 0",
@@ -41,12 +41,12 @@
       "publication": "This source snapshot has passed production validation. It still requires source-only mirror transfer, independent full mirror validation and a subsequent dashboard refresh before publication; the older public commit is not evidence for this source."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1739,
+    "lean_files_in_source_digest": 1751,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1735 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1747 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 29549",
+      "Production declarations: 29724",
       "Nonstandard axioms: 0",
       "Missing target declarations: []",
       "LRP.ClusterReplay.AdaptiveSequence.StreamKL.ofReal_sum_nextWeight: ['Classical.choice', 'Quot.sound', 'propext']",
@@ -240,6 +240,19 @@
       "PercLib.CriticalLRP.SixPoint.MixedSixth.fourthArmSlot_peel: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.SixPoint.MixedSixth.fourthArmSlot_peel_chain: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.LevyAnalysis.gammaTwoGaussianMixture_eq_conv: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.withDensity_fourierCandidateDensity_re: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.absolutelyContinuous_addHaar_of_integrable_charFun: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.piOneTransition_absolutelyContinuous_of_pos: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.withDensity_piOneDensity_of_pos_fourier: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.chi_eq_of_transitive: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.mixed_moment_le_of_gladkov_intensityProfile_of_transitive: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.sharedY_vdbk_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.case2HD_iff_hd_second: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.eventually_weightedTriangleX_pair_le_seven_optimized_of_case2HD: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I512.eventually_weightedTriangles_le_eight_log_of_asymptotic: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.euclideanGaussianPDF_lconvolution: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.hasDerivAt_realEuclideanBrownianResolventDensity_inv_sq_toReal_lconvolution: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.siblingArmEventK_tsum_le: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.LevyAnalysis.levyPsi_PiOne_pos: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.LevyAnalysis.levyPsi_PiOne_coercive_uniform: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.LevyAnalysis.norm_charFun_piOneTransition_coercive_uniform: ['Classical.choice', 'Quot.sound', 'propext']",
@@ -260,7 +273,7 @@
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 52.612s"
+      "Ran 71 tests in 52.745s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -272,6 +285,27 @@
   },
   "activity": {
     "current_run": {
+      "id": "smx57g043",
+      "state": "running",
+      "working": 4,
+      "accepted": 4,
+      "pending_verdicts": 4,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "member_step_limit": 220,
+      "run_minutes": 720,
+      "topics": [
+        "Mixed-sixth j=0,i=4 realization and exact evaluation",
+        "Isotropic Gaussian spatial derivatives and heat equation",
+        "Conditional canonical Case-2 first-moment asymptotics",
+        "Positive-definite Gaussian covariance density transport",
+        "General two-piece shared-tree vdBK geometry",
+        "Positive-time PiLam absolute continuity (accepted previously)",
+        "Jointly measurable stopped-kernel mixture component (accepted previously)",
+        "Stable stopped density through exponential-time transition mixture"
+      ],
+      "scope": "Four packets in the live run are accepted so far. Two earlier PiLam/kernel packets are also accepted but not integrated. Four submissions are undergoing independent coordinator rebuilds. These scoped results do not complete the whole paper."
+    },
+    "previous_run": {
       "id": "smx55p1yd",
       "state": "solved",
       "working": 0,
@@ -292,48 +326,27 @@
       ],
       "scope": "All eight new directions were independently reviewed, rebuilt and accepted. The mirror source/publication checkpoint does not yet include these successor packets. Their positive-time AC result is not a dispersion-mixture theorem or cadlag construction, and the scoped moment/four-point components do not assert global completion."
     },
-    "previous_run": {
-      "id": "smx55p1yd",
-      "state": "running",
-      "working": 4,
-      "accepted": 3,
-      "pending_verdicts": 1,
-      "model": "moonshotai/kimi-k3.1-pro",
-      "member_step_limit": 220,
-      "run_minutes": 720,
-      "topics": [
-        "Positive-time Fourier integrability (accepted, successor integration pending)",
-        "Measure-level Fourier inversion and positive-time AC (active)",
-        "Weight-preserving transitivity and general I.2.8 (accepted, successor integration pending)",
-        "Case-2 d=7 radius and far/first-moment assembly (submitted for review)",
-        "Shared-Y four-point certificates (accepted, successor integration pending)",
-        "General heat/resolvent differentiation (active)",
-        "Borderline d=8 harmonic estimates (active)",
-        "Mixed-sixth classes beyond j=2 (active)"
-      ],
-      "scope": "Three accepted successor components remain outside cbf09272 until their own validated integration. The working m1 inversion target, radius/far optimizers, harmonic estimates and non-j=2 moment classes do not count as results until reviewed and rebuilt. The new transitivity theorem supports countable native I.2.8; it does not establish higher-k Gladkov, absolute continuity or the whole paper."
-    },
     "integration": {
-      "state": "earlier batch published and raw-verified; smx55 batch validation running",
-      "production_commit": "4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa",
-      "detail": "All 65 transferred proof/source-document files byte-compared with production d815821c. The independent mirror full validation passed: 29549 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one explicit missing-fixture skip, import closure 1735, and semantic/source guards. Generated dashboard/statement files are being refreshed at this mirror HEAD; no CI claim. The eight smx55p1yd successor packets have not yet been integrated into this revision.",
+      "state": "smx55 batch independently mirror-validated; publication pending",
+      "production_commit": "aede80a19b766338aed92a30e2ae13c91edf967c",
+      "detail": "Production evidence commit b56e2c8f51c01699db9fc84218e96eda518fb256 and mirror proof commit 0ee6aeaed637fca0e064cdf03612fa7820c73637 share Lean digest db55d391a64870f6e51237c41d92806baaef32c59d14c6ad26ad348478148c4b. Independent mirror validation passed: 29724 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one explicit missing-fixture skip, import closure 1747 and all guards. Generated pages are being refreshed at the validated mirror revision; this is not GitHub CI.",
       "focused_packets": {
         "accepted": 8,
         "nonstandard_axioms": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "Publication completed for the earlier validated batch: mirror proof revision 4a9e5e13c53e13eb6c6f3ebe573a824135ce94fa and tracker commit e0b3ea22d50ab33bb72dc22775fb8f0e259a9c4e were pushed through the connected repository and fetched. The public raw tracker at that exact commit was fetched independently; its 481281 bytes are byte-identical to the validated local tracker and have SHA-256 d2dae50ad719362913eac1e5f4f5e4b5d398a224c89d368fd0a0fb7aca509ae0. This is local validation plus push/fetch verification, not GitHub CI and not a claim of whole-paper completion. The successor twelve modules are under separate full validation.",
+    "delivery_note": "The older public metadata tip remains 5cf9643fe00dd3f361de3a0d05bc992f6ccd8848 at this prepush step. The new mirror proof revision 0ee6aeaed637fca0e064cdf03612fa7820c73637 is independently validated, but its dashboard and statement pages have not yet been committed or pushed. Do not treat the older public tracker as evidence for this successor batch.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "Integrate the accepted native transitivity theorem, Fourier integrability and shared-Y component in the next separately validated batch.",
-      "Complete measure-level Fourier inversion and actual positive-time AC; integrability alone does not prove a transition density.",
-      "Finish d=7,8 weighted-triangle assembly and the canonical HD and normalized first-moment inputs for I.5.12.",
-      "Prove the general higher-DFS/shared-tree, continuation/HK and terminal-partition assembly for I.5.10, not just path/Y occurrences.",
-      "Complete mixed-sixth classes outside j=2 and the exact coefficient/moment assembly, retaining the distinction between 840 and 945."
+      "Judge the four remaining smx57g043 submissions using independent rebuilds.",
+      "Integrate all accepted smx57g043 packets into a fresh separately validated batch.",
+      "Retain the conditional Case-2 sharpness and critical-mean premises; do not claim I.4.2.",
+      "The stable and Gaussian stopped-density components do not construct cadlag paths.",
+      "General I.5.10 DFS/continuation/terminal assembly and I.4.16 coefficient assembly remain."
     ]
   },
   "maintenance": {
