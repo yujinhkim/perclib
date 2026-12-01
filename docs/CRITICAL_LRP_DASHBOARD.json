@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T04:05:58.109380+00:00",
+  "generated_at": "2026-12-01T04:16:53.671159+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
-    "production_branch": "work/yujinhkim-critical-lrp-orchestration",
-    "production_head": "0be7553f9c934f7c052d0ccf77827eb36c7531dd",
+    "production_branch": "critical-lrp-1-formalization",
+    "production_head": "962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "e0a4b066a85e39e0937492fb3be7112b480260f5",
+    "mirror_head": "962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "Previously published snapshot e0a4b066a85e39e0937492fb3be7112b480260f5 was fetched and raw-verified. The complete smx44ymlk source batch now requires transfer to the source-only mirror, its own full mirror validation, ordinary non-force push and fetched-raw verification before it is described as published.",
-    "preexisting_workflow_edit_unowned": true,
+    "publication": "Proof-source revision 0be7553f9c934f7c052d0ccf77827eb36c7531dd and mirror validation revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09 share digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99. The publication contains proof sources and documentation only. The actual public commit is identified by the connected-repository fetch and independent raw-file fetch, not inferred from generated prose.",
+    "preexisting_workflow_edit_unowned": false,
     "source_digest": "95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99",
     "coverage_digest": "c6359d578bcf51795414d400105c426d650ebde300fbb5bf73fd2388ab7e7735"
   },
@@ -26,8 +26,8 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-01T04:05:09.116825+00:00",
-      "production_commit": "0be7553f9c934f7c052d0ccf77827eb36c7531dd",
+      "verified_at": "2026-12-01T04:16:15.459022+00:00",
+      "production_commit": "962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09",
       "source_digest": "95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99",
       "status": "passed",
       "scope": "Validated bounded first-exit geometry, mixed-sixth shapes, DFS-to-FiniteTree conversion, general finite-tree vdBK, route influence/Cauchy--Schwarz and randomized route identities, sharpness and small-radius obstructions, and a Case-2 near/far weighted triangle. General Gladkov via continuation/off-path route geometry, arbitrary-dimensional pointwise estimates, canonical sharpness, full mixed-sixth I.4.16 and full I.5.11/I.5.12 and the stopped-process/scaling inputs to I.5.30 remain open. I.5.30 is PARTIAL after the ordered spatial-tree recurrence component. I.2.7, I.2.14, I.4.9, I.4.16, I.5.11 and I.5.12 are PARTIAL, not FULL. The paper is not completely formalized.",
@@ -146,8 +146,7 @@
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 43.388s",
-      "OK"
+      "Ran 71 tests in 52.202s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -201,7 +200,7 @@
       "scope": "All eight accepted submissions were independently compiled and source-reviewed. Seven new packets are integrated at b11ca7b3. None closes a main paper theorem: general DFS/tree conversion, general vdBK and Gladkov, arbitrary-dimensional pointwise bounds, other mixed-sixth classes, and canonical sharpness remain open. The sharpness and small-radius examples have deliberately narrow scopes."
     },
     "integration": {
-      "state": "eight-packet batch validated; source-only mirror transfer and publication pending",
+      "state": "eight-packet source batch validated in production and mirror; ordinary push and raw fetch verification pending",
       "production_commit": "0be7553f9c934f7c052d0ccf77827eb36c7531dd",
       "detail": "Source digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99 passed full build and all strict elaborations, whole-package audit of 28657 declarations with no nonstandard axioms or sorryAx, all 71 Python tests, import closure of 1678 modules, and all semantic/source-restitution guards. The ledger is 20 FULL, 49 PARTIAL and 6 NOT FORMALIZED over 75 items: I.5.12 and I.5.30 moved to PARTIAL; I.2.14 had already moved in this research series. No source theorem is closed by these bounded packets.",
       "axioms": {
@@ -209,7 +208,7 @@
         "sorryAx": 0
       }
     },
-    "delivery_note": "Previously published snapshot e0a4b066a85e39e0937492fb3be7112b480260f5 was fetched and raw-verified. The complete smx44ymlk source batch now requires transfer to the source-only mirror, its own full mirror validation, ordinary non-force push and fetched-raw verification before it is described as published.",
+    "delivery_note": "Proof-source revision 0be7553f9c934f7c052d0ccf77827eb36c7531dd and mirror validation revision 962944c8e34cd54e0cfe6ac915bbcd5d2aa00c09 share digest 95e2be8971915d30be6ce2520a2a2997558c2e89e68f8bb45ab8c04c85c1fb99. The publication contains proof sources and documentation only. The actual public commit is identified by the connected-repository fetch and independent raw-file fetch, not inferred from generated prose.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
