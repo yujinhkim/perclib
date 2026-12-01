@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T05:06:28.963799+00:00",
+  "generated_at": "2026-12-01T05:08:03.190553+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "e2f0bf232915d06c80ec82c872014c73730391d0",
+    "production_head": "d1c3e7c98587f182d74e58e13282234fafd47038",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "e2f0bf232915d06c80ec82c872014c73730391d0",
+    "mirror_head": "d1c3e7c98587f182d74e58e13282234fafd47038",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "Public commit e2f0bf232915d06c80ec82c872014c73730391d0 on critical-lrp-1-formalization was pushed and fetched through the connected GitHub repository. Its raw tracker was independently fetched and is byte-identical to the locally validated page: proof revision 22806fe0cf0e9017641063049504216708dc63d9, digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f, validation matched. No force-push, workflow export or GitHub CI result is included.",
+    "publication": "Public metadata commit e2f0bf232915d06c80ec82c872014c73730391d0 and its verification successor d1c3e7c98587f182d74e58e13282234fafd47038 were pushed and fetched through the connected GitHub repository. Raw trackers fetched at both commits were byte-identical to the locally validated page: proof revision 22806fe0cf0e9017641063049504216708dc63d9, digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f, validation matched. The six-packet wording corrects the earlier five-packet label without changing Lean source. No force-push, workflow export or GitHub CI result is included.",
     "preexisting_workflow_edit_unowned": false,
     "source_digest": "c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f",
     "coverage_digest": "d7c2e3d911bbcce99e5499fdd7f5d6caa945d985ca344e8549072a07f1520d5a"
@@ -222,7 +222,7 @@
       "scope": "All eight submissions were independently rebuilt and source-reviewed, integrated, and validated at 0be7553f. I.2.7 remains PARTIAL: continuation and off-path route bounds are still missing. I.4.16 gains only the i=5 class. I.5.12 gains only the Case-2 near/far estimate. I.5.30 gains conditional differentiation/recurrence, not process scaling, I.5.43, or kernel domination."
     },
     "integration": {
-      "state": "five-packet publication pushed and raw tracker fetch-verified",
+      "state": "six-packet publication pushed and raw tracker fetch-verified",
       "production_commit": "22806fe0cf0e9017641063049504216708dc63d9",
       "detail": "Production 4a69cb3319e1ed051746815599db0647698a09f2 and source-only mirror 22806fe0cf0e9017641063049504216708dc63d9 independently passed full builds, every listed strict elaboration, audits of 28857 declarations with zero nonstandard axioms and zero sorryAx, all guards and 1688-module import closure. Their 1692 Lean files are byte-identical at digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f. Production's 71 Python tests passed; mirror ran 71 with one skip for an intentionally unavailable untracked research packet, not a new proof test. The paper is not complete and statement statuses have not been upgraded.",
       "axioms": {
@@ -230,7 +230,7 @@
         "sorryAx": 0
       }
     },
-    "delivery_note": "Public commit e2f0bf232915d06c80ec82c872014c73730391d0 on critical-lrp-1-formalization was pushed and fetched through the connected GitHub repository. Its raw tracker was independently fetched and is byte-identical to the locally validated page: proof revision 22806fe0cf0e9017641063049504216708dc63d9, digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f, validation matched. No force-push, workflow export or GitHub CI result is included.",
+    "delivery_note": "Public metadata commit e2f0bf232915d06c80ec82c872014c73730391d0 and its verification successor d1c3e7c98587f182d74e58e13282234fafd47038 were pushed and fetched through the connected GitHub repository. Raw trackers fetched at both commits were byte-identical to the locally validated page: proof revision 22806fe0cf0e9017641063049504216708dc63d9, digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f, validation matched. The six-packet wording corrects the earlier five-packet label without changing Lean source. No force-push, workflow export or GitHub CI result is included.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."

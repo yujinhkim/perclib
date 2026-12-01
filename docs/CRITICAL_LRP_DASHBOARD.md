@@ -2,17 +2,17 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T05:06:28.963799+00:00`. Schema: `1`. Source digest: `c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f`.
+Generated: `2026-12-01T05:08:03.190553+00:00`. Schema: `1`. Source digest: `c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `e2f0bf232915d06c80ec82c872014c73730391d0` |
-| Local source-only mirror | `e2f0bf232915d06c80ec82c872014c73730391d0` |
+| Committed production revision | `d1c3e7c98587f182d74e58e13282234fafd47038` |
+| Local source-only mirror | `d1c3e7c98587f182d74e58e13282234fafd47038` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `five-packet publication pushed and raw tracker fetch-verified` |
+| Current integration batch | `six-packet publication pushed and raw tracker fetch-verified` |
 | Current source validation | **passed_for_this_source_snapshot** |
 | Current research run | `smx46t47y`: `solved`, 0 working, 6 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
@@ -61,7 +61,7 @@ Quota status: No weekly quota meter is exposed by the available session tools. D
 
 ## Delivery and maintenance
 
-Public commit e2f0bf232915d06c80ec82c872014c73730391d0 on critical-lrp-1-formalization was pushed and fetched through the connected GitHub repository. Its raw tracker was independently fetched and is byte-identical to the locally validated page: proof revision 22806fe0cf0e9017641063049504216708dc63d9, digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f, validation matched. No force-push, workflow export or GitHub CI result is included.
+Public metadata commit e2f0bf232915d06c80ec82c872014c73730391d0 and its verification successor d1c3e7c98587f182d74e58e13282234fafd47038 were pushed and fetched through the connected GitHub repository. Raw trackers fetched at both commits were byte-identical to the locally validated page: proof revision 22806fe0cf0e9017641063049504216708dc63d9, digest c0852bdd74f069b98da1fb990b5083a8f64faea125f1d3a99e6bb421b3081d8f, validation matched. The six-packet wording corrects the earlier five-packet label without changing Lean source. No force-push, workflow export or GitHub CI result is included.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:
