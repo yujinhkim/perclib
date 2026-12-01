@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T03:14:34.640367+00:00",
+  "generated_at": "2026-12-01T03:25:45.171223+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
-    "production_branch": "work/yujinhkim-critical-lrp-orchestration",
-    "production_head": "b11ca7b33b9ca3bcf72e4dcec12d8b5ed5b7ca2b",
+    "production_branch": "critical-lrp-1-formalization",
+    "production_head": "4f0c07ef10b97a87644e8af80604a7fd8bc32867",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "553a91ebda218a3393db89cca13daefe329c4e55",
+    "mirror_head": "4f0c07ef10b97a87644e8af80604a7fd8bc32867",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The previously published and fetch-verified tracker remains at 553a91ebda218a3393db89cca13daefe329c4e55. The new validated b11ca7b3 source snapshot is pending tracker regeneration, raw-patch transfer to the source-only mirror, independent mirror validation, ordinary push and fetch verification. No .github change or GitHub CI claim is included.",
-    "preexisting_workflow_edit_unowned": true,
+    "publication": "This publication batch contains the validated production proof source b11ca7b33b9ca3bcf72e4dcec12d8b5ed5b7ca2b with source digest 20581fa8adc3ff031251adc3be3034685ed4a7155d28f6d4f49b470bdbca36e8. It is confined to proof sources and documentation; no workflow or scratch artifact is included. The actual public tracker commit is identified by the fetched ref and independently fetched raw file, not inferred from generated prose.",
+    "preexisting_workflow_edit_unowned": false,
     "source_digest": "20581fa8adc3ff031251adc3be3034685ed4a7155d28f6d4f49b470bdbca36e8",
     "coverage_digest": "47acde1d5cf67cb7a9ac0c34574f4950d410c9be9ba311f24fa1294229bf7679"
   },
@@ -26,8 +26,8 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-01T03:13:20.573357+00:00",
-      "production_commit": "b11ca7b33b9ca3bcf72e4dcec12d8b5ed5b7ca2b",
+      "verified_at": "2026-12-01T03:24:43.498267+00:00",
+      "production_commit": "4f0c07ef10b97a87644e8af80604a7fd8bc32867",
       "source_digest": "20581fa8adc3ff031251adc3be3034685ed4a7155d28f6d4f49b470bdbca36e8",
       "status": "passed",
       "scope": "Bounded first-exit geometry, mixed-sixth shapes, Gladkov finite syntax/DFS/window passage, sharpness and small-radius obstructions. General DFS-to-finite-tree conversion, general route-specific vdBK, general Gladkov, arbitrary-dimensional pointwise estimates, canonical sharpness and full I.5.11 remain open. Existing conditional I.4.2 asymptotic and eventual I.5.11 bounds are retained. I.2.7, I.2.14, I.4.9, I.4.16 and I.5.11 are PARTIAL, not FULL. The paper is not completely formalized.",
@@ -125,8 +125,7 @@
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 42.826s",
-      "OK"
+      "Ran 71 tests in 51.303s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -180,7 +179,7 @@
       "scope": "All eight accepted bounded directions were independently checked and integrated. I.2.7 and I.5.11 are PARTIAL; the direct five-vertex instance does not prove general finite or infinite graphs; radius bounds are eventual only, with the first-moment comparison as an input. The residual-second class has all 15 terminal labellings but only one second-attachment position, not the 945-shape theorem."
     },
     "integration": {
-      "state": "seven accepted packets integrated and fully validated; tracker regeneration and source-only mirror publication pending",
+      "state": "validated and committed in the source-only publication mirror; ordinary push and fetch verification pending",
       "production_commit": "b11ca7b33b9ca3bcf72e4dcec12d8b5ed5b7ca2b",
       "detail": "Source digest 20581fa8adc3ff031251adc3be3034685ed4a7155d28f6d4f49b470bdbca36e8 passed full build, all listed strict elaborations, whole-package audit of 28403 declarations with no nonstandard axioms or sorryAx, all 71 Python tests, import closure and all semantic/source-restitution guards. The statement ledger is 20 FULL, 47 PARTIAL and 8 NOT FORMALIZED across 75 items: only I.2.14 changed status, from NOT FORMALIZED to PARTIAL. No I.2.7/I.4.16/I.5.11 closure or canonical sharpness is claimed.",
       "axioms": {
@@ -188,7 +187,7 @@
         "sorryAx": 0
       }
     },
-    "delivery_note": "The previously published and fetch-verified tracker remains at 553a91ebda218a3393db89cca13daefe329c4e55. The new validated b11ca7b3 source snapshot is pending tracker regeneration, raw-patch transfer to the source-only mirror, independent mirror validation, ordinary push and fetch verification. No .github change or GitHub CI claim is included.",
+    "delivery_note": "This publication batch contains the validated production proof source b11ca7b33b9ca3bcf72e4dcec12d8b5ed5b7ca2b with source digest 20581fa8adc3ff031251adc3be3034685ed4a7155d28f6d4f49b470bdbca36e8. It is confined to proof sources and documentation; no workflow or scratch artifact is included. The actual public tracker commit is identified by the fetched ref and independently fetched raw file, not inferred from generated prose.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
