@@ -338,3 +338,12 @@ It also constructs a host DFS tree split and proves a conditional terminal
 square/max assembly with coefficient 54 at four points; root-free partitions,
 second-copy openness, exact route realization and the canonical lattice
 reduction remain open.
+
+The [smx5its8m packet note](docs/CRITICAL_LRP_SMX5ITS8M.md) supplies root-free
+terminal realization and second-copy openness, good orientation, exact missing-
+route partitions, and full finite-host square/max assembly. At four terminals,
+`higherGladkov_four_sq_le_54_majorant_native` leaves only finite host assumptions
+and proves the full three-partition bound with coefficient 54. The literal
+infinite-lattice statement of I.5.10 remains open. Further additions cover
+canonical covariance limits under their stated asymptotics, the normalized
+inverse-Gaussian and biased Gamma laws, and the mixed-sixth `j=0,i=5` class.

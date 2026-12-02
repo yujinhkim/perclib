@@ -541,6 +541,7 @@ public import PercLib.CriticalLRP.Correlation.SixPoint.MixedK2.SixthMoment.Accou
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.Defs
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.Limit
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.Covariance
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.DirectionalCovariance
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase1.Source.LogError
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase1.Hydro
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase1.TailScale
@@ -680,6 +681,7 @@ public import PercLib.CriticalLRP.LevyAnalysis.GaussianMixtureSupport
 public import PercLib.CriticalLRP.LevyAnalysis.GaussianCovariance.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.GaussianCovariance.Carrier
 public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.Probability.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianResolvent.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianHeat.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.Basic
@@ -749,6 +751,9 @@ public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.OuterArm.Main
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.CentralArm.Basic
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.SecondRootArm.Defs
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.SecondRootArm.Main
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSpine.Defs
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSpine.Evaluation
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSpine.Main
 public import PercLib.CriticalLRP.Correlation.Gladkov.WindowLimit
 public import PercLib.CriticalLRP.Correlation.Gladkov.InfiniteAssembly
 public import PercLib.CriticalLRP.Correlation.Gladkov.InfiniteMoments
@@ -775,9 +780,21 @@ public import
 public import
   PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Continuation.Symmetry.Basic
 public import
+  PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Continuation.Realization.Basic
+public import
+  PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Continuation.Orientation.Basic
+public import
   PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.HostSplit.Basic
 public import
+  PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.HostSplit.RootFree.Basic
+public import
+  PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Assembly.NativeGood.Basic
+public import
+  PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Assembly.NativePartition.Basic
+public import
   PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Assembly.Basic
+public import
+  PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.HigherRouteGeometry.Partition.Basic
 public import PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.RouteAssembly.Basic
 public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.HK.FiniteTree.Basic
 public import PercLib.CriticalLRP.Correlation.Gladkov.DecisionTree.VDBK.FiniteTree.Basic
