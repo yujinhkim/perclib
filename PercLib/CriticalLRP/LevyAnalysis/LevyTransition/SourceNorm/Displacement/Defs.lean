@@ -2,10 +2,6 @@ module
 
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.SourceNorm.Basic
 
-open MeasureTheory Metric Set Filter ProbabilityTheory
-open Module Complex
-open scoped ENNReal NNReal Topology Pointwise BigOperators MeasureTheory
-
 /-!
 # Distinguished source objects for Definition I.5.16
 
@@ -13,6 +9,10 @@ The scale is valued in `ℝ≥0∞`; consequently an infinite gyration numerator
 converted to the real number zero. The Gaussian regime includes the identification
 of its covariance with the limit of the concrete normalized cutoff covariances.
 -/
+
+open MeasureTheory Metric Set Filter ProbabilityTheory
+open Module Complex
+open scoped ENNReal NNReal Topology Pointwise BigOperators MeasureTheory
 
 @[expose] public section
 

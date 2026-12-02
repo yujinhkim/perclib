@@ -2,14 +2,14 @@ module
 
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.SourceNorm.Displacement.Defs
 
-@[expose] public section
-
 /-!
 # Characterization of the source displacement objects
 
 This file proves the definition-level interfaces for the distinguished objects in
 `Defs.lean`.  Cluster scaling convergence is deliberately not a premise or conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option linter.hashCommand false

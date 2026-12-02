@@ -2,14 +2,14 @@ module
 
 public import PercLib.CriticalLRP.Analysis.KaramataSource
 
-@[expose] public section
-
 /-!
 # Global corrected form of Karamata's two integral assertions
 
 The tail coefficient is the corrected `-1 / (α + 1)`. Local integrability is
 kept visible; it is not inferred from the ratio limits.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 
