@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T01:36:52.397186+00:00",
+  "generated_at": "2026-12-02T02:41:06.443186+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "880dcdcdb16e5d4a0ff8681aaf0f899707e7a880",
+    "production_head": "5f2c02d1790411e2852c9394072a9b4ae24acb5c",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "880dcdcdb16e5d4a0ff8681aaf0f899707e7a880",
+    "mirror_head": "5f2c02d1790411e2852c9394072a9b4ae24acb5c",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "Published proof revision cb199ff0fe5901f53b908394fde38480a5f42469 and tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 through the connected repository. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 numbered items, not a completion percentage. The paper is not completely formalized.",
+    "publication": "The previous public revision is eddfb4c7dded467ab976c58e41aa72dc6ae22efd at this prepush step. Mirror proof revision 5f2c02d1790411e2852c9394072a9b4ae24acb5c passed independent full validation and is ready for HTML publication. The source ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 items; the paper is incomplete.",
     "preexisting_workflow_edit_unowned": false,
-    "source_digest": "ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4",
-    "coverage_digest": "92831e13ab4090beb5836570d9ef1d07fd1c83918ee56de07c37c6caad1a5bcc"
+    "source_digest": "06c88b02fa15d313efeecde4d9258fdb3309f7bc6c312ac72b416bfada7a1e1c",
+    "coverage_digest": "4af7f1d920f2912d14052602e7fe13d2e2b39851dff93a5fcc9172b88ed427a8"
   },
   "source_ledger": {
     "total": 75,
@@ -26,11 +26,11 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-01T23:07:07.204970+00:00",
-      "production_commit": "cb199ff0fe5901f53b908394fde38480a5f42469",
-      "source_digest": "ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4",
+      "verified_at": "2026-12-02T02:40:10.603163+00:00",
+      "production_commit": "5f2c02d1790411e2852c9394072a9b4ae24acb5c",
+      "source_digest": "06c88b02fa15d313efeecde4d9258fdb3309f7bc6c312ac72b416bfada7a1e1c",
       "status": "passed",
-      "scope": "Validated the previous 371f2ac6 sources and all eight accepted smx58k2i8 submissions in nine successor modules. New results include a jointly measurable explicit stable stopped density, the old Gaussian covariance-carrier bridge, canonical Case-2 logarithmic first-moment error with retained critical hypotheses, explicit high-temperature uniform cutoff and bootstrap thresholds, stopped isotropic Brownian spatial resolvent differentiation, the literal mixed-sixth j=0,i=3 class, and higher-DFS snapshot/continuation components for one terminal split. These do not construct the source covariance or cadlag paths, prove all-subcritical sharpness, complete arbitrary I.4.16, finish the host SharedTreeSplit/terminal-partition/square assembly for I.5.10, or formalize the six NOT FORMALIZED statements. The source ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED; the paper is not completely formalized.",
+      "scope": "Validated the previous 47cd9133 sources and all eight accepted smx5gfhw9 submissions in nine successor modules: induced-subgraph mean exhaustion; supercritical first-moment endpoint and conditional threshold equivalences; concrete normalized cutoff covariance matrices with explicit matrix/directional limit premises; the exact I.5.24 scalar time integral; the literal mixed-sixth j=0,i=2 class; and the native higher-DFS decision tree/copy-exchange symmetry with an explicit good-orientation premise; plus host-tree splits and conditional terminal square assembly with sharp intermediate factor 2 and four-terminal coefficient 54. These do not prove canonical critical divergence or covariance convergence, all-subcritical sharpness, CRT/superprocess objects, arbitrary I.4.16, or canonical/literal I.5.10. The source ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED; host-tree construction and the conditional terminal square assembly do not supply root-free terminal splits, second-copy/right-tree openness, exact route partition or canonical lattice realization, so I.5.10 remains NOT FORMALIZED. The paper is not completely formalized.",
       "checks": [
         "complete validation script exit 0",
         "production full build --wfail and all listed strict elaborations exit 0",
@@ -41,12 +41,12 @@
       "publication": "This source snapshot has passed production validation. It still requires source-only mirror transfer, independent full mirror validation and a subsequent dashboard refresh before publication; the older public commit is not evidence for this source."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1772,
+    "lean_files_in_source_digest": 1781,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1768 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1777 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 30017",
+      "Production declarations: 30291",
       "Nonstandard axioms: 0",
       "Missing target declarations: []",
       "LRP.ClusterReplay.AdaptiveSequence.StreamKL.ofReal_sum_nextWeight: ['Classical.choice', 'Quot.sound', 'propext']",
@@ -318,10 +318,35 @@
       "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.exists_snapshot_tree_and_unique_connectors: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.retainedFound_higherDfs_of_jointConn: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.fourPointRefinement_sq_le_two_mul_route_mul_sharedTreeSplit_of_realization: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.secondRootArmEventK_tsum_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Exhaustion.lintegral_clusterVol_eq_iSup_finiteEdgeLaw: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.uncutMean_ne_top_iff_uniform_box_subgraph: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.uncutMean_eq_top_of_betaCrit_lt: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.finiteMeanIntensities_eq_Iio_or_critical: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.subcriticalFiniteMean_iff_sInf_uncutMean_eq_top: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.normalizedCutoffCovariance_trace: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.posDef_of_tendsto_normalizedCutoffCovariance: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.expGaussianMixture_absolutelyContinuous_of_tendsto_covariance: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.trace_eq_one_of_tendsto_normalizedCutoffCovariance: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.integral_massKernel: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.integral_sourceMixtureIntegrand: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherDfsTree_wellFormed: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.evalSet_higherDfsTree: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherCopyExchange_involutive: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.prodBernoulli_image_higherCopyExchange: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.fourPointRefinement_sq_le_two_mul_route_mul_higherGood_of_orientations: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.exists_snapshot_tree_containing_path: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.exists_host_sharedTreeSplit_higherDfs: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.exists_higherDfs_host_geometry: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.measure_higherRouteAt_le_jointConn_erase: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherGladkov_sq_le_two_mul_card_sq_mul_pow_mul_majorant: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherGladkov_four_sq_le_54_majorant: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.fourPoint_full_split_le_majorant: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.routeJoint_sq_le_two_mul_route_mul_higherSplitSum_of_joint_le: ['Classical.choice', 'Quot.sound', 'propext']",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 51.906s"
+      "Ran 71 tests in 52.015s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -333,6 +358,27 @@
   },
   "activity": {
     "current_run": {
+      "id": "smx5gfhw9",
+      "state": "solved",
+      "working": 0,
+      "accepted": 8,
+      "pending_verdicts": 0,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "member_step_limit": 220,
+      "run_minutes": 720,
+      "topics": [
+        "Higher-DFS host-tree splits",
+        "Higher-copy exchange symmetry",
+        "Finite terminal square assembly with coefficient 54",
+        "Mixed-sixth j=0,i=2",
+        "Concrete cutoff covariances and conditional limits",
+        "Induced-subgraph first-moment exhaustion",
+        "Supercritical first-moment endpoint",
+        "Exact CRT total-length scalar integral"
+      ],
+      "scope": "All eight directions were independently reviewed, accepted and integrated at production 18b56210, transferred byte-for-byte to mirror 5f2c02d1, and validated independently in both worktrees. Root-free partitions, second-copy/right-tree openness, exact route partition, canonical covariance/limit inputs, all-subcritical sharpness and canonical I.5.10 remain outside this result."
+    },
+    "previous_run": {
       "id": "smx58k2i8",
       "state": "solved",
       "working": 0,
@@ -353,48 +399,27 @@
       ],
       "scope": "All eight packets were independently accepted and integrated at production 47cd9133, transferred byte-for-byte to mirror cb199ff0, and validated independently in both worktrees. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED. The paper remains incomplete."
     },
-    "previous_run": {
-      "id": "smx57g043",
-      "state": "solved",
-      "working": 0,
-      "accepted": 8,
-      "pending_verdicts": 0,
-      "model": "moonshotai/kimi-k3.1-pro",
-      "member_step_limit": 220,
-      "run_minutes": 720,
-      "topics": [
-        "Stable exponential-time stopped densities",
-        "Positive-time PiLam AC/RN and L1 estimates",
-        "Conditional stopped-kernel/Tonelli mixtures",
-        "Positive-definite Gaussian covariance transport",
-        "Mixed-sixth j=0,i=4",
-        "Isotropic Gaussian spatial derivatives",
-        "General shared-tree complement-S vdBK",
-        "Conditional Case-2 normalized first-moment asymptotics"
-      ],
-      "scope": "All eight packets were independently reviewed, accepted, integrated at production 371f2ac6, and transferred byte-for-byte to mirror b0254423. Both full validations passed. The statement ledger is still 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED."
-    },
     "integration": {
-      "state": "smx58k2i8 published and public raw tracker verified",
-      "production_commit": "cb199ff0fe5901f53b908394fde38480a5f42469",
-      "detail": "Mirror proof revision cb199ff0fe5901f53b908394fde38480a5f42469 shares Lean digest ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4 with production 47cd9133 and passed independent full validation. Tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 was pushed and fetched; its 497197-byte public page matched the validated local page exactly with SHA-256 a5b73d04d31de1664f17b0a5ce40137332dd09065dc56c747edc88728e57ec69. Local validation and public byte comparison, not GitHub CI.",
+      "state": "smx5gfhw9 mirror validation passed; publication pending",
+      "production_commit": "5f2c02d1790411e2852c9394072a9b4ae24acb5c",
+      "detail": "Production 18b56210 and mirror 5f2c02d1 share source digest 06c88b02fa15d313efeecde4d9258fdb3309f7bc6c312ac72b416bfada7a1e1c. Independent mirror validation passed: 30291 declarations, zero nonstandard axioms and sorryAx, all 71 Python tests with the one explicit missing-fixture skip, import closure 1777 and all guards. All 13 transferred source files were byte-compared. HTML pages are being refreshed; no GitHub CI claim.",
       "focused_packets": {
         "accepted": 8,
         "nonstandard_axioms": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "Published proof revision cb199ff0fe5901f53b908394fde38480a5f42469 and tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 through the connected repository. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 numbered items, not a completion percentage. The paper is not completely formalized.",
+    "delivery_note": "The previous public revision is eddfb4c7dded467ab976c58e41aa72dc6ae22efd at this prepush step. Mirror proof revision 5f2c02d1790411e2852c9394072a9b4ae24acb5c passed independent full validation and is ready for HTML publication. The source ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 items; the paper is incomplete.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "Commit and publish the validated mirror pages, then verify full public bytes.",
-      "Map subtype higher-DFS trees to host SharedTreeSplit objects and terminal partitions.",
-      "Continue all-subcritical sharpness rather than relying on the high-temperature interval.",
-      "Identify the source covariance/process limit and construct missing cadlag objects.",
-      "Address the six NOT FORMALIZED statements without inferring completion from module counts."
+      "Commit and publish the refreshed HTML trackers and verify full public bytes.",
+      "Strengthen the host retained sets to root-free nonempty terminal partitions.",
+      "Prove second-copy/right-tree openness and instantiate the good vdBK event.",
+      "Supply canonical covariance/directional limits and critical lower bounds.",
+      "Continue addressing all-subcritical sharpness and the six root-level gaps."
     ]
   },
   "maintenance": {
