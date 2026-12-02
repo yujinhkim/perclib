@@ -327,3 +327,14 @@ Brownian spatial resolvent derivative, the mixed-sixth `j=0,i=3` class, and
 higher-DFS snapshot/continuation components. These retain their stated critical
 and realization inputs and do not complete I.5.10, all-subcritical sharpness,
 the source covariance/process limit, or the paper.
+
+The [smx5gfhw9 packet note](docs/CRITICAL_LRP_SMX5GFHW9.md) records finite-
+subgraph mean exhaustion, a supercritical sharpness endpoint, concrete cutoff
+covariance matrices with conditional limit properties, the exact CRT total-
+length integral, the mixed-sixth `j=0,i=2` class, and the native higher-DFS
+copy-exchange symmetry. These do not prove canonical critical divergence,
+canonical covariance convergence, subcritical finiteness, or full I.5.10.
+It also constructs a host DFS tree split and proves a conditional terminal
+square/max assembly with coefficient 54 at four points; root-free partitions,
+second-copy openness, exact route realization and the canonical lattice
+reduction remain open.
