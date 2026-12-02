@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T03:45:22.862304+00:00",
+  "generated_at": "2026-12-02T05:38:00.574395+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "96cc39bb01ba7df2d8e44f341b21e217d53dafbf",
+    "production_head": "d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "96cc39bb01ba7df2d8e44f341b21e217d53dafbf",
+    "mirror_head": "d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "The previous public revision is 8cdb37eaf19abaf36c4fe6935175da901f288a05 at this prepush step. Mirror proof revision 96cc39bb01ba7df2d8e44f341031e217d53dafbf passed independent full validation. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED.",
+    "publication": "Validated mirror d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d is packaged with generated dashboard and statement HTML. Publication must be checked against the connected GitHub branch tip for the resulting delivery commit; the generated pages identify the validated Lean proof revision d9ee6eda and source digest c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0.",
     "preexisting_workflow_edit_unowned": false,
-    "source_digest": "db8850522b03245717e40c15d6be2ea98e90b1c817d4a294a859a145edd5ee6a",
-    "coverage_digest": "2cd5add82886b606d6d16246fd53ea44a5597c1c9ae8d9aab2be4ddfa20ac869"
+    "source_digest": "c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0",
+    "coverage_digest": "54bf76627a039d9a6e93b0a201ca8fd084dc49430793976dac0626496433a70d"
   },
   "source_ledger": {
     "total": 75,
-    "FULL": 22,
-    "PARTIAL": 47,
+    "FULL": 27,
+    "PARTIAL": 42,
     "NOT_FORMALIZED": 6,
     "document": "docs/CRITICAL_LRP_COVERAGE.md",
     "interpretation": "Statement-level ledger, not a completion percentage."
@@ -26,11 +26,11 @@
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-02T03:42:53.335627+00:00",
-      "production_commit": "96cc39bb01ba7df2d8e44f341b21e217d53dafbf",
-      "source_digest": "db8850522b03245717e40c15d6be2ea98e90b1c817d4a294a859a145edd5ee6a",
+      "verified_at": "2026-12-02T05:35:58.628644+00:00",
+      "production_commit": "d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d",
+      "source_digest": "c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0",
       "status": "passed",
-      "scope": "Validated the previous 18b56210 sources and all eight accepted smx5its8m submissions in ten successor modules, plus coordinator-composed finite-host native partition assembly: root-free terminal realization and second-copy right-tree openness; good orientation and exchanged-image cover; native-good full split numerator; exact missing-terminal route partition; concrete source-ball positive definite unit-trace covariance and full matrix limits under their stated asymptotic/exact-ODE inputs; the inverse-Gaussian normalized density, mean-x and exact Laplace transform plus the quoted Gamma(2n-1,1) law; and the literal mixed-sixth j=0,i=5 class. The coordinator uses these to prove the complete finite-host four-terminal bound with coefficient 54 and no residual realization or route-partition hypotheses beyond host support. This does not establish canonical/literal I.5.10 or the infinite-lattice two-shape reduction, no source covariance/ODE proof, no CRT samples/superprocess, arbitrary I.4.16, or all-subcritical sharpness. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED; the paper is not completely formalized.",
+      "scope": "Validated the seven accepted smx5l86pc packets plus independent smx5lt2lc and smx5mof7v source-fidelity and source-facing packets: corrected Karamata and tail-local regular variation, exact cutoff domination and all four HD+ alternatives, full-covariance Brownian clock differentiation, arbitrary-source-norm Levy and exponential-clock absolute continuity, and distinguished source displacement laws with exact characteristic functions, symmetry, unit trace and canonical RN densities. The FULL definition/source promotions are I.1.3, I.1.5, I.5.1, I.5.16 and I.5.17, so the ledger is 27 FULL /42 PARTIAL /6 NOT FORMALIZED. The covariance inlet remains explicit in the Gaussian definition; neither it nor Proposition I.5.14 cluster convergence, I.5.22 integrated-superprocess limits, a cadlag process, a CRT, the stable-tree recurrence, or all-subcritical sharpness is claimed. The paper is not completely formalized.",
       "checks": [
         "complete validation script exit 0",
         "production full build --wfail and all listed strict elaborations exit 0",
@@ -41,12 +41,12 @@
       "publication": "This source snapshot has passed production validation. It still requires source-only mirror transfer, independent full mirror validation and a subsequent dashboard refresh before publication; the older public commit is not evidence for this source."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1792,
+    "lean_files_in_source_digest": 1809,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1788 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 1805 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 30528",
+      "Production declarations: 30852",
       "Nonstandard axioms: 0",
       "Missing target declarations: []",
       "LRP.ClusterReplay.AdaptiveSequence.StreamKL.ofReal_sum_nextWeight: ['Classical.choice', 'Quot.sound', 'propext']",
@@ -360,10 +360,58 @@
       "PercLib.CriticalLRP.CRTLength.sourceMixtureMeasure_univ: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.CRTLength.laplace_sourceMixtureMeasure: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.CRTLength.crtTotalLengthMeasure_univ: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.nonempty_erase_erase_of_three_le_card: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherGladkov_sq_le_two_mul_card_sq_mul_pow_mul_majorant_native: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherGladkovMajorant_le_threePartitionMajorant: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherGladkov_four_sq_le_54_threePartitionMajorant_native: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.FiniteDFS.higherGladkov_four_sq_le_108_threePartitionMajorant_native: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.gyrationMoment_eq_sum_coordinate_displacementMoment: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.tendsto_gyrationMoment_of_directional_asymptotic_lt: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.tendsto_gyrationMoment_of_directional_asymptotic_two: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.tendsto_normalizedCutoffCovariance_exact_of_directional_lt: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.tendsto_normalizedCutoffCovariance_exact_of_directional_two: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.tendsto_xi2sq_of_directional_asymptotic_lt: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.M2.DirectionalCovariance.tendsto_xi2sq_of_directional_asymptotic_two: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeExpansion.SevenPoint.Coefficient.iUnion_sevenShapeSet_eq_iUnion_sevenPointClassSet: ['Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeExpansion.SevenPoint.Coefficient.card_realized_add_complement_eq_doubleFactorial: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeExpansion.HubK2.sixth_moment_le_840_of_sevenPointBound: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.TreeExpansion.HubK2.sixth_moment_of_sevenPointBound: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixthMoment.sixthMomentMixed_of_sevenPointBound: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.rootSecondSpine_cert_of_walks: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.rootSecondSpineSlot_peel: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.rootSecondSpineSlot_peel_chain: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.SixPoint.MixedSixth.rootSecondSpineEventK_tsum_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.tendsto_cutMassAtBeta_prod_Iio_atTop: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.SourceModelData.tendsto_cutMassAtBeta_mul_cutCoeffNN_diagonal: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.Witness.sourceModelWitness_sharpReduced_comparison: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.oddFact_mul_two_pow_mul_gamma: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.massBiasedLengthMeasure_eq_crtTotalLengthMeasure: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.isProbabilityMeasure_massBiasedLengthMeasure: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.unnormalizedLengthMeasure_univ_eq_massBias: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.KaramataSourceAudit.exists_common_sign_tail: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.KaramataSourceAudit.exists_intervalIntegrable_tail: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.KaramataSourceAudit.exists_primitive_karamata_limit: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.KaramataSourceAudit.exists_integrable_tail_and_karamata_limit: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.KaramataSourceAudit.primitive_from_one_global: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.KaramataSourceAudit.tail_global: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.source_cutoffProfile_eq_integral_api_check: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.source_cutoff_law_domination_api_check: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.source_hdplus_four_alternatives_api_check: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceModelData_exists_displacement_ac_two_branch: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceModelData_absolutelyContinuous_of_stable_charFun: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceNormPiOne_levy_measure: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceDisplacementLaw_ac: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.charFun_sourceStableDisplacementLaw: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.charFun_sourceGaussianDisplacementLaw: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceDisplacementLaw_symm: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceGaussianRegime_covariance_unique: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.sourceGaussianRegime_covariance_trace: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.hasDerivAt_posDefBrownianResolventDensity_inv_sq: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.expGaussianMixture_multivariateGaussian_zero_eq_withDensity_posDef: ['Classical.choice', 'Quot.sound', 'propext']",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 51.639s"
+      "Ran 71 tests in 51.958s"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -375,68 +423,60 @@
   },
   "activity": {
     "current_run": {
-      "id": "smx5its8m",
+      "id": "smx5mof7v",
       "state": "solved",
       "working": 0,
-      "accepted": 8,
+      "accepted": 2,
       "pending_verdicts": 0,
       "model": "moonshotai/kimi-k3.1-pro",
       "member_step_limit": 220,
-      "run_minutes": 720,
+      "run_minutes": 240,
       "topics": [
-        "Root-free higher-DFS terminal realization",
-        "Second-copy right-tree openness",
-        "Good orientation and adaptive copy exchange",
-        "Exact missing-terminal route partition",
-        "Native-good terminal numerator assembly",
-        "Canonical source-ball and exact-ODE covariance limits",
-        "Mixed-sixth j=0,i=5",
-        "Inverse-Gaussian and biased Gamma scalar laws"
+        "Distinguished displacement scale and two source regimes",
+        "Exact stable and Gaussian characteristic functions",
+        "Arbitrary-source-norm absolute continuity and RN densities",
+        "Covariance-limit uniqueness, proof independence and unit trace"
       ],
-      "scope": "All eight packets were independently accepted at production 1881da1b, transferred byte-for-byte to mirror 96cc39bb, and validated independently in both worktrees. The generic finite-host higher-Gladkov square bound with four-terminal coefficient 54 is proved. Literal infinite lattice I.5.10, all-subcritical sharpness, canonical ODE/covariance-process inputs and the other six root statements remain open."
+      "scope": "Both directions are accepted after independent review and rebuilds. Definition I.5.16 is complete as a source-parametrized definition, and Lemma I.5.17 proves absolute continuity in both branches. The Gaussian covariance inlet is explicit, as are unit trace and canonical RN densities. No rescaled-cluster or integrated-superprocess convergence is claimed."
     },
     "previous_run": {
-      "id": "smx5gfhw9",
+      "id": "smx5lt2lc",
       "state": "solved",
       "working": 0,
-      "accepted": 8,
+      "accepted": 4,
       "pending_verdicts": 0,
       "model": "moonshotai/kimi-k3.1-pro",
       "member_step_limit": 220,
-      "run_minutes": 720,
+      "run_minutes": 360,
       "topics": [
-        "Higher-DFS host-tree splits",
-        "Higher-copy exchange symmetry",
-        "Finite terminal square assembly with coefficient 54",
-        "Mixed-sixth j=0,i=2",
-        "Concrete cutoff covariances and conditional limits",
-        "Induced-subgraph first-moment exhaustion",
-        "Supercritical first-moment endpoint",
-        "Exact CRT total-length scalar integral"
+        "Independent source-definition audit for I.1.3, I.1.5 and I.5.1",
+        "Corrected Karamata limits and tail-local regular variation",
+        "Arbitrary-source-norm Levy and stopped displacement absolute continuity",
+        "Full-covariance Brownian clock differentiation and stopped-density transport"
       ],
-      "scope": "All eight directions were independently reviewed, accepted and integrated at production 18b56210, transferred byte-for-byte to mirror 5f2c02d1, and validated independently in both worktrees. Root-free partitions, second-copy/right-tree openness, exact route partition, canonical covariance/limit inputs, all-subcritical sharpness and canonical I.5.10 remain outside this result."
+      "scope": "All four directions were independently reviewed and accepted. The packets establish the source-definition interfaces, corrected source-domain Karamata results with the early-integrability caveat, arbitrary-source-norm displacement absolute continuity, and the full-covariance Brownian component of the clock derivative. They do not prove cluster convergence, the stable-tree recurrence, a cadlag process or all-subcritical sharpness."
     },
     "integration": {
-      "state": "smx5its8m mirror validation passed; publication pending",
-      "production_commit": "96cc39bb01ba7df2d8e44f341b21e217d53dafbf",
-      "detail": "Production 1881da1b and mirror 96cc39bb share source digest db8850522b03245717e40c15d6be2ea98e90b1c817d4a294a859a145edd5ee6a. Independent mirror validation passed: 30528 declarations, zero nonstandard axioms and sorryAx, all 71 tests with the one explicit missing-fixture skip, import closure 1788 and all guards. All 15 source files were byte-compared. HTML is being refreshed before publication; no CI claim.",
+      "state": "displacement production and mirror validation passed; publication candidate ready",
+      "production_commit": "02feb43807cc159ad3ae2fb37bae8b8dfab7a480",
+      "detail": "Production 02feb438 and mirror d9ee6eda independently validated the matching Lean source digest c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0: 30852 declarations, zero nonstandard axioms and sorryAx, all 71 tests, import closure 1805 and every integrity guard. Production completed all 71 tests; the mirror reports its documented one-fixture skip. All 13 packets have accepted verdicts and the header-only repair commit is included. The ledger is 27 FULL / 42 PARTIAL / 6 NOT FORMALIZED. Generated dashboard and statement HTML are being packaged for publication. No complete-paper, CRT-process, cluster-convergence or sharpness claim.",
       "focused_packets": {
-        "accepted": 8,
+        "accepted": 13,
         "nonstandard_axioms": 0,
         "sorryAx": 0
       }
     },
-    "delivery_note": "The previous public revision is 8cdb37eaf19abaf36c4fe6935175da901f288a05 at this prepush step. Mirror proof revision 96cc39bb01ba7df2d8e44f341031e217d53dafbf passed independent full validation. The ledger remains 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED.",
+    "delivery_note": "Validated mirror d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d is packaged with generated dashboard and statement HTML. Publication must be checked against the connected GitHub branch tip for the resulting delivery commit; the generated pages identify the validated Lean proof revision d9ee6eda and source digest c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "Publish the validated HTML tracker and compare full public bytes.",
-      "Prove finite-to-infinite/literal two-shape I.5.10 reductions where justified.",
-      "Supply source ODE/asymptotics and canonical covariance-process inputs.",
-      "Continue coefficient assembly for mixed sixth moments without 840=945 shortcuts.",
-      "Continue the remaining CRT, superprocess and critical lower-bound inputs."
+      "Verify the published branch tip and compare its delivered files with the validated mirror package.",
+      "Keep cluster covariance/limit and rescaled displacement convergence obligations explicit.",
+      "Derive the source ODE/asymptotic and canonical covariance-process inputs still retained as hypotheses.",
+      "Continue the six open root statements without substituting scalar laws for processes.",
+      "Continue arbitrary mixed-moment coefficient assembly without an 840=945 shortcut."
     ]
   },
   "maintenance": {
