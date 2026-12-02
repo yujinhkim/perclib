@@ -8,6 +8,8 @@ module
 public import PercLib.CriticalLRP.FiniteBernoulli
 public import PercLib.CriticalLRP.CountableProduct
 public import PercLib.CriticalLRP.FiniteVolume
+public import PercLib.CriticalLRP.Analysis.KaramataSource
+public import PercLib.CriticalLRP.Analysis.KaramataGlobal
 public import PercLib.CriticalLRP.MomentConvergence
 public import PercLib.CriticalLRP.TreeGraph
 public import PercLib.CriticalLRP.LevyAnalysis
@@ -59,7 +61,8 @@ public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPol
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.ModelAssembly
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.Tails
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.NearWindow
-public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.DirectEventually
+public import
+  PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.DirectEventually
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.DirectSource
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.MomentHom
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.SplitPolygon.TailLower
@@ -531,7 +534,8 @@ public import PercLib.CriticalLRP.Correlation.I417.General.QZeroRepairAudit.Diag
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.HDClosure.Main
 public import PercLib.CriticalLRP.Orchestration.HDRegime.Defs
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.UniformCutoff.Defs
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.TriangleFromHD.LargeDistance.AuditBridge
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.TriangleFromHD.LargeDistance.AuditBridge
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.TriangleFromHD.LargeDistance.Audit
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase2.Source.Defs
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase2.RegularVariation
@@ -542,6 +546,7 @@ public import PercLib.CriticalLRP.Analysis.GyrationMoments.Defs
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.Limit
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.Covariance
 public import PercLib.CriticalLRP.Analysis.GyrationMoments.DirectionalCovariance
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.DirectionalCovariance.Radial
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase1.Source.LogError
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase1.Hydro
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase1.TailScale
@@ -567,14 +572,16 @@ public import PercLib.CriticalLRP.Correlation.I417.General.QZeroRepairAudit.Pinn
 public import PercLib.CriticalLRP.Models.BinaryTree.CriticalPoint.Residual
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.SecondMoment.Defs
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.SecondMoment.Lower
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.TwoIntensityComparison
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.TwoIntensityComparison
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.CanonicalTail
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.Bernoulli
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.Pinsker
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.PerEdgeKL
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.TranscriptKL
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.TailAssembly
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.TranscriptEntropy
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.TranscriptEntropy
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.Revealment
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.GreedyPlan
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.TwoIntensityWindow
@@ -590,11 +597,16 @@ public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.FiniteBoxSource
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.FiniteBoxEvent
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltedTail
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltTranscript
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteRevealment
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.CanonicalNextEdge
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteExplore
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteInstance
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.HaltTranscript
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteRevealment
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.CanonicalNextEdge
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteExplore
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.Entropy.InfiniteInstance
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.OneEdgeInstance
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.SharpTwoCase
 public import PercLib.CriticalLRP.Analysis.RelativeEntropy.UncutRefutation
@@ -608,7 +620,9 @@ public import PercLib.CriticalLRP.Correlation.SixPoint.SevenPoint
 public import PercLib.CriticalLRP.Correlation.I411.RowSumCore
 public import PercLib.CriticalLRP.Correlation.I411.RowSum
 public import PercLib.CriticalLRP.Orchestration.SourceFidelity.Audit
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.RadialRegularity.CornerFlux.Discontinuity
+public import PercLib.CriticalLRP.Orchestration.SourceFidelity.DefinitionsAudit
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.RadialRegularity.CornerFlux.Discontinuity
 public import PercLib.CriticalLRP.Analysis.Case3Hydro
 public import PercLib.CriticalLRP.Tightness.I215
 public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I420Case3.HDClosure.LargeDistance
@@ -634,17 +648,24 @@ public import PercLib.CriticalLRP.Analysis.DecisionTree.Frontier
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.Freshness
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.ExpectedWeight
 
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Fairness
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Fairness
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Cap
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Replay
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Endpoints
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.HaltingLaw
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Witness
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Stages
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Replay
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Endpoints
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.HaltingLaw
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Witness
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Stages
 public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.Audit
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.StreamKL
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.Charge
-public import PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.RevealmentBound
+public import
+  PercLib.CriticalLRP.Analysis.SecondMomentCase3.CriticalVolumeTail.ClusterDecides.RevealmentBound
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.BudgetFibre
 public import PercLib.CriticalLRP.Analysis.DecisionTree.Revealment.AllTimeObstruction
 public import PercLib.CriticalLRP.Analysis.DecisionTree.AdaptivePlan.KLRev
@@ -682,15 +703,20 @@ public import PercLib.CriticalLRP.LevyAnalysis.GaussianCovariance.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.GaussianCovariance.Carrier
 public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.Probability.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.MassBias.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.MassBias.Main
+public import PercLib.CriticalLRP.LevyAnalysis.CRTLength.MassBias.Audit
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianResolvent.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianHeat.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.HigherDimensional.Basic
-public import PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.HigherDimensional.RateDerivative.Basic
+public import
+  PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.HigherDimensional.RateDerivative.Basic
 public import
   PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.HigherDimensional.SpatialDerivative.Basic
 public import
   PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.HigherDimensional.SpatialResolvent.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.BrownianStoppedDensity.CovarianceClock.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.TreeAdapter
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.AbsoluteContinuity
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.Coercive.Basic
@@ -700,6 +726,10 @@ public import
   PercLib.CriticalLRP.LevyAnalysis.LevyTransition.PiLamAbsoluteContinuity.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.StoppedKernel.Basic
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.StoppedDensity.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.SourceNorm.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.SourceNorm.Displacement.Defs
+public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.SourceNorm.Displacement.Basic
+public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.SourceNorm.Displacement.Trace
 public import PercLib.CriticalLRP.LevyAnalysis.LevyTransition.JointDensity.Basic
 public import PercLib.CriticalLRP.Analysis.HighTemperature.Basic
 public import PercLib.CriticalLRP.Analysis.HighTemperature.Uniform
@@ -754,6 +784,10 @@ public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.SecondRootArm.
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSpine.Defs
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSpine.Evaluation
 public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSpine.Main
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSecondSpine.Defs
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSecondSpine.Evaluation
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.RootSecondSpine.Main
+public import PercLib.CriticalLRP.Correlation.SixPoint.MixedSixth.SevenPointCoefficient.Defs
 public import PercLib.CriticalLRP.Correlation.Gladkov.WindowLimit
 public import PercLib.CriticalLRP.Correlation.Gladkov.InfiniteAssembly
 public import PercLib.CriticalLRP.Correlation.Gladkov.InfiniteMoments

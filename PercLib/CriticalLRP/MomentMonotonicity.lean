@@ -13,5 +13,6 @@ public import PercLib.CriticalLRP.MomentMonotonicity.StrictCutoffEpsilon
 public import PercLib.CriticalLRP.MomentMonotonicity.ReducedCoefficients.Main
 public import PercLib.CriticalLRP.MomentMonotonicity.ReducedCoefficients.Local
 public import PercLib.CriticalLRP.MomentMonotonicity.ReducedCoefficients.ExactPowerLaw
+public import PercLib.CriticalLRP.MomentMonotonicity.ReducedCoefficients.JointCutoffLimit
 
 @[expose] public section
