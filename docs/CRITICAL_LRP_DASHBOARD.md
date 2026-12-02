@@ -2,15 +2,15 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-01T23:08:46.568760+00:00`. Schema: `1`. Source digest: `ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4`.
+Generated: `2026-12-02T01:36:52.397186+00:00`. Schema: `1`. Source digest: `ad60d5f47ae08e03026ce10479d292092b4333258ddb55b843f31c337a99eaf4`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `critical-lrp-1-formalization` |
-| Committed production revision | `7684caccb65c9cef4882e42539df76f6ecd9fd22` |
-| Local source-only mirror | `7684caccb65c9cef4882e42539df76f6ecd9fd22` |
+| Committed production revision | `880dcdcdb16e5d4a0ff8681aaf0f899707e7a880` |
+| Local source-only mirror | `880dcdcdb16e5d4a0ff8681aaf0f899707e7a880` |
 | Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
 | Current integration batch | `smx58k2i8 published and public raw tracker verified` |
 | Current source validation | **passed_for_this_source_snapshot** |

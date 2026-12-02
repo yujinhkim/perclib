@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T23:08:46.568760+00:00",
+  "generated_at": "2026-12-02T01:36:52.397186+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
     "production_branch": "critical-lrp-1-formalization",
-    "production_head": "7684caccb65c9cef4882e42539df76f6ecd9fd22",
+    "production_head": "880dcdcdb16e5d4a0ff8681aaf0f899707e7a880",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "7684caccb65c9cef4882e42539df76f6ecd9fd22",
+    "mirror_head": "880dcdcdb16e5d4a0ff8681aaf0f899707e7a880",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
     "publication": "Published proof revision cb199ff0fe5901f53b908394fde38480a5f42469 and tracker 7684caccb65c9cef4882e42539df76f6ecd9fd22 through the connected repository. The ledger is 22 FULL / 47 PARTIAL / 6 NOT FORMALIZED over 75 numbered items, not a completion percentage. The paper is not completely formalized.",
