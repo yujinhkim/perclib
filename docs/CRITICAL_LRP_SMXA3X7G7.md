@@ -156,6 +156,14 @@ axiom/no-`sorryAx` checks, 71 Python tests, and import/semantic/source-restituti
 guards. Import closure covers 2,364 modules. The validation marker and log are under
 `.scratch/verification/`; the dashboard has been refreshed against that marker.
 
-This report does not change any ledger row to unconditional completion. No commit,
-push, source-mirror rebuild, PR, CI completion or release is claimed. A source edit
-after this digest requires new validation.
+This report does not change any ledger row to unconditional completion. The
+production integration commit is
+`e6b725180564a357c2b6fb7dea6bb2a9fc8bf362`. A direct push of the production
+branch was rejected because its history contains a workflow update outside the
+GitHub App's permission; no remote production branch was created. The identical
+Lean sources were instead independently rebuilt on the source-only mirror and
+published as
+`be1826b1bb30c1a0935f170415b5f7ed1f47ad4a` on
+`work/yujinhkim-critical-lrp-orchestration-source-only`, then fetch-verified.
+That publication contains no workflow changes. No PR, CI completion or release
+is claimed. A Lean source edit after this digest requires new validation.

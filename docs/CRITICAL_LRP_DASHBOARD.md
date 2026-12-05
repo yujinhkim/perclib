@@ -2,19 +2,19 @@
 
 > **THE PAPER IS NOT COMPLETELY FORMALIZED.** This dashboard separates proof checks, source coverage, model inputs and publication. Do not infer completion from an import-closure count or a clean axiom report.
 
-Generated: `2026-12-05T09:48:57.471265+00:00`. Schema: `1`. Source digest: `a048a8b855e639cb0422db6fb8f43e6bb5580648b20f6d134eb8c91602fe2f4a`.
+Generated: `2026-12-05T10:24:21.218994+00:00`. Schema: `1`. Source digest: `a048a8b855e639cb0422db6fb8f43e6bb5580648b20f6d134eb8c91602fe2f4a`.
 
 ## Current snapshot
 
 | Item | Current value |
 |---|---|
 | Production branch | `work/yujinhkim-critical-lrp-orchestration` |
-| Committed production revision | `02feb43807cc159ad3ae2fb37bae8b8dfab7a480` |
-| Local source-only mirror | `dc1b39da84699fef71fc304b1c38b138c07504c3` |
-| Fetched GitHub mirror tip | `2dfe7bbc897a4d102079d14afb5b8cf82a221ba2` (reflected remote, fetched through the connected repository) |
-| Current integration batch | `validated, ready to commit` |
+| Committed production revision | `e6b725180564a357c2b6fb7dea6bb2a9fc8bf362` |
+| Local source-only mirror | `be1826b1bb30c1a0935f170415b5f7ed1f47ad4a` |
+| Fetched GitHub mirror tip | `be1826b1bb30c1a0935f170415b5f7ed1f47ad4a` (reflected remote, fetched through the connected repository) |
+| Current integration batch | `Five reviewed last-inputs partial packets validated; conditional/corrected ledger remains scoped, not unconditional` |
 | Current source validation | **passed_for_this_source_snapshot** |
-| Current research run | `smwzuf8hm`: `running`, 5 working, 0 accepted, 1 awaiting verdict |
+| Current research run | `smxa3x7g7`: `solved`, 0 working, 5 accepted, 0 awaiting verdict |
 | Unowned workflow edit | **Excluded from every staging list and mirror patch.** |
 
 ## Source-result ledger
@@ -35,33 +35,34 @@ The item-by-item ledger is [CRITICAL_LRP_COVERAGE.md](CRITICAL_LRP_COVERAGE.md).
 
 ## Next genuine inputs
 
-- I.4.16: full tree/BK proof of the generalized mixed moments, notably CaseTwo.SixthMomentMixed; the collapsed two-hub route is refuted.
-- Cited critical volume tail: differential/triangle comparison and the two-intensity or uncut comparison, not merely a cutoff equivalence.
-- Nontrivial canonical critical two-point estimates, with a large-distance rather than literal unit-distance HD(3) reading.
-- Case-1 hHlog, Case-2 positivity and sixth-moment inputs; avoid leaking Case-3 hypotheses.
-- Off-diagonal HasCovBound; a uniform covariance bound does not supply the weighted star.
-- Actual first-order tail applications through I.3.2 and the superprocess statements; compilation and local ODE wrappers do not close these.
+- Recompute the I.5.29 two-cluster/Riemann/shared-error normalization at a justified common scale; changing hA to r^alpha H is not itself justified. Finish normalized Cases-2/3 little-o, ell=3/4, off-path and restoration reduction.
+- Prove the remaining shared attachment/bridge, two-cluster BK/FKG and actual flux assembly for restored hE; the new displacement expansion and squared-Ehat Case-1 decay are predecessors only.
+- Prove independent radial annulus calibration and G ≲ R²χ before deriving DirectionalGyrationLower; existing conditional radial asymptotics are circular for this purpose.
+- Prove the locally uniform cutFun insertion limit and mixed restored-envelope expectation-tail limit; finite-edge uncut T1 does not supply them.
+- The I.2.13 hierarchy and I.5.30 stable spatial L1 directions ended without accepted submissions; their reported unaccepted files are not counted as completed proofs.
 
 ## Research activity
 
-Previous run `smwzt36y2`: 8 accepted reports, solved. Its older delayed wake notices carry no new pending submission.
+Previous run `smx9ymoo4`: 5 accepted reports, solved. Its older delayed wake notices carry no new pending submission.
 
 Current participant directions (not accepted results):
 
-- Full labelled-tree/BK sixth mixed moment
-- Moment asymptotics to weak convergence
-- Case-1 hydrodynamic condition
-- Gladkov inequality I.2.7
-- Four-point square inequality I.5.10
-- Critical-tail differential comparisons
+- I.5.36 displacement expansion and Case-1 size-biased scaling [ACCEPTED AND INTEGRATED PARTIAL]
+- I.5.29 hL absolute two-cluster bounds (ended without submission)
+- I.5.29 signed source-ball algebra and formal fixed-B hA obstruction [ACCEPTED AND INTEGRATED PARTIAL]
+- I.5.29 Cases-2/3 high-loop factorial/polygon component [ACCEPTED AND INTEGRATED PARTIAL]
+- I.5.29 restored-tail algebra and locally uniform finite-edge T1 [ACCEPTED AND INTEGRATED PARTIAL]
+- I.2.13 hierarchical-block producer (ended without accepted submission)
+- I.5.2 HD(2)/HD(3) absolute angled-slab predecessor [ACCEPTED AND INTEGRATED PARTIAL]
+- I.5.30 stable unweighted spatial L1 derivative (ended without accepted submission)
 
 Only a reviewed, independently rebuilt and integrated submission counts as a result.
 A swarm remaining within its own time/step budget is not a weekly-quota signal.
-Quota status: No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota.
+Quota status: No weekly quota signal is exposed. The run has ended with five accepted partial submissions, three directions without accepted submissions, and no pending verdicts.
 
 ## Delivery and maintenance
 
-The source-only GitHub branch has been pushed and fetched back at 401dba0907e730ceb009274eb1b48cf8b70848ab. All 36 files match the validated production commit. No workflow edit, force-push, history rewrite or pull request was used.
+The reviewed PARTIAL packets and consolidated validated sources are published on work/yujinhkim-critical-lrp-orchestration-source-only as be1826b1bb30c1a0935f170415b5f7ed1f47ad4a and fetch-verified. Both production and mirror passed full validation at Lean-source digest a048a8b855e639cb0422db6fb8f43e6bb5580648b20f6d134eb8c91602fe2f4a. The hA obstruction refutes that Lean interface at the first-moment scale, not the paper lemma. No unconditional completion, PR, CI completion or release is claimed. The unrelated workflow edit is excluded.
 
 The `docs/` and `results/` copies are generated together. The JSON is the machine-readable record; Markdown has no live background service privilege.
 Refresh it after each accepted packet, validation, commit/push, stalled run or quota signal:
