@@ -1,0 +1,28 @@
+module
+
+public import PercLib.CriticalLRP.LevyAnalysis.I521.MomentAssembly.Capstone
+
+/-! # Axiom audit for the conditional I.5.21 assembly -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.I521.isLittleO_of_tendsto_div
+#print axioms PercLib.CriticalLRP.I521.tendsto_of_normalized_derivative_induction
+#print axioms PercLib.CriticalLRP.I521.isLittleO_of_normalized_derivative_induction
+#print axioms PercLib.CriticalLRP.I521.tendsto_stableRecurrence_of_normalized_derivative
+#print axioms PercLib.CriticalLRP.I521.tendsto_brownianRecurrence_of_normalized_derivative
+#print axioms PercLib.CriticalLRP.I521.scaledClusterMonomial_of_familyDegree_zero
+#print axioms PercLib.CriticalLRP.I521.replacedVertexWeight_self
+#print axioms PercLib.CriticalLRP.I521.card_pos_fullyLabelled_fin
+#print axioms PercLib.CriticalLRP.I521.source_stable_unscaled_monomial_tendsto_of_I544
+#print axioms PercLib.CriticalLRP.I521.source_brownian_unscaled_monomial_tendsto_of_I544
+#print axioms PercLib.CriticalLRP.I521.source_unscaled_monomial_isLittleO_of_tendsto
+#print axioms PercLib.CriticalLRP.I521.continuumMonomialEval_smul
+#print axioms PercLib.CriticalLRP.I521.scaledClusterMonomial_homogeneous
+#print axioms PercLib.CriticalLRP.I521.sourceMonomialMoment_homogeneous
+#print axioms PercLib.CriticalLRP.I521.source_unscaled_ratio_eq_scaled
+#print axioms PercLib.CriticalLRP.I521.source_scaled_monomial_tendsto_of_unscaled
+#print axioms PercLib.CriticalLRP.I521.source_scaled_monomial_isLittleO_of_tendsto
+#print axioms PercLib.CriticalLRP.I521.source_stable_scaled_monomial_tendsto_of_I544
+#print axioms PercLib.CriticalLRP.I521.source_brownian_scaled_monomial_tendsto_of_I544

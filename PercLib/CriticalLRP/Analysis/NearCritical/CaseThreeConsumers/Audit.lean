@@ -1,0 +1,24 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.NearCritical.CaseThreeConsumers.Basic
+
+/-!
+Axiom and signature audit for the near-critical Case-3 packet.
+-/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+open PercLib.CriticalLRP.Orchestration
+
+#check SourceModelData.exists_susceptibilityBound_of_nearCritical_derivative
+#check SourceModelData.exists_criticalVolumeTail_of_nearCritical_derivative
+#check SourceModelData.case3_moment_asymptotic_all_of_triangleTail_of_nearCritical_derivative
+#check SourceModelData.case3_moment_asymptotic_all_of_case3HDLarge_of_nearCritical_derivative
+#check SourceModelData.case3_secondMoment_regularlyVarying_of_nearCritical_derivative
+
+#print axioms SourceModelData.exists_susceptibilityBound_of_nearCritical_derivative
+#print axioms SourceModelData.exists_criticalVolumeTail_of_nearCritical_derivative
+#print axioms SourceModelData.case3_moment_asymptotic_all_of_triangleTail_of_nearCritical_derivative
+#print axioms SourceModelData.case3_moment_asymptotic_all_of_case3HDLarge_of_nearCritical_derivative
+#print axioms SourceModelData.case3_secondMoment_regularlyVarying_of_nearCritical_derivative

@@ -1,0 +1,26 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I57Case1Mixed.Main
+
+/-! # Axiom audit for Case 1 of the I.5.7 mixed spatial remainder -/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.clusterVol_sq_mul_spatialMomentENN_le
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.monotone_mixedSpatialObservable
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRemainder_mono
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.measurable_mixedSpatialRemainder_toReal
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRemainder_le_treeGraph
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.measurable_mixedSpatialRatio
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRatio_nonneg_of_pos
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRatio_le_cube_div
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRatio_le_cube_div_of_one
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.eventually_mixedSpatialRatio_le_rpow_of_firstMomentUpper
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.isLogErrorFunction_mixedSpatialRatio_of_firstMomentUpper
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.isLogErrorFunction_mixedSpatialRatio_of_hP
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.isLogErrorFunction_mixedSpatialRatio_of_caseOne
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.eventually_mixedSpatialRatio_le_caseOne
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRatio_eq_i58_dotR
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.mixedSpatialRatio_tendsto_zero_of_caseOne
+#print axioms PercLib.CriticalLRP.I57Case1Mixed.Orchestration.SourceModelData.logarithmicallyIntegrable_mixedSpatialRatio_of_caseOne

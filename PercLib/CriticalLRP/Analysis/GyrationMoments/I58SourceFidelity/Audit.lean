@@ -1,0 +1,21 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58SourceFidelity.Basic
+public import PercLib.CriticalLRP.Analysis.Cutoff.OffCorner.I41Counterexample
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I58SourceFidelity.deriv_div_eq_of_hasDerivAt_mul
+#print axioms PercLib.CriticalLRP.I58SourceFidelity.abs_deriv_div_sub_le_of_hasDerivAt_mul
+#print axioms PercLib.CriticalLRP.I58SourceFidelity.Orchestration.SourceModelData.abs_normalized_deriv_secondDisplacementMoment_sub_i58_leading_le_sharp
+#print axioms PercLib.CriticalLRP.I58SourceFidelity.Orchestration.SourceModelData.exists_ae_normalized_secondDisplacementMoment_i58_of_subcritical_first
+
+-- The obstruction used in the source-fidelity audit, rechecked in this run.
+#print axioms PercLib.CriticalLRP.Orchestration.Witness.sourceModelWitness_not_hasDerivAt_cutMassReal_of_attained_of_subcritical
+#print axioms PercLib.CriticalLRP.Orchestration.Witness.sourceModelWitness_not_forall_hasDerivAt_cutMassReal_of_subcritical
+
+-- The every-radius algebraic bound and the normalization-tail input are separate.
+#print axioms PercLib.CriticalLRP.I58Normalized.Orchestration.SourceModelData.isBigO_sourceBall_four_sub_i58_leading_sourceErrors_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.exists_one_le_forall_deriv_K_neg

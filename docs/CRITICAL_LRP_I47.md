@@ -1,3 +1,146 @@
+# Lemma I.4.7: source comparison and promotion recommendation
+
+## Status
+
+**Recommendation: FULL after integration of the reviewed overlay.** This is a
+recommendation to the coordinator, not an edit to the production ledger. The
+main declaration is
+`PercLib.CriticalLRP.E1Sign.lemma_I_4_7_of_sharpness`.
+
+The supplied PDF was checked directly (SHA256
+`c6fa1e85ebe807d99d03417030eb6b6b8e153bd4b357b60c4e6538cc921e22a3`).
+Lemma I.4.7 is on PDF page 36 and its covariance proof continues on page 37.
+The corresponding TeX is in production `.scratch/source/paper-tex.txt`, lines
+947--963.
+
+## Exact printed statement and proof obligation
+
+The printed statement is, for every `r > 0`,
+
+$$0 \leq \mathcal{E}_{1,r} \leq
+\frac{\mathbb{E}_{\beta_c,r}[|K|^2 |K\cap B_r|]}
+{|B_r|(\mathbb{E}_{\beta_c,r}|K|)^2}.$$
+
+Here `K` is the origin cluster under the **critical range-cutoff law**, and
+`B_r = {x : ‖x‖ ≤ r}` is the closed lattice ball. The proof uses the covariance
+bound
+
+$$0 \leq J_r - |B_r|A_r^2 \leq T_r,$$
+
+where
+
+* `A_r = E_{β_c,r}|K|`;
+* `J_r = E_{β_c,r}[|K| ∑_{y∈B_r}|K_y|]`; and
+* `T_r = E_{β_c,r}[|K|² |K∩B_r|]`.
+
+The second displayed definition of the error in (I.4.5) is exactly
+`cE1 A S T b = (b*A² - S + T)/(b*A²)`, with `S = J_r` and `T = T_r`.
+The following page also uses the tree-graph consequence
+`cE1 ≤ 3 A_r³ / |B_r|` in the first step of the proof of Lemma I.4.9.
+
+## Formal projection
+
+At an arbitrary `Orchestration.SourceModelData M`, the overlay uses the actual
+project objects, with no replacement scalar event or finite-window cluster:
+
+* `M.cutLaw r` is `longRangeMeasure (M.cutKernel r) ... M.betaCrit`.
+* `M.cutKernel r` is the loop-safe radial source cutoff
+  `cutRadialSym M.S M.K r`, retaining arbitrary normalized `M.S`.
+* `M.cutMassAt r 0` is the cutoff expectation of the origin cluster volume.
+* `E1Sign.pairMass M r` expands to the integral of
+  `clusterVol ω 0 * ∑ y ∈ ballF M r, clusterVol ω y`.
+* `E1Sign.connMass M r` expands to the integral of
+  `clusterVol ω 0 ^ 2` times the finite sum of indicators of membership in the
+  origin cluster, hence is the printed `T_r`.
+* `VolumeMoments.cE1` has exactly the printed numerator and denominator; there
+  is no change of sign, constant, radius convention, or endpoint.
+
+`lemma_I_4_7_covariance` states the unconditional `ℝ≥0∞` sandwich
+
+```text
+|B_r| A_r² ≤ pairMass M r
+pairMass M r ≤ |B_r| A_r² + connMass M r.
+```
+
+It avoids `∞ - ∞` without changing the finite covariance statement. The main
+real-valued theorem then proves precisely the printed two-sided inequality for
+every `r > 0`. The supplementary
+`cE1_le_three_mul_cube_div_of_sharpness` proves the exact cubic consequence
+`0 ≤ cE1 ≤ 3 A_r³ / |B_r|` using
+`connMass ≤ cutMoment 3 ≤ 3 (cutMoment 1)^5`.
+
+## Actual premises and how the former gap is closed
+
+The only explicit external probabilistic premises of the public real-valued
+theorems are:
+
+1. `hβc : 0 < M.betaCrit`;
+2. `hsub : M.SubcriticalFiniteMean`, namely finiteness of the **uncut** mean at
+   the origin for every `β < β_c`.
+
+These are source inputs, not conclusion-shaped assumptions. The paper states
+positivity of `β_c` in the regimes in which the model is defined and repeatedly
+uses sharpness of the phase transition. Most importantly, Definition I.1.5
+(PDF pages 7--8) asserts that each finite cutoff is dominated by a strictly
+subcritical uncut law. The former ledger note stopped after assuming a finite
+cutoff first moment; it had not assembled this domination with sharpness.
+
+The new proof of `cutMoment_one_ne_top_of_sharpness` performs that assembly:
+
+* `M.exists_lattice_spacing` supplies the positive lattice scale;
+* `M.cutCoeffNN_lt_one` gives `c_r < 1`, so `hβc` gives
+  `β_c * c_r < β_c`;
+* `hsub` makes the uncut mean at that reduced intensity finite;
+* `M.cutMassAtBeta_le_uncutMean_coeff` transfers that bound to the cutoff mean.
+
+Consequently `cutMoment 1 r ≠ ⊤` is proved for **every** `r > 0`.
+`cutMoment_two_ne_top_of_sharpness` then applies the existing model-level
+first-to-second moment theorem. No additional finite-moment premise remains in
+`lemma_I_4_7_of_sharpness`, and no finiteness of the uncut critical mean is
+asserted.
+
+All `toReal` steps occur only after the required finiteness has been derived.
+The cubic proof separately proves finiteness of its finite majorant
+`3 * cutMoment 1 ^ 5` before taking real parts. There is no `toReal ⊤ = 0`
+shortcut and no unsupported real interpretation in an infinite-moment case.
+
+## Exclusions and non-claims
+
+* The overlay does not prove sharpness itself, positivity of `β_c`, or the
+  external covariance/tree-graph inequalities; these remain named inputs or
+  previously proved production dependencies.
+* It does not prove Lemma I.4.1's derivative formula, Corollary I.4.8, Lemma
+  I.4.9, any HD/triangle hypothesis, or an uncut critical-moment asymptotic.
+* The uncut mean appears only in the sharpness premise and domination step. All
+  conclusions and covariance carriers are the actual critical cutoff law.
+* No finite-box cluster is used as an infinite-lattice cluster, and no
+  `cutoffPiFamily`, `disjSet`-for-`apartSet`, or vacuous weighted homomorphism
+  appears.
+* The cubic declaration is supporting evidence for the source's immediate next
+  use; it is not presented as another FULL ledger row.
+
+## Why FULL is now justified
+
+The former documented blocker was specifically finite first-moment control at
+the critical cutoff law. It is now derived at every positive radius from the
+paper's own sharpness and Definition I.1.5 inputs. Together with the already
+source-faithful covariance terms, this supplies the whole printed projection,
+including both signs, the exact connected second-moment numerator, arbitrary
+normalized norm, and every `r > 0`. This is materially more than a conditional
+scalar covariance helper and does not silently patch an erratum.
+
+After integration, the I.4.7 ledger entry can therefore cite the main theorem
+above, `lemma_I_4_7_covariance`, and the two sharpness-to-moment declarations.
+The cubic theorem is also available to document the source's next step.
+
+---
+
+## Historical development notes (pre-completeness)
+
+The following pre-completeness record is retained verbatim. Its remaining
+moment hypotheses describe the former state and are not surviving gaps of the
+accepted `VolumeMoments/I47` completion above.
+
 # Continuation: Lemma I.4.7 covariance and finite-moment bounds
 
 Source: supplied PDF, Lemma I.4.7 on page 36. This unit follows the completed

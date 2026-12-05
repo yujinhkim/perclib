@@ -1,0 +1,26 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I513.ExpectationGaps.Main
+
+/-! Axiom audit for the first two genuine I.5.13 expectation gaps. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+open PercLib.CriticalLRP.Orchestration.I513.ExpectationGaps
+open PercLib.CriticalLRP.Orchestration.I513.ExpectationGaps.SourceModelData
+
+#print axioms cutLaw_twoCluster_gap_apart
+#print axioms independentWeighted_le_separatedWeighted_add_fiveArmWeighted
+#print axioms firstLeading_le_firstSeparated_add_firstFiveArmGap
+#print axioms secondLeading_le_secondSeparated_add_secondFiveArmGap
+#print axioms firstFiveArmGap_eq_source_order
+#print axioms secondFiveArmGap_eq_source_order
+#print axioms firstLeading_le_firstSeparated_add_sourceFiveArm
+#print axioms secondLeading_le_secondSeparated_add_sourceFiveArm
+#print axioms firstFiveArmGap_le_uNormSq_mul_firstFiveArm
+#print axioms firstFiveArmGap_ne_top_of_firstFiveArm_ne_top
+#print axioms abs_firstLeading_toReal_sub_firstSeparated_le_firstFiveArmGap
+#print axioms abs_secondLeading_toReal_sub_secondSeparated_le_secondFiveArmGap
+#print axioms exists_firstFiveArmGap_error_bound
+#print axioms exists_firstExpectationGap_error_bound

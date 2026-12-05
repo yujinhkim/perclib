@@ -1,36 +1,36 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T05:38:00.574395+00:00",
+  "generated_at": "2026-12-05T09:48:57.471265+00:00",
   "complete": false,
   "completion_note": "The paper is not completely formalized. Neither compilation nor the source-ledger proportions establishes source fidelity, canonical-model non-vacuity, or coverage of named external inputs.",
   "repository": {
-    "production_branch": "critical-lrp-1-formalization",
-    "production_head": "d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d",
+    "production_branch": "work/yujinhkim-critical-lrp-orchestration",
+    "production_head": "02feb43807cc159ad3ae2fb37bae8b8dfab7a480",
     "mirror_branch": "critical-lrp-1-formalization",
-    "mirror_head": "d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d",
+    "mirror_head": "dc1b39da84699fef71fc304b1c38b138c07504c3",
     "source_remote_refread_tip": "2dfe7bbc897a4d102079d14afb5b8cf82a221ba2",
     "production_source": "working tree; may include uncommitted integration work",
-    "publication": "Validated mirror d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d is packaged with generated dashboard and statement HTML. Publication must be checked against the connected GitHub branch tip for the resulting delivery commit; the generated pages identify the validated Lean proof revision d9ee6eda and source digest c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0.",
-    "preexisting_workflow_edit_unowned": false,
-    "source_digest": "c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0",
-    "coverage_digest": "54bf76627a039d9a6e93b0a201ca8fd084dc49430793976dac0626496433a70d"
+    "publication": "The source-only GitHub branch has been pushed and fetched back at 401dba0907e730ceb009274eb1b48cf8b70848ab. All 36 files match the validated production commit. No workflow edit, force-push, history rewrite or pull request was used.",
+    "preexisting_workflow_edit_unowned": true,
+    "source_digest": "a048a8b855e639cb0422db6fb8f43e6bb5580648b20f6d134eb8c91602fe2f4a",
+    "coverage_digest": "794d61a4c9c75d687909995d6d47c1515aec8a615dbe8d93b752ecc21deadfae"
   },
   "source_ledger": {
     "total": 75,
-    "FULL": 27,
-    "PARTIAL": 42,
-    "NOT_FORMALIZED": 6,
+    "FULL": 75,
+    "PARTIAL": 0,
+    "NOT_FORMALIZED": 0,
     "document": "docs/CRITICAL_LRP_COVERAGE.md",
     "interpretation": "Statement-level ledger, not a completion percentage."
   },
   "validation": {
     "matches_current_source": true,
     "record": {
-      "verified_at": "2026-12-02T05:35:58.628644+00:00",
-      "production_commit": "d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d",
-      "source_digest": "c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0",
+      "verified_at": "2026-12-05T09:46:02.803997+00:00",
+      "production_commit": "02feb43807cc159ad3ae2fb37bae8b8dfab7a480",
+      "source_digest": "a048a8b855e639cb0422db6fb8f43e6bb5580648b20f6d134eb8c91602fe2f4a",
       "status": "passed",
-      "scope": "Validated the seven accepted smx5l86pc packets plus independent smx5lt2lc and smx5mof7v source-fidelity and source-facing packets: corrected Karamata and tail-local regular variation, exact cutoff domination and all four HD+ alternatives, full-covariance Brownian clock differentiation, arbitrary-source-norm Levy and exponential-clock absolute continuity, and distinguished source displacement laws with exact characteristic functions, symmetry, unit trace and canonical RN densities. The FULL definition/source promotions are I.1.3, I.1.5, I.5.1, I.5.16 and I.5.17, so the ledger is 27 FULL /42 PARTIAL /6 NOT FORMALIZED. The covariance inlet remains explicit in the Gaussian definition; neither it nor Proposition I.5.14 cluster convergence, I.5.22 integrated-superprocess limits, a cadlag process, a CRT, the stable-tree recurrence, or all-subcritical sharpness is claimed. The paper is not completely formalized.",
+      "scope": "Validated the current Lean source snapshot. Statement-level statuses and their exact scope are recorded in docs/CRITICAL_LRP_COVERAGE.md and the generated dashboard; this marker does not hard-code a historical ledger total. Accepted PARTIAL packets are not promoted to FULL, and every named external input remains explicit. The paper is not completely formalized.",
       "checks": [
         "complete validation script exit 0",
         "production full build --wfail and all listed strict elaborations exit 0",
@@ -38,15 +38,15 @@
         "all Python tests and all import/semantic/source-restitution guards exit 0"
       ],
       "paper_fully_formalized": false,
-      "publication": "This source snapshot has passed production validation. It still requires source-only mirror transfer, independent full mirror validation and a subsequent dashboard refresh before publication; the older public commit is not evidence for this source."
+      "publication": "Current uncommitted local integration has passed complete production validation. No commit, push, PR, source-mirror rebuild, CI completion, or release is claimed by this marker."
     },
     "state": "passed_for_this_source_snapshot",
-    "lean_files_in_source_digest": 1809,
+    "lean_files_in_source_digest": 2368,
     "import_closure_exit_code": 0,
-    "import_closure_detail": "ok: all 1805 modules of PercLib are in the import closure of PercLib.lean",
+    "import_closure_detail": "ok: all 2364 modules of PercLib are in the import closure of PercLib.lean",
     "latest_recorded_build_succeeded": true,
     "axiom_summary": [
-      "Production declarations: 30852",
+      "Production declarations: 38593",
       "Nonstandard axioms: 0",
       "Missing target declarations: []",
       "LRP.ClusterReplay.AdaptiveSequence.StreamKL.ofReal_sum_nextWeight: ['Classical.choice', 'Quot.sound', 'propext']",
@@ -408,10 +408,77 @@
       "PercLib.CriticalLRP.LevyAnalysis.sourceGaussianRegime_covariance_trace: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.LevyAnalysis.hasDerivAt_posDefBrownianResolventDensity_inv_sq: ['Classical.choice', 'Quot.sound', 'propext']",
       "PercLib.CriticalLRP.LevyAnalysis.expGaussianMixture_multivariateGaussian_zero_eq_withDensity_posDef: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I57CaseFour.sum_weighted_retainedZeroSplit_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I57CaseFour.sum_weighted_retainedTwoSplit_le: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I54.corrected_corollary_I_5_4_of_spatialTwoPointAverage_and_basisDistinctSecondWindowLimit: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I54.corrected_spatiallyAveragedEta_I_5_4_of_spatialTwoPointAverage_and_basisDistinctSecondWindowLimit: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.I56Corrected.lemma_I_5_6_source_corrected: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Analysis.I56Corrected.lemma_I_5_6_of_logErrors_source: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Correlation.Gladkov.Higher.SourceModelData_higherGladkov_orderedFour_corrected: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I57Uniform.exists_i57_exact_error_interface_of_HDplus: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I57Uniform.exists_i57_logError_interface_of_HD: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I117.theorem_I_1_17_scale_package: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I527.source_monomial_eventually_le_of_I514: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I527.source_monomial_eventually_le_hdplus_of_I514: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.I533.lemma_I_5_33_conditional: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I536.VertexChart.measurePreserving_vertexChart: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I213I214.i214_and_i213_of_largeDistanceBounds: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.CRTLength.theorem_I_5_24_conditional: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I513.FinalAssembly.exists_i513_multiplicative_logError: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_regularlyVarying_of_HDplus: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_gt_covariance_and_xi_of_HDplus: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I53Uniform.SourceModelData.propositionI53_of_basisDistinct: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I117.RandomMeasure.tendsto_probabilityMeasure_of_windowedMoments: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I522.corollary_I_5_22_of_moment_measure_inputs: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.stable_moment_package_ac_of_HDplus: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I532.Assembly.lemma_I_5_32_conditional: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.I109.theorem_I_1_9_standardCoupling: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I117.Threshold.tendsto_finiteMeasure_thresholdLaw: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I518.ConditionalAssembly.lemma_I_5_18_of_restoredRusso: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I521.source_stable_scaled_monomial_tendsto_of_I544: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I528.SourceModelData.hasDerivAt_sourceMonomial_of_two_sided_window: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I528.tendsto_normalized_rate_sum_sub: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.I530.SourceAssembly.hasDerivAt_integral_exp_eq_alpha_sourceReplacement: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I536.SignedBridge.signedPositionIntegral_eq_vertexDiagram_of_fullyLabelled: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I536.SignedBridge.lemma_I_5_36_conditional: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.I537.lemma_I_5_37_positive_of_raw_moment_inputs: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.I537.lemma_I_5_37_zero_of_firstWeighted_moment_inputs: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I522.corollary_I_5_22_actual_empirical_of_moment_inputs: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I213Final.spatialTwoPointAverage_of_sourceRegimes: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529Cases23.splitSquareFactor_eq: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529Cases23.splitPathDiagram_le_sqrt_splitSquareFactor: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529Cases23.splitPathDiagram_le_sqrt_diagonal_mul_spatialMoment: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529Cases23.exists_splitPathDiagram_polygon_envelope: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529Cases23.ofReal_cutSpatialMoment: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.DirectMean.lintegral_displacement_le_sum_expanded: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.DirectMean.tendsto_sizeBiasedMean_sq_div_caseOne: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.abs_splittingLeading_le_common: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.no_uniform_hA_at_firstMoment_scale: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.tendstoLocallyUniformlyOn_finsetSum_pivotalFlux_clusterWeightTrunc_of_rightBound: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.angledSlabMass_case2_scaled: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.angledSlabMass_case3_scaled: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.ofReal_sq_mul_offAngledSlabMass_le_displacementMoment: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.proposition_I_5_14_ac_of_HDplus: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.SourceModelData.hasDerivAt_sourceMonomial_eq_sum_splittingContribution: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.tendsto_normalized_actualSplittingRate: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.EvenMoment.stableCoeff_evenTsum_smul_direction: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.exists_translatedBall_weighted_bridgeProduct_error_bound: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.tendsto_tsum_cutEdgeDeriv_mul_pivotalFlux: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I528.flipDiff_clusterProductReal_eq_restoredIncrementReal_of_closed_finite: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.gaussian_HD23_predecessors_of_directionalLower: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.EvenMoment.stable_source_even_analytic_package: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I514.gaussian_source_normalized_ac_of_full_HDplus_of_critical_scale: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I521.source_stable_scaled_polynomial_tendsto_of_I544: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I521.source_brownian_scaled_polynomial_tendsto_of_I544: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.I529.tendsto_sourceBridgeBallProduct_div_pow: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.LevyAnalysis.I530.SourceAssembly.sourceStable_tree_recurrence_of_unweighted_l1: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I534SourceAssembly.exists_realAbsTestMoment_factorial_bound_stable_of_heat_bounds: ['Classical.choice', 'Quot.sound', 'propext']",
+      "PercLib.CriticalLRP.Orchestration.I534SourceAssembly.exists_realAbsTestMoment_factorial_bound_brownian: ['Classical.choice', 'Quot.sound', 'propext']",
       "sorryAx: 0"
     ],
     "python_summary": [
-      "Ran 71 tests in 51.958s"
+      "Ran 71 tests in 44.377s",
+      "OK"
     ],
     "guards_tail": [
       "theorem_I_1_15_v1: 44 semantic source files pinned",
@@ -423,64 +490,57 @@
   },
   "activity": {
     "current_run": {
-      "id": "smx5mof7v",
-      "state": "solved",
-      "working": 0,
-      "accepted": 2,
-      "pending_verdicts": 0,
-      "model": "moonshotai/kimi-k3.1-pro",
-      "member_step_limit": 220,
-      "run_minutes": 240,
+      "id": "smwzuf8hm",
+      "state": "running",
+      "working": 5,
+      "accepted": 0,
+      "pending_verdicts": 1,
       "topics": [
-        "Distinguished displacement scale and two source regimes",
-        "Exact stable and Gaussian characteristic functions",
-        "Arbitrary-source-norm absolute continuity and RN densities",
-        "Covariance-limit uniqueness, proof independence and unit trace"
+        "Full labelled-tree/BK sixth mixed moment",
+        "Moment asymptotics to weak convergence",
+        "Case-1 hydrodynamic condition",
+        "Gladkov inequality I.2.7",
+        "Four-point square inequality I.5.10",
+        "Critical-tail differential comparisons"
       ],
-      "scope": "Both directions are accepted after independent review and rebuilds. Definition I.5.16 is complete as a source-parametrized definition, and Lemma I.5.17 proves absolute continuity in both branches. The Gaussian covariance inlet is explicit, as are unit trace and canonical RN densities. No rescaled-cluster or integrated-superprocess convergence is claimed."
+      "accepted_packets": [],
+      "submitted_for_review": [
+        "Two-intensity critical-tail reduction and Case-3 moment-gap consequence"
+      ],
+      "revisions_returned": [
+        "Earlier SixCoverOne was accepted only as an evaluation, not as a certified cover.",
+        "Uncut median was supplied only after explicitly rejecting the cutoff-only report."
+      ]
     },
     "previous_run": {
-      "id": "smx5lt2lc",
+      "id": "smwzt36y2",
       "state": "solved",
-      "working": 0,
-      "accepted": 4,
+      "accepted": 8,
       "pending_verdicts": 0,
-      "model": "moonshotai/kimi-k3.1-pro",
-      "member_step_limit": 220,
-      "run_minutes": 360,
-      "topics": [
-        "Independent source-definition audit for I.1.3, I.1.5 and I.5.1",
-        "Corrected Karamata limits and tail-local regular variation",
-        "Arbitrary-source-norm Levy and stopped displacement absolute continuity",
-        "Full-covariance Brownian clock differentiation and stopped-density transport"
-      ],
-      "scope": "All four directions were independently reviewed and accepted. The packets establish the source-definition interfaces, corrected source-domain Karamata results with the early-integrability caveat, arbitrary-source-norm displacement absolute continuity, and the full-covariance Brownian component of the clock derivative. They do not prove cluster convergence, the stable-tree recurrence, a cadlag process or all-subcritical sharpness."
+      "scope": "Bounded supporting and conditional packets, not completion of the main source gaps."
     },
     "integration": {
-      "state": "displacement production and mirror validation passed; publication candidate ready",
-      "production_commit": "02feb43807cc159ad3ae2fb37bae8b8dfab7a480",
-      "detail": "Production 02feb438 and mirror d9ee6eda independently validated the matching Lean source digest c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0: 30852 declarations, zero nonstandard axioms and sorryAx, all 71 tests, import closure 1805 and every integrity guard. Production completed all 71 tests; the mirror reports its documented one-fixture skip. All 13 packets have accepted verdicts and the header-only repair commit is included. The ledger is 27 FULL / 42 PARTIAL / 6 NOT FORMALIZED. Generated dashboard and statement HTML are being packaged for publication. No complete-paper, CRT-process, cluster-convergence or sharpness claim.",
-      "focused_packets": {
-        "accepted": 13,
-        "nonstandard_axioms": 0,
-        "sorryAx": 0
-      }
+      "state": "validated, ready to commit",
+      "batch": "cutoff and uncut I.2.15 medians plus bounded single-branch evaluation and fully collapsed algebra",
+      "full_build_job": "jmwzuna8z",
+      "detail": "Full validation of the 11-file snapshot passed: 23850 declarations, zero nonstandard axioms, zero sorryAx, 68 Python tests, all guards, 1499-module import closure and two direct strict elaborations."
     },
-    "delivery_note": "Validated mirror d9ee6eda84bddfcc8b2cee94b6c12508d2186a5d is packaged with generated dashboard and statement HTML. Publication must be checked against the connected GitHub branch tip for the resulting delivery commit; the generated pages identify the validated Lean proof revision d9ee6eda and source digest c50d4afb9144d14956b8e58e1e17e1e0a86ab2f151348b642bada1dcd1ac09c0.",
+    "delivery_note": "The source-only GitHub branch has been pushed and fetched back at 401dba0907e730ceb009274eb1b48cf8b70848ab. All 36 files match the validated production commit. No workflow edit, force-push, history rewrite or pull request was used.",
     "quota": {
       "signal": "not_exhausted_signal_observed",
       "meter": "No weekly quota meter is exposed by the available session tools. Do not interpret a swarm's fixed run limits as the weekly quota."
     },
     "next_inputs": [
-      "Verify the published branch tip and compare its delivered files with the validated mirror package.",
-      "Keep cluster covariance/limit and rescaled displacement convergence obligations explicit.",
-      "Derive the source ODE/asymptotic and canonical covariance-process inputs still retained as hypotheses.",
-      "Continue the six open root statements without substituting scalar laws for processes.",
-      "Continue arbitrary mixed-moment coefficient assembly without an 840=945 shortcut."
+      "I.4.16: full tree/BK proof of the generalized mixed moments, notably CaseTwo.SixthMomentMixed; the collapsed two-hub route is refuted.",
+      "Cited critical volume tail: differential/triangle comparison and the two-intensity or uncut comparison, not merely a cutoff equivalence.",
+      "Nontrivial canonical critical two-point estimates, with a large-distance rather than literal unit-distance HD(3) reading.",
+      "Case-1 hHlog, Case-2 positivity and sixth-moment inputs; avoid leaking Case-3 hypotheses.",
+      "Off-diagonal HasCovBound; a uniform covariance bound does not supply the weighted star.",
+      "Actual first-order tail applications through I.3.2 and the superprocess statements; compilation and local ODE wrappers do not close these."
     ]
   },
   "maintenance": {
-    "activity_snapshot": ".scratch/dashboard/activity.json",
+    "activity_snapshot": "docs/CRITICAL_LRP_ACTIVITY.json",
     "generated_files": [
       "docs/CRITICAL_LRP_DASHBOARD.md",
       "docs/CRITICAL_LRP_DASHBOARD.json",

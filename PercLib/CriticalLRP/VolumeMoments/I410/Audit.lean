@@ -1,0 +1,77 @@
+/- Axiom audit for every theorem introduced for Lemma I.4.10. -/
+module
+
+public import PercLib.CriticalLRP.VolumeMoments.I410.CornerAssembly
+public import PercLib.CriticalLRP.VolumeMoments.I410.AdditiveBootstrap
+public import PercLib.CriticalLRP.VolumeMoments.I410.Arbitrary
+public import PercLib.CriticalLRP.VolumeMoments.I410.Capstone
+public import PercLib.CriticalLRP.VolumeMoments.I410.Final
+
+/-!
+# Standard-axiom audit for the arbitrary-source proof of Lemma I.4.10
+-/
+
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.marginal_smallness_of_sq_sqrt
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.exists_uniform_threshold_of_eta
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.critical_bound_of_eta
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.tendsto_error_at_critical_of_bound
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.tendsto_E1_of_Ebar_E0
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.tendsto_E1_of_eta
+
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMass_eq_jointMoment_one
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutMoment_four_le
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMass_le_cs
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutMoment_one_ne_top_of_sharpness
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMass_toReal_le
+#print axioms PercLib.CriticalLRP.LemmaI410Model.tendsto_marginal_driver
+#print axioms PercLib.CriticalLRP.LemmaI410Model.tendsto_cutE1_of_critical_bound
+
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.cutMassAtBeta_toReal_ne_top
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.cutMassAtBeta_toReal_pos
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.cutMassAtBeta_toReal_mono_radius
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.tendsto_cutMassAtBeta_toReal_left
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.critical_bound_of_source_ODE_error
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.tendsto_cutE1_of_source_ODE_error
+
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.admissible_of_error_quarter_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.bootstrap_general_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.exists_uniform_threshold_of_eta_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.critical_bound_of_eta_ae
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.critical_bound_of_source_ODE_error_ae
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.tendsto_cutE1_of_source_ODE_error_ae
+
+
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.bootstrap_general_tail_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.exists_uniform_threshold_of_delta_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.critical_bound_of_delta_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.bootstrap_general_const_add_tail_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.exists_uniform_threshold_of_add_delta_ae
+#print axioms PercLib.CriticalLRP.VolumeMoments.LemmaI410.critical_bound_of_add_delta_ae
+
+#print axioms PercLib.CriticalLRP.LemmaI410Model.clusterMaxVol_monotone
+#print axioms PercLib.CriticalLRP.LemmaI410Model.edianMaxVol_cutoff_le_critical
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutFourthAt_le
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMassAt_eq_joint_integrand
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMassAt_le_cs
+#print axioms PercLib.CriticalLRP.LemmaI410Model.interSecondAt_le_critical_edian
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutMassAtBeta_ne_top_of_le_critical
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMassAt_toReal_le
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutE1At_nonneg_and_le_conn
+#print axioms PercLib.CriticalLRP.LemmaI410Model.tendsto_normalizedMarginalCoeff
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutE1At_le_normalized_marginal
+#print axioms PercLib.CriticalLRP.LemmaI410Model.abs_cutErrorAt_le_add_marginal
+#print axioms PercLib.CriticalLRP.LemmaI410Model.exists_uniform_cutErrorAt_add_delta
+
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.critical_bound_of_add_delta_source_of_ac_ae
+#print axioms PercLib.CriticalLRP.LemmaI410Assembly.tendsto_cutE1_of_add_delta_source_of_ac_ae
+
+
+#print axioms PercLib.CriticalLRP.I49AllSubcritical.ac_ae_cutMassRealAt_ode_of_moments
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutLaw_eq_dirac_empty_of_betaCrit_eq_zero
+#print axioms PercLib.CriticalLRP.LemmaI410Model.pairMass_eq_ball_ncard_of_betaCrit_eq_zero
+#print axioms PercLib.CriticalLRP.LemmaI410Model.connMass_eq_one_of_betaCrit_eq_zero
+#print axioms PercLib.CriticalLRP.LemmaI410Model.cutE1_eq_inv_ball_ncard_of_betaCrit_eq_zero
+#print axioms PercLib.CriticalLRP.LemmaI410Model.tendsto_cutE1_of_betaCrit_eq_zero
+#print axioms PercLib.CriticalLRP.LemmaI410.tendsto_cutE1_of_hydro

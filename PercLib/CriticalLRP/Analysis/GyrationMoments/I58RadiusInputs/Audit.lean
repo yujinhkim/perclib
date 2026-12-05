@@ -1,0 +1,17 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58RadiusInputs.Basic
+
+/-!
+# Axiom audit for the source-law radius measurability and integrability inputs
+-/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.measurable_windowFluxOf_cutFun
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.aeStronglyMeasurable_windowFluxOf_cutFun
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.measurable_pivotalWeightOf
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.intervalIntegrable_pivotalWeightOf_of_rightBound_le
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.intervalIntegrable_pivotalWeightOf_of_rightBound
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_ae_hasDerivAt_infFlux_sMomentTrunc_of_source

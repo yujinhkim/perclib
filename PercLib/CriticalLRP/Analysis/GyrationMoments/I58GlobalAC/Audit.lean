@@ -1,0 +1,18 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58GlobalAC.Basic
+
+/-!
+# Axiom audit for global compact-AC/FTC and normalized I.5.8 brackets
+-/
+
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.exists_pivotalRate_bound_of_rightBound
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.continuousAt_secondDisplacementMoment_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.continuousOn_secondDisplacementMoment_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.integral_sMomentTrunc_eq_sum_cutTwoPoint
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.continuousOn_integral_sMomentTrunc_cutLaw
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.exists_spatialFluxLimitENN_package_of_rightBound
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.exists_secondDisplacementMoment_ac_flux_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.exists_ac_and_ae_hasDerivAt_secondDisplacementMoment_i58_of_subcritical_first

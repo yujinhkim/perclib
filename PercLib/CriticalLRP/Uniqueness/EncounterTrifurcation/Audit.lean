@@ -1,0 +1,27 @@
+module
+
+public import PercLib.CriticalLRP.Uniqueness.EncounterTrifurcation.Basic
+
+/-!
+# Axiom audit for finite-energy trifurcation existence and expectation
+-/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.Uniqueness.cluster_sdiff_centreBonds_eq_of_not_mem
+#print axioms PercLib.CriticalLRP.Uniqueness.measurableSet_hasInfiniteTrifurcation
+#print axioms PercLib.CriticalLRP.Uniqueness.exists_separatedAvoiding_of_four
+#print axioms PercLib.CriticalLRP.Uniqueness.hasInfiniteTrifurcation_of_separatedAvoiding
+#print axioms PercLib.CriticalLRP.Uniqueness.pos_hasInfiniteTrifurcation_of_four_le
+#print axioms PercLib.CriticalLRP.Uniqueness.pos_hasInfiniteTrifurcation_of_top
+#print axioms PercLib.CriticalLRP.Uniqueness.exists_original_forest_of_hasInfiniteTrifurcation
+#print axioms PercLib.CriticalLRP.Uniqueness.law_hasInfiniteTrifurcation_add_right
+#print axioms PercLib.CriticalLRP.Uniqueness.lintegral_trifurcationCount_eq_card_mul
+#print axioms PercLib.CriticalLRP.Uniqueness.lintegral_trifurcationCount_pos_of_top
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.pos_hasInfiniteTrifurcation_of_top
+set_option linter.style.longLine false in
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.lintegral_trifurcationCount_eq_card_mul
+set_option linter.style.longLine false in
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.lintegral_trifurcationCount_pos_of_top
+

@@ -1,0 +1,36 @@
+module
+
+public import PercLib.CriticalLRP.Correlation.I417.ZeroExponentBoundary.Basic
+
+/-!
+# Axiom audit for I.4.17 zero-exponent boundary identities and counterexamples
+-/
+
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.I417SummedClose.composedCoeff_right_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.composedCoeff_left_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.markedGapPoly_right_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.markedGapPoly_left_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.notConnSet_comm
+#print axioms PercLib.CriticalLRP.I417SummedClose.rawDiff_swap
+#print axioms PercLib.CriticalLRP.I417SummedClose.momentProd_swap
+#print axioms PercLib.CriticalLRP.I417SummedClose.momentProd_sub_rawDiff_left_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_moment_gap_le_markedGapPoly_right_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_moment_gap_le_markedGapPoly_left_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.momentProd_sub_rawDiff_zero_zero'
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_moment_gap_le_markedGapPoly_zero_zero
+#print axioms PercLib.CriticalLRP.I417SummedClose.rawDiff_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_moment_gap_le_markedGapPoly_zero_zero_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_printed_upper_zero_zero_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_moment_gap_le_markedGapPoly_zero_one_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_moment_gap_le_markedGapPoly_one_zero_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.moment_gap_right_zero_le_nonplane_markedDepth
+#print axioms PercLib.CriticalLRP.I417SummedClose.moment_gap_left_zero_le_nonplane_markedDepth
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_printed_upper_zero_one_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.not_printed_upper_one_zero_self
+#print axioms PercLib.CriticalLRP.I417SummedClose.momentProd_right_zero_eq_top_of_rawDiff_eq_top
+#print axioms PercLib.CriticalLRP.I417SummedClose.momentProd_left_zero_eq_top_of_rawDiff_eq_top
+#print axioms PercLib.CriticalLRP.I417SummedClose.moment_gap_le_markedGapPoly_right_zero_iff_of_pos
+#print axioms PercLib.CriticalLRP.I417SummedClose.moment_gap_le_markedGapPoly_left_zero_iff_of_pos
+#print axioms PercLib.CriticalLRP.I417SummedClose.rawDiff_add_starMoment_left_zero

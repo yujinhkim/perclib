@@ -1,0 +1,21 @@
+module
+
+public import PercLib.CriticalLRP.LevyAnalysis.I530.BrownianPackaging.Basic
+
+/-!
+# Axiom audit for the unit-covariance one-dimensional Brownian recurrence
+-/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.LevyAnalysis.integrable_parametricIntegrand_plainBrownian_one
+#print axioms PercLib.CriticalLRP.LevyAnalysis.integrable_parametricReplacedIntegrand_plainBrownian_one
+#print axioms PercLib.CriticalLRP.LevyAnalysis.integrable_brownianDominantProd
+#print axioms PercLib.CriticalLRP.LevyAnalysis.norm_sum_parametricReplacedIntegrand_plainBrownian_le
+#print axioms PercLib.CriticalLRP.LevyAnalysis.spatialIntegral_plainBrownian_scaling
+#print axioms PercLib.CriticalLRP.LevyAnalysis.hasDerivAt_parametricIntegral_plainBrownian
+#print axioms PercLib.CriticalLRP.LevyAnalysis.realBrownianResolventDensity_self_conv
+#print axioms PercLib.CriticalLRP.LevyAnalysis.plainBrownianResolventDensity_self_conv
+#print axioms PercLib.CriticalLRP.LevyAnalysis.brownian_tree_recurrence_gammaTwo
+#print axioms PercLib.CriticalLRP.LevyAnalysis.brownian_tree_recurrence

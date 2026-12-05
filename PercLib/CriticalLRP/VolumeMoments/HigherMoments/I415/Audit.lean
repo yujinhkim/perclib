@@ -1,0 +1,25 @@
+module
+
+public import PercLib.CriticalLRP.VolumeMoments.HigherMoments.I415.Main
+
+/-! Axiom audit for the complete three-alternative Proposition I.4.15. -/
+
+@[expose] public section
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.PropositionI415.regularlyVarying_two_of_caseThree_tail
+#print axioms PercLib.CriticalLRP.PropositionI415.secondMoment_asymptotic_caseThree_logTail
+#print axioms PercLib.CriticalLRP.PropositionI415.regularlyVarying_two_of_three_alternatives
+#print axioms PercLib.CriticalLRP.PropositionI415.secondMoment_asymptotic_of_sharp_alternatives
+
+#print axioms PercLib.CriticalLRP.PropositionI415.regularlyVarying_two_of_caseThree_susceptibilityBound
+#print axioms PercLib.CriticalLRP.PropositionI415.secondMoment_asymptotic_caseThree_of_susceptibilityBound
+#print axioms PercLib.CriticalLRP.PropositionI415.regularlyVarying_two_of_case3HDLarge_susceptibilityBound
+#print axioms PercLib.CriticalLRP.PropositionI415.secondMoment_asymptotic_case3HDLarge_of_susceptibilityBound
+
+#print axioms PercLib.CriticalLRP.PropositionI415.logIntegrable_p2ExclError_caseThree_logTail
+#print axioms PercLib.CriticalLRP.PropositionI415.logIntegrable_p2Ebar_caseThree_logTail
+
+#print axioms PercLib.CriticalLRP.PropositionI415.secondMoment_asymptotic_case3HDLarge_of_nearCritical_derivative

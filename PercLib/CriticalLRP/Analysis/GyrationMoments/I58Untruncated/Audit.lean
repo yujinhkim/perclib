@@ -1,0 +1,19 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58Untruncated.Specialization
+
+/-!
+# Axiom audit for the untruncated spatial-moment/Russo interface.
+-/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.flipDiff_sMomentTrunc_mono
+#print axioms PercLib.CriticalLRP.tendstoUniformlyOn_integral_sMomentTrunc
+#print axioms PercLib.CriticalLRP.ae_hasDerivAt_toReal_spatialMomentENN_of_monotone_flux
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_ae_hasDerivAt_spatialFluxLimitENN_of_source
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_ae_hasDerivAt_displacementMoment_of_source
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.tendstoUniformlyOn_displacementMoment_cutLaw
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.integrable_integral_toReal_displacementMoment
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_ae_hasDerivAt_secondDisplacementMoment_of_source

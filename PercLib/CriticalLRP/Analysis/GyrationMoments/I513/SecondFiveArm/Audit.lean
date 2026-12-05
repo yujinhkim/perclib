@@ -1,0 +1,44 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I513.SecondFiveArm.Main
+
+/-! Axiom and declaration-shape audit for the second I.5.13 five-arm estimate. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+open Filter Topology
+open scoped ENNReal NNReal BigOperators Topology
+open PercLib.CriticalLRP Orchestration
+
+namespace PercLib.CriticalLRP.Orchestration.I513
+
+#print axioms weightedFiveArm
+#print axioms secondFiveArm
+#print axioms secondOriginFiveArm
+#print axioms secondShiftFiveArm
+#print axioms weightedFiveArm_eq_computational
+#print axioms secondFiveArm_le_origin_add_shift
+#print axioms secondOriginFiveArm_eq_moment_sq_mul_triangleSum
+#print axioms secondShiftFiveArm_eq_gyration_mul_moment_mul_cutTriangleSum
+#print axioms secondShiftFiveArm_le_gyration_mul_moment_mul_uncutBall
+#print axioms exists_secondOriginFiveArm_error_bound
+#print axioms exists_openTriangle_ballSum_case2
+#print axioms exists_openTriangle_ballSum_case3
+#print axioms exists_cutMoment_lower_data_of_asymptotic
+#print axioms exists_gyrationMoment_lower_case2
+#print axioms exists_gyrationMoment_lower_case3
+#print axioms exists_secondShiftFiveArm_case2_bound
+#print axioms exists_secondShiftFiveArm_case3_bound
+#print axioms exists_secondOriginFiveArm_case2_scaled_bound
+#print axioms exists_secondOriginFiveArm_case3_scaled_bound
+#print axioms exists_secondFiveArm_error_bound
+#print axioms exists_secondFiveArm_sourceOrder_error_bound
+
+#check secondFiveArm
+#check secondFiveArm_le_origin_add_shift
+#check secondShiftFiveArm_eq_gyration_mul_moment_mul_cutTriangleSum
+#check exists_secondFiveArm_error_bound
+#check exists_secondFiveArm_sourceOrder_error_bound
+
+end PercLib.CriticalLRP.Orchestration.I513

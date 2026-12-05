@@ -255,6 +255,12 @@ public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Driver.TwoDrivers
 public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Driver.Driver
 public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Driver.Audit
 public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Obstruction
+public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Corrected.Basic
+public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Corrected.Main
+public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Corrected.Audit
+public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Counterexample.Basic
+public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Counterexample.Main
+public import PercLib.CriticalLRP.Analysis.Lemma_I_5_6_Counterexample.Audit
 public import PercLib.CriticalLRP.Analysis.SizeBiasedMGF
 public import PercLib.CriticalLRP.Analysis.WeakKernels
 public import PercLib.CriticalLRP.Analysis.WeakBoundedKernels

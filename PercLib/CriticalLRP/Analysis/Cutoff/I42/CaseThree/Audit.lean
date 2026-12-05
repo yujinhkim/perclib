@@ -1,0 +1,20 @@
+module
+public import PercLib.CriticalLRP.Analysis.Cutoff.I42.CaseThree.Basic
+
+/-!
+# Axiom audit for Case-3 first-moment and higher-moment assemblies
+-/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.PropositionI42Source.tendsto_nablaTail_of_toReal
+#print axioms PercLib.CriticalLRP.PropositionI42Source.subcriticalFiniteMean_of_susceptibilityBound
+#print axioms PercLib.CriticalLRP.PropositionI42Source.caseThree
+#print axioms PercLib.CriticalLRP.PropositionI42Source.caseThree_of_case3HDLarge
+#print axioms PercLib.CriticalLRP.PropositionI42Source.normalized_of_phase_disjunction
+#print axioms PercLib.CriticalLRP.HigherMomentRusso.case3_moment_asymptotic_all_of_triangleTail
+#print axioms PercLib.CriticalLRP.HigherMomentRusso.case3_moment_asymptotic_all_of_case3HDLarge_of_subcritical
+#print axioms PercLib.CriticalLRP.HigherMomentRusso.case3_moment_asymptotic_all_of_triangleTail_of_susceptibilityBound
+#print axioms PercLib.CriticalLRP.HigherMomentRusso.case3_moment_asymptotic_all_of_case3HDLarge_of_susceptibilityBound_of_source

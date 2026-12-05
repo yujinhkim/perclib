@@ -1,0 +1,23 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58Canonical.Expansion
+
+/-! Principal axiom audit for the canonical-flux and per-site expansion package. -/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I58Canonical.tsum_weightedEdgeIncr
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.ofReal_cutEdgeDeriv_mul_pivotalFlux_weighted
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.ofReal_infFlux_sMomentTrunc_eq_weighted_pair
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.spatialFluxLimitENN_eq_fluxA
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.spatialFluxLimitENN_second_eq_fluxB
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.spatialFluxLimitENN_second_eq_fluxB_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.exists_ae_hasDerivAt_secondDisplacementMoment_fluxB_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58Canonical.six_expansion_finset
+#print axioms PercLib.CriticalLRP.I58Canonical.rawFluxTermB_eq_six
+#print axioms PercLib.CriticalLRP.I58Canonical.rawFluxTermB_eq_four_add_exchange
+#print axioms PercLib.CriticalLRP.I58Canonical.ofReal_rawFluxTermB
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.ae_rawFluxTermB_eq_four_add_exchange
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.integral_rawFluxTermB_eq_six
+#print axioms PercLib.CriticalLRP.I58Canonical.Orchestration.SourceModelData.integral_rawFluxTermB_eq_four_add_exchange

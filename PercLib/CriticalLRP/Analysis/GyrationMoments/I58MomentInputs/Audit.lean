@@ -1,0 +1,27 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58MomentInputs.Basic
+
+/-!
+# Axiom audit for range-supported I.5.8 moment inputs
+-/
+
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_directional_sq_le_srcNorm
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.ae_open_edge_dist_le
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.dist_le_mul_walk_length
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.walk_length_add_one_le_clusterVol
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.dist_zero_le_mul_clusterVol_toReal
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.directional_sq_le_clusterVol_sq_toReal
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.spatialMomentENN_second_le
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.displacementMoment_one_le
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.displacementMoment_one_ne_top_of_three
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.displacementMoment_one_ne_top_of_one
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.displacementMoment_one_ne_top_of_asymptotic
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.displacementMoment_one_ne_top_of_subcritical_first
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.cubeWindowRemainder_le
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.mixedSpatialRemainder_le
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.i58_remainders_ne_top_of_one
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_secondDisplacementMoment_flux_package_of_subcritical_first
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.exists_ae_hasDerivAt_secondDisplacementMoment_of_subcritical_first

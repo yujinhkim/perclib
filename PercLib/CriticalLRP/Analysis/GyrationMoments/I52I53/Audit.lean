@@ -1,0 +1,35 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I52Uniform.Main
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I53Uniform.Main
+
+/-! # Axiom audit for the I.5.2/I.5.3 conditional assemblies. -/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.firstMoment_ratio_of_HD
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.firstMoment_ratio_of_HDplus
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.firstMoment_of_ratio
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.firstMoment_of_HD
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.firstMoment_of_HDplus
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.hd_of_HDplus_of_two_le
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_two_of_logErrorInterface
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_gt_of_logErrorInterface
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_two_of_HD
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_gt_of_HD
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_lt_of_HDplus
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.directional_regularlyVarying_of_HDplus
+#print axioms PercLib.CriticalLRP.I52Uniform.displacementMoment_one_zero
+#print axioms PercLib.CriticalLRP.I52Uniform.sourceBallMoment_zero
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_zero_direction_asymptotics
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_lt_covariance_and_xi
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_two_covariance_and_xi
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_gt_covariance_and_xi
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_two_covariance_and_xi_of_HDplus
+#print axioms PercLib.CriticalLRP.I52Uniform.SourceModelData.uniform_gt_covariance_and_xi_of_HDplus
+#print axioms PercLib.CriticalLRP.I53Uniform.critical_driver_properties_ae
+#print axioms PercLib.CriticalLRP.I53Uniform.spatial_package_of_exactErrorInterface
+#print axioms PercLib.CriticalLRP.I53Uniform.regularlyVaryingAtTop_sum
+#print axioms PercLib.CriticalLRP.I53Uniform.SourceModelData.gyration_spatial_package_of_basisDistinct
+#print axioms PercLib.CriticalLRP.I53Uniform.SourceModelData.propositionI53_of_basisDistinct

@@ -1,0 +1,19 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58NormalizationAudit.Basic
+
+/-!
+# Axiom audit for I.5.8 normalization helpers
+-/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.abs_fourTerm_sub_twoLeading_le_three_mul_add_six_mul
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.abs_fourTerm_sub_twoLeading_le_three_mul_add_five_mul_of_t3_half
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.abs_separated_fourTerm_sub_twoLeading_le
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.abs_separated_fourTerm_sub_twoLeading_le_lintegrals
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.inv_mul_deriv_eq_of_hasDerivAt_mul
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.betaCrit_mul_abs_deriv
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.exists_one_le_forall_deriv_K_neg
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.normalized_deriv_eq_of_hasDerivAt_source

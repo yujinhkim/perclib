@@ -1,0 +1,26 @@
+module
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I52CaseOne.Main
+
+/-! Axiom audit for the completed Case-1 I.5.2 directional and covariance packet. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I52CaseOne.displacementMoment_one_pos_of_openProb_pos
+#print axioms PercLib.CriticalLRP.I52CaseOne.exists_displacementMoment_one_pos_tail
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.exists_caseOne_normalized_compact_fixed
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.exists_caseOne_normalized_tail
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.measurable_displacementMoment_one_toReal
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.exists_caseOne_exact_error_interface
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_directional_lt
+#print axioms PercLib.CriticalLRP.I52CaseOne.Analysis.subdominant_driver_properties_ae
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_directional_gt
+#print axioms PercLib.CriticalLRP.I52CaseOne.Analysis.regularlyVaryingAtTop_log
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_directional_two
+#print axioms PercLib.CriticalLRP.I52CaseOne.displacementMoment_one_zero
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_zero_direction_asymptotics
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_directional_regularlyVarying
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_lt_covariance_and_xi
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_two_covariance_and_xi
+#print axioms PercLib.CriticalLRP.I52CaseOne.SourceModelData.caseOne_gt_covariance_and_xi

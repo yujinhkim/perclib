@@ -1,0 +1,29 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I513.CoefficientAssembly.Main
+
+/-! Axiom audit for the explicit I.5.13 coefficient and source-error assembly. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+open PercLib.CriticalLRP.Orchestration.I513.CoefficientAssembly
+
+#print axioms SourceModelData.kernelError_spec
+#print axioms SourceModelData.kernelError_isLogErrorFunction
+#print axioms SourceModelData.displacementMoment_one_le_uNormSq_mul_gyrationMoment
+#print axioms SourceModelData.displacementMoment_one_toReal_le
+#print axioms SourceModelData.exists_sourceBallMoment_le
+#print axioms SourceModelData.first_rawCoefficient_factorization
+#print axioms SourceModelData.second_rawCoefficient_factorization
+#print axioms SourceModelData.abs_firstCoefficient_replacement_le
+#print axioms SourceModelData.secondSourceCoefficient_le_scaled_gyration
+#print axioms SourceModelData.abs_secondCoefficient_replacement_le
+#print axioms SourceModelData.exists_riemannRatioError_bound
+#print axioms SourceModelData.tendsto_firstCoefficientError
+#print axioms SourceModelData.tendsto_riemannRatioError
+#print axioms SourceModelData.tendsto_secondCoefficientError
+#print axioms SourceModelData.exists_coefficient_replacement_bound
+#print axioms SourceModelData.exists_sourceLeading_explicit_error_of_ne_zero
+#print axioms SourceModelData.exists_sourceLeading_explicit_error
+#print axioms SourceModelData.exists_compact_tail_ae_hasDerivAt_sourceError

@@ -1,0 +1,24 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I57CaseOne.Leading
+
+/-! Axiom audit for the first Case-1 volume-window error of Lemma I.5.7. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.i57FirstVolumeWindowError_eq_lintegral
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.connMass_toReal_le_three_mul_cutMoment_one_pow_five
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.i57FirstVolumeWindowError_le_three_mul_chi_cube_div
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.eventually_i57FirstVolumeWindowError_le_rpow
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.measurable_i57FirstVolumeWindowError
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.i57FirstVolumeWindowError_tendsto_zero
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.i57FirstVolumeWindowError_isLogErrorFunction
+#print axioms PercLib.CriticalLRP.Orchestration.SourceModelData.caseOne_i57FirstVolumeWindowError
+
+#print axioms PercLib.CriticalLRP.I57CaseOne.SourceModelData.measurable_riemannRatioError
+#print axioms PercLib.CriticalLRP.I57CaseOne.SourceModelData.riemannRatioError_isLogErrorFunction_caseOne
+#print axioms PercLib.CriticalLRP.I57CaseOne.SourceModelData.firstCoefficientError_isLogErrorFunction_caseOne
+#print axioms PercLib.CriticalLRP.I57CaseOne.SourceModelData.secondCoefficientError_isLogErrorFunction_caseOne
+#print axioms PercLib.CriticalLRP.I57CaseOne.SourceModelData.caseOne_i57LeadingErrorPackage

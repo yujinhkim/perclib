@@ -1,0 +1,45 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I513.CrossTerms.Main
+
+/-! Axiom and declaration-shape audit for the genuine I.5.13 cross terms. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+
+open PercLib.CriticalLRP.Orchestration.I513.CrossTerms
+open PercLib.CriticalLRP.Orchestration.I513.CrossTerms.SourceModelData
+
+#print axioms fiveArmRelativeWeighted
+#print axioms relativeFiveArmGap
+#print axioms crossT3FiveArmGap
+#print axioms crossT4FiveArmGap
+#print axioms ofReal_toReal_sub_le_of_le_add
+#print axioms ofReal_abs_cutCov_le_fiveArmCore
+#print axioms ofReal_abs_cutCov_T3_summand_le_fiveArmCore
+#print axioms ofReal_abs_cutCov_T4_summand_le_fiveArmCore
+#print axioms absCrossT3_le_fiveArm
+#print axioms absCrossT4_le_fiveArm
+#print axioms tsum_ballWeight_absCrossT3_le_crossT3FiveArmGap
+#print axioms tsum_ballWeight_absCrossT4_le_crossT4FiveArmGap
+#print axioms relativeFiveArmGap_eq_source_order
+#print axioms relativeFiveArmGap_eq_secondFiveArmGap
+#print axioms crossT3FiveArmGap_eq_secondFiveArmGap
+#print axioms secondFiveArmGap_le_uNormSq_mul_secondFiveArm
+#print axioms secondFiveArmGap_ne_top_of_secondFiveArm_ne_top
+#print axioms gyrationMoment_ne_top_of_one
+#print axioms exists_secondFiveArmGap_error_bound
+#print axioms exists_gyrationMoment_twoAlpha_lower
+#print axioms ofReal_polynomial_le_scaled_gyration_of_lower
+#print axioms exists_firstFiveArmGap_scaled_error_bound
+#print axioms exists_crossT3FiveArmGap_error_bound
+#print axioms exists_crossT4FiveArmGap_error_bound
+#print axioms abs_sum_crossT3_le_toReal_crossT3FiveArmGap
+#print axioms abs_sum_crossT4_le_toReal_crossT4FiveArmGap
+#print axioms abs_sum_crossT3_le_toReal_secondFiveArmGap
+#print axioms abs_sum_crossT4_le_toReal_half_second_add_first
+#print axioms exists_crossT3_error_bound
+#print axioms exists_crossT4_error_bound
+
+#check exists_crossT3_error_bound
+#check exists_crossT4_error_bound

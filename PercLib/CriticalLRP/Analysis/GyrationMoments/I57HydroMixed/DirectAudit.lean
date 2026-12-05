@@ -1,0 +1,22 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I57HydroMixed.Direct
+
+/-! Axiom audit for the direct mixed-ratio reduction. -/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixedSpatialNumerator_eq_weighted_fourPointSum
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixedSpatialNumerator_eq_distinct_add_diagonal
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixed_direct_diagonal_cover
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixed_direct_diagonal_le
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixed_unweighted_windowCentres_le
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixed_weighted_windowCentres_le
+#print axioms PercLib.CriticalLRP.I57CaseFour.globalFirstMixed_eq_weighted_threePointSum
+#print axioms PercLib.CriticalLRP.I57CaseFour.globalFirstMixed_threePointSum_le
+#print axioms PercLib.CriticalLRP.I57CaseFour.tendsto_globalFirstMixed_threePointSum
+#print axioms PercLib.CriticalLRP.I57CaseFour.tendsto_mixed_weighted_windowCentres
+#print axioms PercLib.CriticalLRP.I57CaseFour.tendsto_mixed_direct_diagonal_toReal_div_fourAlpha_max
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixedSpatialRatio_tendsto_zero_of_directDistinct
+#print axioms PercLib.CriticalLRP.I57CaseFour.mixedSpatialRatio_tendsto_zero_of_directDistinct_of_sharpness

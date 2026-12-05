@@ -1,0 +1,26 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58Cancellation.Basic
+
+/-!
+# Axiom audit for I.5.8 DF cancellation and independent-product parity
+-/
+
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.I58FluxTransport.shiftedLinearClusterMoment_reflConfig
+#print axioms PercLib.CriticalLRP.I58FluxTransport.dfTermD_reflConfig_of_ne_top
+#print axioms PercLib.CriticalLRP.I58FluxTransport.integrable_dfTermF_of_dfTermD
+#print axioms PercLib.CriticalLRP.I58FluxTransport.integral_dfTermD_eq_neg_integral_dfTermF
+#print axioms PercLib.CriticalLRP.I58FluxTransport.integral_dfTermD_add_dfTermF_eq_zero
+#print axioms PercLib.CriticalLRP.I58FluxTransport.integral_sum_dfTermD_eq_neg_integral_sum_dfTermF
+#print axioms PercLib.CriticalLRP.I58FluxTransport.integral_sum_dfTermD_add_dfTermF_eq_zero
+#print axioms PercLib.CriticalLRP.I58FluxTransport.cutLaw_integral_dfTermD_eq_neg_integral_dfTermF
+#print axioms PercLib.CriticalLRP.I58FluxTransport.cutLaw_integral_sourceBall_dfTermD_eq_neg_dfTermF
+#print axioms PercLib.CriticalLRP.I58FluxTransport.cutLaw_integral_sourceBall_dfTermD_add_dfTermF_eq_zero
+#print axioms PercLib.CriticalLRP.I58FluxTransport.tsum_eq_zero_of_odd
+#print axioms PercLib.CriticalLRP.I58FluxTransport.cutTwoPoint_origin_neg
+#print axioms PercLib.CriticalLRP.I58FluxTransport.tsum_cutTwoPoint_origin_dot_eq_zero
+#print axioms PercLib.CriticalLRP.I58FluxTransport.tsum_cutTwoPoint_rooted_dot_sub_eq_zero
+#print axioms PercLib.CriticalLRP.I58FluxTransport.independentT3_eq_zero
+#print axioms PercLib.CriticalLRP.I58FluxTransport.independentT4_eq_zero

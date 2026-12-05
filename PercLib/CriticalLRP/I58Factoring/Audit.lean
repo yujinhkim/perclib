@@ -1,0 +1,29 @@
+/-
+Axiom audit for the first two I.5.8 factoring estimates.
+-/
+module
+public import PercLib.CriticalLRP.I58Factoring.Main
+
+/-! Principal declarations audited for forbidden axioms. -/
+
+set_option autoImplicit false
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I58Factoring.indN_mul_clusterVol_mul_spatialMomentENN
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.separatedWeighted_eq_tsum
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.independentWeighted_eq_tsum
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.weighted_pair_gap
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.firstSeparated_le_firstLeading
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.firstLeading_le_firstSeparated_add_firstConnectedError
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.secondSeparated_le_secondLeading
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.secondLeading_le_secondSeparated_add_secondConnectedError
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.firstSeparated_eq_lintegral_volumes
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.firstConnectedError_eq_lintegral
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.secondConnectedError_eq_lintegral
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.firstLeading_toReal
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.secondLeading_toReal
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.abs_firstLeading_toReal_sub_firstSeparated_le
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.abs_secondLeading_toReal_sub_secondSeparated_le
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.abs_first_factoring_le_ofReal_mul_cutMoment_three_toReal
+#print axioms PercLib.CriticalLRP.I58Factoring.SourceModelData.abs_second_factoring_le_ofReal_add_one_mul_cutMoment_five_toReal

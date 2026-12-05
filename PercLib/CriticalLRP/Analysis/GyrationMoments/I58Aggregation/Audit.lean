@@ -1,0 +1,23 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58Aggregation.Basic
+
+/-!
+# Axiom audit for the aggregated bare four-term I.5.8 derivative
+-/
+
+set_option linter.hashCommand false
+
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.independentT3_abs_ne_top
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.independentT4_abs_ne_top
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.rawT3_summable_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.rawT4_summable_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integral_sixTermE_one_eq_crossT3_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integral_dfTermF_one_eq_crossT4_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integrable_bcFirst_one_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integral_bcFirst_one_sub_bcSecond_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integral_rawFluxTermB_one_eq_four_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integral_sourceBall_rawFluxTermB_eq_four_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.lintegral_fluxB_ne_top_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.integral_sourceBall_rawFluxTermB_eq_toReal_fluxB_of_one
+#print axioms PercLib.CriticalLRP.I58Aggregation.Orchestration.SourceModelData.exists_ae_hasDerivAt_secondDisplacementMoment_sourceBall_four_of_subcritical_first

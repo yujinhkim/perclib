@@ -1,5 +1,28 @@
 # Independent fidelity and normalization audit
 
+## Current last-inputs review
+
+The five accepted `smxa3x7g7` packets and the three directions without accepted
+submissions are scoped in `CRITICAL_LRP_SMXA3X7G7.md`. Two fidelity findings need
+to remain visible beside the conditional assemblies:
+
+* The fixed-`B` I.5.29 `hA` hypothesis cannot be instantiated at
+  `H = (M.cutMoment 1 r).toReal` for the one-element constant monomial family:
+  its constant splitting makes the leading term the squared cutoff mean. The
+  formal theorem is `I529.no_uniform_hA_at_firstMoment_scale`. This is an
+  obstruction to the current Lean proof interface, not a counterexample to the
+  paper's Lemma I.5.29. No replacement by `r^α H` is asserted without the
+  missing two-cluster estimate and a recomputation of the complete capstone.
+* The one-sided slab printed in the proof of Proposition I.5.2 near (I.5.14)
+  must be read as `|⟨x,u⟩| ≤ εR`. The negative half-space in the literal
+  one-sided set invalidates both steps for which the set is used. The new
+  `Analysis/GyrationMoments/I514Slab` packet uses the absolute slab and records
+  the correction; its remaining radial calibration prevents a completion claim.
+
+## Late conditional-assembly reviews
+
+The fourth and fifth campaign reports and targeted joint proof are reviewed separately in `CRITICAL_LRP_SMX9U3MR3.md`, `CRITICAL_LRP_SMX9XHKMX.md` and `CRITICAL_LRP_SMX9YMOO4.md`. The joined I.5.14 really identifies its leading constants with `stableCoeff (sourceBallPow)` and its local reciprocal analytic EGF. I.5.29 still lacks its actual restored/mixed-cluster leading estimates; its new flip identity is only a finite-component predecessor. Other named gaps---the hierarchical block producer, canonical measures/moment formulae, restored Russo/HD+ estimates, true spatial L1 derivatives and topological/moment-determinacy inputs---remain unproved rather than being inferred from closure counts.
+
 `Orchestration/SourceFidelity/{Defs,Audit}` and this note record the m8 source
 review of the Case-1/2, HD, tail and corner packages. It checks exact
 constants and quantifiers, not merely elaboration.
@@ -91,7 +114,16 @@ moment-to-weak-convergence theorem or the slowly varying inverse needed for
 the critical-dimensional tail. The tail coefficient uses the same `A` as the
 frozen I.1.6 normalizer, consistent with finding N1.
 
-## Next distinct paper segment
+## Current I.1.15 update
+
+The subsequent exact-pair campaign has now discharged the I.1.15 assembly described in the next
+(historical) paragraph. `I115Final.exists_exact_pair_moments_tail_caseTwo` constructs the bounded
+measurable slowly varying pair, proves literal mutual inversion and all real/ENN moments, and derives
+the actual uncut tail. Named `hsub/htop`, genuine critical extinction, `d = 3α` and Hydro remain
+explicit. See `CRITICAL_LRP_I115_EXACT_PAIR.md`; the ledger is now 50 FULL / 20 PARTIAL / 5 NOT
+FORMALIZED. The earlier comparison is retained below as development history.
+
+## Next distinct paper segment (historical)
 
 The most illuminating genuine next assembly is the moment-to-uncut-tail route
 through I.3.2/Theorems I.1.6 and I.1.15. The Tauberian machinery and the Case-1
@@ -197,3 +229,7 @@ The remaining distinction is finite versus infinite **revealed weight**, which i
 finite versus infinite index in an entropy series. A general comparison with finite revealed weight
 must convert that bound into a real bound on finite prefixes; infinite revealed weight is a
 separate extended-right-hand-side case. Event and model instantiation must retain this separation.
+
+## Final conditional coverage boundary
+
+All 75 numbered rows are classified FULL only at the exact corrected/conditional scopes shown in `docs/CRITICAL_LRP_COVERAGE.md`. The I.5.29 assembly is not an unconditional HD+ proof: its restored residual and two-cluster/leading moment bounds are explicit hypotheses, and its derivative scope is off-corner. Actual source data define its restored contribution and the two products being compared, avoiding earlier scalar/splitting aliases. Other named high-dimensional, canonical-measure, spatial-L1, and topological inputs likewise remain outside unconditional coverage. The validator includes intentional open-input fixtures; those are not conflated with canonical-model proofs.

@@ -1,0 +1,17 @@
+module
+
+public import PercLib.CriticalLRP.Analysis.GyrationMoments.I58FinalReview.Basic
+
+/-!
+# Axiom audit for the corrected-tail normalized I.5.8 capstone
+-/
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+
+#print axioms PercLib.CriticalLRP.I58FinalReview.Orchestration.SourceModelData.exists_ac_and_ae_normalized_secondDisplacementMoment_i58_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58GlobalAC.Orchestration.SourceModelData.exists_ac_and_ae_hasDerivAt_secondDisplacementMoment_i58_of_subcritical_first
+#print axioms PercLib.CriticalLRP.I58NormalizationAudit.exists_one_le_forall_deriv_K_neg
+#print axioms PercLib.CriticalLRP.I58Normalized.Orchestration.SourceModelData.abs_normalized_deriv_secondDisplacementMoment_sub_i58_leading_le
+#print axioms PercLib.CriticalLRP.I58Normalized.Orchestration.SourceModelData.isBigO_sourceBall_four_sub_i58_leading_sourceErrors_of_subcritical_first
+#print axioms PercLib.CriticalLRP.Orchestration.Witness.sourceModelWitness_not_hasDerivAt_cutMassReal_of_attained_of_subcritical

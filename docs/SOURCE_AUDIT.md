@@ -282,6 +282,275 @@ the `0<α<2` Case-2 scope, and the final source-window optimization remain
 separate obligations. The original source must not be changed silently, and
 this record does not downgrade the theorem to a source error.
 
+## 3a. Hutchcroft I.5.6 second-driver replacement erratum
+
+The dedicated register
+[`CRITICAL_LRP_I56_ERRATUM.md`](CRITICAL_LRP_I56_ERRATUM.md) records the checked
+counterexample to the literal unrestricted-second-error statement, the precise
+`Measurable δ₂` plus `δ₂→0` correction, and the proved wrapper for both
+asymptotic branches and the logarithmic specialization.
+
+The defect is not resolved by the paper's general definition of a
+*logarithmically integrable error function*: that convention is specified for
+δ₁, not a bare δ₂. Even matching the replacement driver's regular-variation
+index and logarithmic-integrability class permits a different leading integral
+constant. The normalization requires the unit driver ratio, equivalently here
+δ₂→0. Consequently the literal analytic lemma cannot be FULL. The corrected
+mathematics is proved, but the coverage ledger deliberately remains PARTIAL
+rather than silently treating it as the unmodified printed theorem.
+
+The supplied source is arXiv:2508.18807v1; its official abstract page currently
+lists only v1. This is a project-recorded correction, not a claim that the
+author has issued an erratum. Every later use is examined separately: explicit
+logarithmically integrable errors do vanish under that convention and support
+the repaired theorem, but model-level hypotheses and remaining missing rate
+estimates are not discharged by this note.
+
+## 3b. Hutchcroft I.4.18 polygon index endpoint
+
+The supplied lemma asks for the displayed bound for every integer `ell≥3`.
+Its application to I.4.15 uses `ell=7`. At `ell=3`, however, the threefold
+diagonal is at least one by reflexivity, whereas tail decay drives the displayed
+right-hand side to zero. Production `SourceModelData.not_source_ell_three_bound`
+and `I418C.one_le_polyK_three` certify that obstruction.
+
+The integrated `Analysis/Polygon/CaseThree` capstones prove the normalized source
+polygon/diagonal bound for every `ell≥4`, every positive radius and arbitrary
+normalized `SourceModelData`. They derive the normalized first-moment limit from
+the triangle route of Proposition I.4.2, supply finite triangle/vanishing tail
+from the genuine Case-3 HD convolution chain, and retain named subcritical mean
+and uncut critical-mean inputs. The same-constants logarithmic-error factor is
+proved as well. The underlying report is
+[`CRITICAL_LRP_I418_CASE3.md`](CRITICAL_LRP_I418_CASE3.md).
+
+Consequently I.4.18 is FULL **with the explicit ell≥4 erratum**, not for the
+literal ell≥3 display. This does not promote I.4.2/I.4.15, or authorize deleting
+a known counterexample from the documentation to obtain a count.
+
+## 3c. Hutchcroft I.5.11 requires an eventual spatial-moment reading
+
+The source statement for Case 2 or Case 3 gives a positive radial second-moment
+lower bound on every `r≥1`, but its near/far argument chooses an increasing
+radius and genuine normalized first-moment comparison. The exact normalized
+cutoff model's small-radius witness can have zero positive radial moment on a
+nontrivial initial interval. This prevents restoring an unrestricted initial
+segment by convention; it is not claimed to satisfy every HD/phase premise at
+once or to falsify the whole fully-hypothesized lemma.
+
+The integrated `Analysis/GyrationMoments/I511Eventual` proves both actual regimes
+at every natural `p`, with positive constants and explicit large thresholds. The
+normalized first-moment limit is derived from literal HD plus named subcritical
+mean and critical-mean divergence; the existing NearFar, NearMass and Radius
+ingredients then provide `r^((p+1)α)` or `r^(2(p+1))(log r)^p` lower bounds.
+These are the real infinite-volume cutoff cluster observations, not volume-moment
+or toReal surrogates. Case 1 and Case 4 are not included in Lemma I.5.11's own
+hypotheses and were not invented by the capstone.
+
+The supported classification is **FULL for the explicit eventual Case-2/Case-3
+correction**, not the unmodified all-small-r statement. The future applications
+require the tail estimate. See
+[`CRITICAL_LRP_I511_EVENTUAL.md`](CRITICAL_LRP_I511_EVENTUAL.md). The report
+preserves the source/phase caveat rather than overstating the zero-cutoff witness
+as a direct full-premises refutation.
+
+## 3d. Proposition I.4.15 alternatives and named tail inputs
+
+The complete-proposal `VolumeMoments/HigherMoments/I415` assembly was independently
+reviewed: source-regular variation of the actual cutoff second moment is proved
+in all three alternatives. The positive power-law limit is proved **only** for
+Case 1 and the finite-triangle, log-tail Case 3. The hydrodynamic Case 2 is not
+given a bogus positive limiting constant.
+
+Case 1 uses the completed arbitrary-source Proposition I.4.2 first-moment
+package; Case 2 uses the generalized tree and corner-safe second-moment tools;
+Case 3 uses the actual first-moment case-three route, the cited uncut finite
+critical-volume tail, the repaired windowed ell=3 estimate and the proved (2,1)
+product-gap route. The rejected pointwise ell=3 estimate and old hT3/hgap are not
+inputs. Large-distance HD(3) and near-critical packages derive their triangle,
+tail and critical-tail information through checked production comparisons, while
+retaining the normalized log-H and mean-field/differential inputs visibly.
+
+The critical-volume tail is exactly `P_{β_c}(|K|≥n)≤C*n^(-1/2)`, used to bound
+the second moment from below; it is not an assumption of the desired power-law
+result. Susceptibility-bound consumers derive it through the actual finite-source
+two-intensity comparison. These are genuine named producer dependencies, not
+assertions of fresh unconditional HD results. The ledger is FULL at this explicit
+named-input scope, not a proof of every external phase theorem. See
+[`CRITICAL_LRP_I415_ASSEMBLY.md`](CRITICAL_LRP_I415_ASSEMBLY.md).
+
+## 3e. Native corrected four-point Gladkov at infinite volume
+
+The native full three-partition bound for I.5.10's deferred ingredient is now
+proved on actual countable product laws, including the normalized loop-safe
+cutoff. `Correlation/Gladkov/HigherGladkovInfinite` proves a general bound at
+terminals of size at least 3, a four-point bound with constant 54, and the
+corresponding full ordered-three-partition bound. It's not a proof of the
+refuted printed two-alternative I.5.10. Logs:
+`.scratch/ongoing-validation/higher-gladkov-infinite-parent-build.log`.
+
+The proof explicitly introduces internal-window induced connectivity. This event
+is empty if a terminal lies outside the window, and a measure-preserving
+Sym2-map preimage identity identifies the restricted law with the original
+Bernoulli profile. Finite joint-connection exhaustion follows from uniform
+finite-witness windows and continuity of measures below. There is no cube-limit
+or arbitrary probability-sum rearrangement required.
+
+Crucially, all restricted split products are pointwise dominated by their full
+counterparts. Each finite-window estimate therefore compares against a fixed
+full majorant rather than moving a limit through a sum or supremum. Only the
+left joint probability square is passed to the limit, using
+`le_of_tendsto_of_tendsto`. Full block embeddings preserve terminal labels and
+cardinality; diagonal erasure leaves graphs and their joint probabilities intact.
+
+The source-facing specialization
+`SourceModelData_higherGladkov_four_sq_le_54_threePartitionMajorant_cutLaw`
+permits arbitrary real r and all distinct four terminals on the exact kernel
+profile; nearest-neighbour or tail/phase hypotheses are absent. All 14 axiom
+reports use standard foundations. `threePartitionMajorant` definitionally
+includes all ordered disjoint nonempty triples partitioning the terminals, so
+it includes the third shape omitted by the printed two-alternative display.
+This is the stronger corrected higher-Gladkov comparison needed by subsequent
+Hydro/moment work, not an assertion that Case 2 is thereby complete or that
+printed two-alternative I.5.10 is now FULL. Its status remains PARTIAL pending
+the use of this stronger bound and of other source-domain components.
+
+## 3f. Case-1 I.5.2 vs the printed long-range exponent
+
+`Analysis/GyrationMoments/I52CaseOne` now proves the directional,
+covariance and gyration conclusions for all of Case 1 (d>3α), with the genuine
+normalized first-moment/SubcriticalFiniteMean and uncut critical-mean phase inputs.
+It does not close Cases 2--4.
+
+The package explicitizes genuine far-open-edge positivity for nonzero directions,
+tail AC and a.e. derivative, and a log-integrable interface f'=(1-δ)L. Scalar solvers
+cover α<2, α=2 and α>2, retaining max{2α,2+α} regular variation and the literal
+normalizing coefficients. The short- and critical-direction covariance converges
+to `normalizedSourceBallMatrix`, with PosDef and trace=1. Long-range directional
+limits polarize to a positive definite unit trace matrix.
+
+Importantly, ξ₂²=gyrationMoment/χ gives, for α>2,
+`ξ₂²∼(Bβc/α)r^α` and `ξ₂∼r^(α/2)`. The printed inconsistent `ξ₂²∼A r^(2α)`
+must not be reproduced. The zero direction is excluded from the RV definition
+by eventual nonvanishing, and is handled separately in Lean rather than omitted
+or treated as though it were regularly varying. The
+package treats these as explicit source corrections while keeping whole I.5.2
+PARTIAL. All 17 capstone axiom reports are standard-only:
+`.scratch/ongoing-validation/i52-case-one-parent-build.log` (2,086 modules).
+See `CRITICAL_LRP_I52_CASE_ONE.md`.
+
+## 3g. I.4.20 promoted at named alternatives
+
+The final `VolumeMoments/HigherMoments/I420/Alternatives` assembly now proves
+I.4.20 for every $p\ge1$ with the exact double-factorial normalization and
+regular-variation index $(2p-1)\alpha$ at actual source cutoff moments. Case 1
+is $3\alpha<d$; Case 2 is $d=3\alpha$ plus Hydro; Case 3 keeps finite open
+triangle, vanishing open-triangle tail, and the actual uncut critical $n^{-1/2}$
+volume tail. Subcritical finiteness and critical-mean divergence are explicit.
+No sharp Case-2 second-moment power law, HD-derived producer, or circular future
+I.4.20 is assumed. This promotes **one** numbered row to FULL, with the named
+producer obligations still visible. It does not promote I.4.2, I.1.6 or later
+percolation-limit results. Independent and migrated builds, standard-only axiom
+audit and parent closure are recorded in
+[`CRITICAL_LRP_I420_ALTERNATIVES.md`](CRITICAL_LRP_I420_ALTERNATIVES.md).
+Earlier incomplete statements are historical; see
+[`CRITICAL_LRP_I420_DEVELOPMENT_HISTORY.md`](CRITICAL_LRP_I420_DEVELOPMENT_HISTORY.md).
+
+## 3h. I.2.10: both source repairs are necessary
+
+The production RV definition, like the source, does not impose early local
+integrability. An explicit measurable RV(0) function with an
+$(x-1)^{-2}$ singularity near `1` invalidates the unrestricted from-one
+primitive clause, and a corresponding exact-late-power RV(-2) example is not
+integrable on `Ioi 1`. These are proved in
+`Analysis/Lemma_I_2_10_Corrected/Main.lean`.
+
+The repaired primitive takes local integrability on $[1,\infty)$; the repaired
+negative-index branch takes `LocallyIntegrableOn f (Ioi 0)` only to obtain
+integrability at every positive radius. Their signs and tail-local integrability
+are derived from RV. The negative-index coefficient is rigorously
+$-1/(\alpha+1)$, not the source's printed $1/(1-\alpha)$, as the exact
+$f(r)=r^{-2}$ calculation confirms. Both branches and all counterexamples
+compile with standard-only axioms. Thus the row is **FULL only at the complete,
+explicitly corrected two-branch scope**, not an assertion that the unrestricted
+published display is true. See
+[`CRITICAL_LRP_I210_CORRECTED.md`](CRITICAL_LRP_I210_CORRECTED.md).
+
+## 3i. I.4.2 promoted: actual tail log error, no stronger radial bound
+
+`Analysis/Cutoff/I42/Capstone` completes the arbitrary normalized-source
+Proposition I.4.2. Its three alternatives give the first-moment limit under
+named subcritical finite-mean and uncut critical-divergence inputs. Its second
+implication gives `IsLogErrorFunction M.p2H` for $d>3\alpha$ or finite open
+triangle plus genuine tail log error.
+
+The Case-3 proof no longer needs the older, stronger `LogRadialBound` input:
+the two-scale cutoff-defect majorant has terms a negative power and
+$
+abla_{\sqrt r}$. The assumed tail log error is transported through that
+composition, combined with the standardization error through the composite ODE,
+and passed to `CornerSafe.first_moment_error_logIntegrable_ae`. The proof
+there binds `cutE1` and `p2H` log errors in its conclusions, not as hypotheses.
+No Hydro-only log clause or canonical-model producer is asserted. This is one
+FULL numbered promotion; historical incomplete reductions do not count as
+additional entries. Validation and exact formulas are in
+[`CRITICAL_LRP_I42_CAPSTONE.md`](CRITICAL_LRP_I42_CAPSTONE.md).
+Earlier notes are retained in
+[`CRITICAL_LRP_I42_DEVELOPMENT_HISTORY.md`](CRITICAL_LRP_I42_DEVELOPMENT_HISTORY.md).
+
+## 3j. Theorem I.1.6 completed at its HD/named-input scope
+
+`Analysis/ClusterVolumeTail/I16Assembly/Final` produces a common positive `A`
+with actual real and ENN all-order moment ratios, the uncut critical
+$n^{-1/2}$ tail and the actual normalized size-biased $\chi^2_1$ limit.
+`theorem_I_1_6_of_HD` takes the literal HD disjunction, explicit criticality,
+real almost-sure finiteness of the uncut critical cluster, and its cited
+open-triangle conditional critical-volume-tail producer (only needed for
+HD(2)/(3)). The positive raw second-moment constant is correctly converted via
+$A=A_2/(\alpha/\beta_c)$ before the size-biased transport.
+
+Bare Hydro is not included: its second-moment regular variation has no supplied
+sharp power-law constant. The finite open-triangle/tail adapters and new I.4.2
+log producer fill the sharp-I.4.15 and all-regime I.4.20 inputs. Restoration is
+proved internally from I.3.1; critical extinction is neither renamed tail
+convergence nor omitted. The Remark I.1.7 clause is standard finite
+distributional weak convergence, not an integrated-superprocess identification
+or another row promotion. This is one FULL I.1.6 item; canonical model producer
+inputs remain visible. See
+[`CRITICAL_LRP_I16_HD_FINAL.md`](CRITICAL_LRP_I16_HD_FINAL.md).
+
+## 3k. Corollary I.2.15 completed at its named predecessor
+
+Production `Tightness/I215/Capstone/Final` pairs the exact cutoff and uncut
+median consequences for every $r\ge1$. The input is specifically the literal
+ball-averaged I.2.13 prediction $Σ_{x∈B_r}τ(x)≤Cr^\alpha$, not renamed median
+asymptotics. The resulting cutoff/uncut bounds both use the correct positive
+$r^{(d+\alpha)/2}$ order at the actual source median identities. Source
+I.2.13 and its canonical producer remain PARTIAL; the new FULL result is the
+corollary at honest named-predecessor scope, not a circular proof of its
+input. Exact predicate, quantile distinctions and validation logs are in
+[`CRITICAL_LRP_I215_CAPSTONE.md`](CRITICAL_LRP_I215_CAPSTONE.md).
+
+## 3l. I.4.1: corrected arbitrary-p critical-law a.e. statement
+
+`Analysis/Lemma_I_4_1_Corrected/Main` proves every integer $p\ge1$ at the
+actual critical cutoff law, with compact AC and an almost-everywhere exact
+binomial Russo derivative. Tail forms provide the positive threshold,
+measurability, AC and genuine `HasDerivAt` statements. hP is obtained from the
+completed I.4.2 chain under hsub/htop and named phase/triangle-tail inputs;
+moment finiteness follows through ordinary tree bounds without calling future
+I.4.20.
+
+`Obstruction.lean` separately proves that the normalized source witness cannot
+satisfy every-positive-radius first-moment differentiability under its positive
+criticality and subcritical finite-mean inputs. The promotion therefore covers
+**only** this repaired arbitrary-p critical-law/a.e. scope—not the printed
+every-$0\le\beta\le\beta_c$ and every-radius two-sided display. The binomial
+exclusion indicator, closed ball, infinite flux and coefficient sign were
+checked directly, not inferred from hinges or a totalized `deriv`. See
+[`CRITICAL_LRP_I41_CORRECTED_ABSOLUTE_CONTINUITY.md`](CRITICAL_LRP_I41_CORRECTED_ABSOLUTE_CONTINUITY.md)
+and the history file
+[`CRITICAL_LRP_I41_DEVELOPMENT_HISTORY.md`](CRITICAL_LRP_I41_DEVELOPMENT_HISTORY.md).
+
 ## 4. Other high-priority formulation reviews
 
 These are review items, not a claim that every corresponding published theorem is false.

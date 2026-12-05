@@ -1,0 +1,11 @@
+module
+public import PercLib.CriticalLRP.LevyAnalysis.I530.BrownianDominant
+
+set_option linter.hashCommand false
+set_option linter.style.longLine false
+#print axioms PercLib.CriticalLRP.LevyAnalysis.norm_parametricReplacedIntegrand_le
+#print axioms PercLib.CriticalLRP.LevyAnalysis.integrable_brownianDominantEuclid
+#print axioms PercLib.CriticalLRP.LevyAnalysis.integrable_resolventDensity_mul_exp
+#print axioms PercLib.CriticalLRP.LevyAnalysis.integrable_gammaTwoDensityAt_mul_exp
+#print axioms PercLib.CriticalLRP.LevyAnalysis.brownianStoppedKernelSlope_le_majorant
+#print axioms PercLib.CriticalLRP.LevyAnalysis.brownianStoppedKernel_le_majorant
